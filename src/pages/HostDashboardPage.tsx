@@ -262,7 +262,10 @@ export const HostDashboardPage: React.FC = () => {
     canonicalPath: '/host-dashboard',
   });
 
-  const [selectedEventSlug, setSelectedEventSlug] = useState('rangla-punjab');
+  const registeredEvents = useMemo(() => Object.values(weddingsRegistry), []);
+  const [selectedEventSlug, setSelectedEventSlug] = useState(
+    () => Object.keys(weddingsRegistry)[0] || 'default'
+  );
   const [guestStore, setGuestStore] = useState<Record<string, GuestRecord[]>>(INITIAL_GUESTS);
   const [searchQuery, setSearchQuery] = useState('');
   const [filterTab, setFilterTab] = useState<'all' | 'attending' | 'pending' | 'unopened' | 'declined'>('all');
@@ -277,9 +280,9 @@ export const HostDashboardPage: React.FC = () => {
   const [newGuestMeal, setNewGuestMeal] = useState<'traditional' | 'satvik'>('traditional');
 
   // Active Wedding Entry
-  const currentWedding = weddingsRegistry[selectedEventSlug] || weddingsRegistry['rangla-punjab'];
-  const coupleTitle = currentWedding?.title || 'Wedding Celebration';
-  const eventDate = currentWedding?.template?.targetDateNative || 'Winter 2027';
+  const currentWedding = weddingsRegistry[selectedEventSlug];
+  const coupleTitle = currentWedding?.title || 'Sample Celebration Roster';
+  const eventDate = currentWedding?.template?.targetDateNative || 'Upcoming 2027 Season';
   
   // Custom greeting message based on selected event
   const reminderNote = CULTURAL_GREETINGS[selectedEventSlug] || 
@@ -434,29 +437,39 @@ export const HostDashboardPage: React.FC = () => {
         </div>
 
         <div className="flex items-center gap-3">
-          {/* Multi-Celebration Selector */}
-          <div className="flex items-center gap-2">
-            <span className="text-xs font-serif font-bold text-stone-500 hidden md:inline">Celebration:</span>
-            <select
-              value={selectedEventSlug}
-              onChange={(e) => setSelectedEventSlug(e.target.value)}
-              className="text-xs font-serif font-bold bg-stone-100 text-stone-800 rounded-xl px-3 py-1.5 border border-stone-300 outline-none hover:bg-stone-200 transition-colors"
-            >
-              {Object.values(weddingsRegistry).map((w) => (
-                <option key={w.slug} value={w.slug}>
-                  {w.badgeEmoji} {w.coupleNames} — {w.cultureName}
-                </option>
-              ))}
-            </select>
-          </div>
+          {/* Multi-Celebration Selector (shown when live demos/clients are registered) */}
+          {registeredEvents.length > 0 && (
+            <>
+              <div className="flex items-center gap-2">
+                <span className="text-xs font-serif font-bold text-stone-500 hidden md:inline">Celebration:</span>
+                <select
+                  value={selectedEventSlug}
+                  onChange={(e) => setSelectedEventSlug(e.target.value)}
+                  className="text-xs font-serif font-bold bg-stone-100 text-stone-800 rounded-xl px-3 py-1.5 border border-stone-300 outline-none hover:bg-stone-200 transition-colors"
+                >
+                  {registeredEvents.map((w) => (
+                    <option key={w.slug} value={w.slug}>
+                      {w.badgeEmoji} {w.coupleNames} — {w.cultureName}
+                    </option>
+                  ))}
+                </select>
+              </div>
 
+              <Link
+                to={`/${selectedEventSlug}`}
+                target="_blank"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-stone-300 text-stone-700 hover:text-[#8B181B] text-xs font-serif font-bold transition-colors bg-white shadow-sm"
+              >
+                <span>View Invite</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </Link>
+            </>
+          )}
           <Link
-            to={`/${selectedEventSlug}`}
-            target="_blank"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-stone-300 text-stone-700 hover:text-[#8B181B] text-xs font-serif font-bold transition-colors bg-white shadow-sm"
+            to="/tryout"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#8B181B] text-[#F3E5AB] text-xs font-serif font-bold shadow-sm hover:bg-[#5E0B0E] transition-colors"
           >
-            <span>View Invite</span>
-            <ExternalLink className="w-3.5 h-3.5" />
+            <span>Create E-Patra</span>
           </Link>
         </div>
       </header>

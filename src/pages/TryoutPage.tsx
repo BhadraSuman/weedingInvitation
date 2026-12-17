@@ -317,8 +317,8 @@ export const TryoutPage: React.FC = () => {
           <div className="w-8 h-8 rounded-full bg-[#8B181B] flex items-center justify-center text-white shadow-sm">
             <Sparkles className="w-4 h-4 text-[#F3E5AB]" />
           </div>
-          <span className="font-serif font-extrabold text-base sm:text-lg text-[#8B181B]">
-            UtsavPatra<span className="text-[#D4AF37]">.com</span>
+          <span className="font-serif font-extrabold text-lg sm:text-xl text-[#8B181B]">
+            Utsav<span className="text-[#D4AF37]">Patra</span>
           </span>
         </Link>
 
@@ -355,8 +355,8 @@ export const TryoutPage: React.FC = () => {
             Create Your Custom E-Patra <br className="hidden sm:inline" />
             <span className="text-[#997819] italic font-normal">Ready in 60 Seconds</span>
           </h1>
-          <p className="mt-3 text-xs sm:text-sm font-serif text-[#6E5D53] max-w-lg mx-auto leading-relaxed">
-            Enter your celebration details below. Your customized interactive invitation will generate instantly on screen with music, countdown timer, and opening envelope.
+          <p className="mt-4 text-sm sm:text-base font-serif text-[#5C4B43] max-w-lg mx-auto leading-relaxed">
+            Enter your celebration details below. Your customized interactive invitation will generate instantly with countdown timer, maps, and opening envelope.
           </p>
         </div>
 
@@ -383,9 +383,9 @@ export const TryoutPage: React.FC = () => {
                   🪔
                 </div>
                 <div>
-                  <h4 className="font-serif font-bold text-sm text-[#2C1810]">Bengali Wedding</h4>
-                  <p className="text-[11px] font-serif text-stone-500 mt-0.5">
-                    Parchment scrolls, Topor, Alpona &amp; Shehnai
+                  <h4 className="font-serif font-bold text-base text-[#2C1810]">Bengali Wedding</h4>
+                  <p className="text-xs sm:text-sm font-serif text-stone-600 mt-0.5">
+                    Parchment scrolls, Topor &amp; Alpona motifs
                   </p>
                 </div>
               </button>
@@ -404,8 +404,8 @@ export const TryoutPage: React.FC = () => {
                   🚩
                 </div>
                 <div>
-                  <h4 className="font-serif font-bold text-sm text-[#2C1810]">Shubh Vivah — North Indian Traditions</h4>
-                  <p className="text-[11px] font-serif text-stone-500 mt-0.5">
+                  <h4 className="font-serif font-bold text-base text-[#2C1810]">Shubh Vivah — North Indian Traditions</h4>
+                  <p className="text-xs sm:text-sm font-serif text-stone-600 mt-0.5">
                     Emerald Darbar, Pure Sanskrit &amp; Hindi shlokas
                   </p>
                 </div>
@@ -425,8 +425,8 @@ export const TryoutPage: React.FC = () => {
                   ✨
                 </div>
                 <div>
-                  <h4 className="font-serif font-bold text-sm text-[#2C1810]">3D Animated Vivah</h4>
-                  <p className="text-[11px] font-serif text-stone-500 mt-0.5">
+                  <h4 className="font-serif font-bold text-base text-[#2C1810]">3D Animated Vivah</h4>
+                  <p className="text-xs sm:text-sm font-serif text-stone-600 mt-0.5">
                     Pixar 3D characters, love story &amp; bouncy carnival
                   </p>
                 </div>
