@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-export const SITE_URL = 'https://utsavpatra.vercel.app';
+export const SITE_URL = 'https://utsavpatra.uddiptatech.com';
 
 export interface PageMetaOptions {
   title: string;

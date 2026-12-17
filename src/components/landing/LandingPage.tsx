@@ -48,7 +48,7 @@ export const LandingPage: React.FC = () => {
 
   const whatsappInquiryUrl = (packageTitle: string = "Celebration Invitation") => {
     const text = encodeURIComponent(
-      `Hello! I am interested in creating a digital celebration invitation on UtsavPatra.com (${packageTitle}). Could you please share more details?`
+      `Hello! I am interested in creating a digital celebration invitation on UtsavPatra (${packageTitle}). Could you please share more details?`
     );
     return `https://wa.me/916203868358?text=${text}`;
   };
@@ -63,7 +63,7 @@ export const LandingPage: React.FC = () => {
   const faqItems = [
     {
       question: "How does the UtsavPatra ordering and delivery process work?",
-      answer: "Zero complex software or tech hurdles! Simply share your event details, ceremony timings, photos, and Google Maps venue link with our team directly on WhatsApp. We design your personalized interactive invitation, provide a live staging preview for family review, and make any revisions within 2 hours. Your final invitation link (utsavpatra.com/your-event) is ready to share with 500+ guests within 24 hours."
+      answer: "Zero complex software or tech hurdles! Simply share your event details, ceremony timings, photos, and Google Maps venue link with our team directly on WhatsApp. We design your personalized interactive invitation, provide a live staging preview for family review, and make any revisions within 2 hours. Your final invitation link (utsavpatra.uddiptatech.com/your-event) is ready to share with 500+ guests within 24 hours."
     },
     {
       question: "Can UtsavPatra be customized for regional traditions across India?",
@@ -108,7 +108,7 @@ export const LandingPage: React.FC = () => {
           </div>
           <div>
             <span className="font-serif font-extrabold text-lg sm:text-xl text-[#8B181B] tracking-tight block">
-              UtsavPatra<span className="text-[#D4AF37]">.com</span>
+              Utsav<span className="text-[#D4AF37]">Patra</span>
             </span>
             <span className="text-[9px] uppercase tracking-widest text-[#997819] font-serif font-bold block -mt-1">
               উৎসবপত্র • Cultural Celebrations
@@ -230,7 +230,7 @@ export const LandingPage: React.FC = () => {
               Select Your Celebration Theme
             </h2>
             <p className="text-sm sm:text-base text-[#7A6A60] font-serif max-w-md mx-auto mt-2">
-              Every client gets a clean, dedicated URL like <code className="bg-white px-2 py-0.5 rounded text-[#8B181B] font-mono">utsavpatra.com/your-event</code> to send directly on WhatsApp.
+              Every client gets a clean, dedicated URL like <code className="bg-white px-2 py-0.5 rounded text-[#8B181B] font-mono">utsavpatra.uddiptatech.com/your-event</code> to send directly on WhatsApp.
             </p>
             {/* Inline Tryout CTA — replaces the separate section */}
             <Link
@@ -290,7 +290,7 @@ export const LandingPage: React.FC = () => {
                       {evt.badgeEmoji} {evt.cultureName.split('(')[0].trim()}
                     </div>
                     <div className="absolute bottom-3 left-3 right-3 bg-black/60 backdrop-blur-md text-white p-2 rounded-xl text-xs font-mono">
-                      utsavpatra.com/{evt.slug}
+                      utsavpatra.uddiptatech.com/{evt.slug}
                     </div>
                   </div>
 
@@ -462,7 +462,7 @@ export const LandingPage: React.FC = () => {
                 <ul className="space-y-3 text-sm font-sans text-[#4A3B32]">
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Dedicated slug: utsavpatra.com/your-name</span>
+                    <span>Dedicated slug: utsavpatra.uddiptatech.com/your-name</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -694,7 +694,7 @@ export const LandingPage: React.FC = () => {
                   Ready to Blast on WhatsApp!
                 </h4>
                 <p className="text-xs text-stone-600 font-serif leading-relaxed">
-                  Your final link <code className="bg-white px-1 text-[11px] rounded text-emerald-800 border border-emerald-200">utsavpatra.com/your-event</code> is live forever, ready for 500+ guests!
+                  Your final link <code className="bg-white px-1 text-[11px] rounded text-emerald-800 border border-emerald-200">utsavpatra.uddiptatech.com/your-event</code> is live forever, ready for 500+ guests!
                 </p>
               </div>
             </div>
@@ -923,7 +923,7 @@ export const LandingPage: React.FC = () => {
       {/* 7. Footer */}
       <footer className="py-10 text-center text-xs font-serif text-stone-500 border-t border-stone-200 bg-white/60">
         <p className="font-semibold text-stone-800 text-sm">
-          UtsavPatra.com — उत्सवपत्र • Cultural Digital Celebrations &amp; Invitations
+          utsavpatra.uddiptatech.com — उत्सवपत्र • Cultural Digital Celebrations &amp; Invitations
         </p>
         <p className="mt-1 text-[11px] text-stone-600 max-w-xl mx-auto">
           Sacred E-Patras for Indian Weddings (Bengali, Bihari, Marwari, South Indian), Annaprashan (Rice Ceremony), 1st Birthdays, and Griha Pravesh.

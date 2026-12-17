@@ -206,7 +206,7 @@ export const Footer: React.FC<FooterProps> = ({ template, lang }) => {
           </div>
 
           <div className="flex items-center justify-center gap-3 text-[11px] font-serif pt-1 opacity-80">
-            <span>Handcrafted on UtsavPatra.com</span>
+            <span>Handcrafted on utsavpatra.uddiptatech.com</span>
             <span>•</span>
             <a href="/host-dashboard" className="underline font-bold hover:opacity-100">
               👑 Event Host Portal

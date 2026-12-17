@@ -1044,7 +1044,7 @@ export const BihariMarwariWeddingView: React.FC<BihariMarwariWeddingViewProps> =
           </div>
 
           <p className="text-[11px] text-stone-500 pt-2">
-            Handcrafted with authentic cultural elegance on UtsavPatra.com
+            Handcrafted with authentic cultural elegance on utsavpatra.uddiptatech.com
           </p>
         </div>
 

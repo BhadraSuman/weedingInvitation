@@ -4,7 +4,7 @@
 export default function handler(req, res) {
   // Extract path and query
   const rawUrl = req.headers['x-forwarded-uri'] || req.url || '';
-  const parsedUrl = new URL(rawUrl, 'https://utsavpatra.vercel.app');
+  const parsedUrl = new URL(rawUrl, 'https://utsavpatra.uddiptatech.com');
   const pathParts = parsedUrl.pathname.split('/').filter(Boolean);
   const slug = (pathParts[0] || req.query.slug || '').toLowerCase();
   
@@ -14,7 +14,7 @@ export default function handler(req, res) {
                     (req.query && (req.query.to || req.query.guest)) || 
                     '';
 
-  const baseUrl = 'https://utsavpatra.vercel.app';
+  const baseUrl = 'https://utsavpatra.uddiptatech.com';
   const targetUrl = `${baseUrl}${parsedUrl.pathname}${parsedUrl.search}`;
 
   // Dedicated event registry
@@ -24,7 +24,7 @@ export default function handler(req, res) {
       category: 'Bengali Heritage Vivah',
       date: '18th December 2026',
       venue: 'The Rajbari Bawali, Kolkata',
-      image: 'https://utsavpatra.vercel.app/images/couples/bengali_cinematic.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/couples/bengali_cinematic.jpg',
       summary: 'বাঙালি শুভ বিবাহ | Sacred Lagna Patrika, 1-tap Google Maps to Rajbari Bawali, and Digital Ashirbaad.'
     },
     'sandeep-weds-priya': {
@@ -32,7 +32,7 @@ export default function handler(req, res) {
       category: 'Shubh Vivah — North Indian Royal Wedding',
       date: '28th November 2026',
       venue: 'Patliputra Heritage Palace, Patna',
-      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'पावन विवाह संस्कार | Sacred Vivah Nimantran, 1-tap Google Maps directions, and Digital Shagun.'
     },
     'mithila-vivah': {
@@ -40,7 +40,7 @@ export default function handler(req, res) {
       category: 'Mithila Vivah & Kohbar',
       date: '22nd November 2026',
       venue: 'Raj Darbhanga Palace, Bihar',
-      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'मिथिला पावन विवाह | Sacred Kohbar Folk Canvas, Maithili Vivah Geet & Royal Darbhanga Palace.'
     },
     'pot-katha': {
@@ -48,7 +48,7 @@ export default function handler(req, res) {
       category: 'Kalighat Patachitra Scroll',
       date: '12th December 2026',
       venue: 'Sovabazar Rajbari, Kolkata',
-      image: 'https://utsavpatra.vercel.app/images/couples/bengali_cinematic.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/couples/bengali_cinematic.jpg',
       summary: 'কালীঘাট পটচিত্র বিবাহগাঁথা | Hand-painted folk scroll with wooden dandi rollers & Sovabazar Rajbari celebrations.'
     },
     'shola': {
@@ -56,7 +56,7 @@ export default function handler(req, res) {
       category: 'Bengali Minimal-Luxury Shola',
       date: '12th December 2026',
       venue: 'Sovabazar Rajbari Natmandir, Kolkata',
-      image: 'https://utsavpatra.vercel.app/images/couples/bengali_cinematic.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/couples/bengali_cinematic.jpg',
       summary: 'শোভা শুভ পরিণয় | Pure Ivory Sholapith Craft, Gold-Foil Shimmer & Santiniketan Traditions.'
     },
     'rangla-punjab': {
@@ -64,7 +64,7 @@ export default function handler(req, res) {
       category: 'Rangla Punjab Dhol Wedding',
       date: '28th November 2026',
       venue: 'Heritage Haveli, Amritsar',
-      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'ਰੰਗਲਾ ਪੰਜਾਬ | 128 BPM Dhol Pulse, Swaying Parandi Tassels & High-Octane Bhangra!'
     },
     'the-wedding-gazette': {
@@ -72,7 +72,7 @@ export default function handler(req, res) {
       category: 'Vintage Broadsheet Newspaper',
       date: '12th December 2026',
       venue: 'The Heritage Townhall Lawns, Kolkata',
-      image: 'https://utsavpatra.vercel.app/images/couples/vintage_gazette.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/couples/vintage_gazette.jpg',
       summary: 'The Wedding Gazette | Retro Broadsheet Press, Halftone Photography & Front Page Nuptials.'
     },
     'the-grand-premiere': {
@@ -80,7 +80,7 @@ export default function handler(req, res) {
       category: 'Bollywood Blockbuster Premiere',
       date: '26th December 2026',
       venue: 'The Grand Palace Studios, Mumbai',
-      image: 'https://utsavpatra.vercel.app/images/couples/bollywood_poster.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/couples/bollywood_poster.jpg',
       summary: 'The Grand Premiere | 35mm Vintage Countdown, Red Carpet Gala & Sangeet Jukebox.'
     },
     'vivah-express': {
@@ -88,7 +88,7 @@ export default function handler(req, res) {
       category: 'IRCTC Vivah Special Express',
       date: '26th December 2026',
       venue: 'Vivah Dham Junction',
-      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'Vivah Express | PNR Live Status, Berth Reservation Pass & Ceremonial Stations.'
     },
     'kunal-weds-shreya': {
@@ -96,7 +96,7 @@ export default function handler(req, res) {
       category: '3D Pixar Style Animation',
       date: '18th December 2026',
       venue: 'The Oberoi Sukhvilas Spa Resort, Chandigarh',
-      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: '3D कार्टून एवं एनिमेटेड विवाह | Pixar style 3D royal mandap with floating petals & blessings.'
     },
     'aarav-annaprashan': {
@@ -104,7 +104,7 @@ export default function handler(req, res) {
       category: 'Annaprashan First Rice Ceremony',
       date: '15th October 2026',
       venue: 'Sonar Bangla Banquet, Salt Lake, Kolkata',
-      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'শুভ অন্নপ্রাশন ও মুখে ভাত | First Rice Ceremony invitation, schedule, venue directions, and blessings.'
     },
     'ananya-turns-1': {
@@ -112,7 +112,7 @@ export default function handler(req, res) {
       category: '1st Birthday Celebration',
       date: '20th November 2026',
       venue: 'Grand Crystal Ballroom, Kolkata',
-      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
+      image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'প্রথম শুভ জন্মদিন উৎসব | Join us for Princess Ananya\'s 1st birthday cake cutting, dinner & celebration!'
     }
   };

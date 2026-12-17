@@ -302,7 +302,7 @@ export const getWhatsAppOrderFromDemoUrl = (data: DemoFormData): string => {
     `📅 Date: ${data.eventDate || 'TBD'}`,
     `📍 Venue: ${data.venueName || 'TBD'}, ${data.city || 'TBD'}`,
     ``,
-    `Hello! I created a live preview on UtsavPatra by Uddipta Tech Solutions. I loved the demo and want to unlock the official permanent ad-free link (utsavpatra.com/our-event). Please share payment details!`
+    `Hello! I created a live preview on UtsavPatra by Uddipta Tech Solutions. I loved the demo and want to unlock the official permanent ad-free link (utsavpatra.uddiptatech.com/our-event). Please share payment details!`
   ].join('\n');
 
   return `https://wa.me/916203868358?text=${encodeURIComponent(message)}`;

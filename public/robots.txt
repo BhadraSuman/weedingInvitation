@@ -1,4 +1,4 @@
-# robots.txt for UtsavPatra (utsavpatra.vercel.app)
+# robots.txt for UtsavPatra (utsavpatra.uddiptatech.com)
 # India's Cultural Digital Celebration & Invitation Platform
 
 User-agent: *
@@ -34,4 +34,4 @@ User-agent: Twitterbot
 Allow: /
 
 # Sitemap Location
-Sitemap: https://utsavpatra.vercel.app/sitemap.xml
+Sitemap: https://utsavpatra.uddiptatech.com/sitemap.xml

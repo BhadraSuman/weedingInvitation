@@ -9,7 +9,7 @@ export const PersonalizedLinkSandbox: React.FC = () => {
   const coupleName = selectedEvent === 'sandeep-weds-priya' ? 'Sandeep & Priya' : 'Anirban & Deboleena';
   const eventCulture = selectedEvent === 'sandeep-weds-priya' ? 'Shubh Vivah — North Indian Traditions' : 'Bengali Shubh Bibaha';
   
-  const generatedUrl = `https://utsavpatra.vercel.app/${selectedEvent}?to=${encodeURIComponent(guestName.trim() || 'Respected Guest')}`;
+  const generatedUrl = `https://utsavpatra.uddiptatech.com/${selectedEvent}?to=${encodeURIComponent(guestName.trim() || 'Respected Guest')}`;
 
   const handleCopy = () => {
     navigator.clipboard.writeText(generatedUrl);

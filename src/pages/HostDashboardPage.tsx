@@ -356,7 +356,7 @@ export const HostDashboardPage: React.FC = () => {
 
   const getPersonalizedUrl = (guestName: string) => {
     const encoded = encodeURIComponent(guestName);
-    return `https://utsavpatra.vercel.app/${selectedEventSlug}?to=${encoded}`;
+    return `https://utsavpatra.uddiptatech.com/${selectedEventSlug}?to=${encoded}`;
   };
 
   const handleCopy = (id: string, url: string) => {
