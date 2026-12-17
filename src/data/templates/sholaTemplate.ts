@@ -42,7 +42,7 @@ export const sholaTemplate: CulturalTemplate = {
     familySignoff: '॥ With warm regards from Chattopadhyay & Mukherjee Families ॥',
     nativeFamilySignoff: '॥ নিমন্ত্রণকারী: চট্টোপাধ্যায় ও মুখোপাধ্যায় পরিবার ॥'
   },
-  targetDate: '2026-12-12T18:45:00+05:30',
+  targetDate: '2027-12-12T18:45:00+05:30',
   targetDateNative: '২৬ অগ্রহায়ণ ১৪৩৩ | গোধূলি লগ্ন সন্ধ্যা ০৬:৪৫',
   groom: {
     name: 'Anindya Chattopadhyay',
@@ -80,8 +80,8 @@ export const sholaTemplate: CulturalTemplate = {
       nativeTitle: '১ম পর্ব • আইবুড়োভাত',
       tagline: 'Feast of Bachelorhood & Family Blessings',
       nativeTagline: 'পরিবারের স্নেহাশিস ও ঐতিহ্যবাহী পঞ্চব্যঞ্জন ভোজ',
-      date: '10 Dec 2026',
-      nativeDate: '১০ ডিসেম্বর ২০২৬, বুধবার',
+      date: '10 Dec 2027',
+      nativeDate: '১০ ডিসেম্বর ২০২৭, বুধবার',
       time: '12:30 PM Onwards',
       nativeTime: 'দুপুর ১২:৩০ ঘটিকা',
       venueName: 'Santiniketan Kuthi, Bolpur, Birbhum',
@@ -95,7 +95,7 @@ export const sholaTemplate: CulturalTemplate = {
       nativeDescription: 'ঘরোয়া আবহে গান-আড্ডা, প্রিয়জনদের স্নেহাশিস ও খাঁটি বাঙালি খাবারের আয়োজন।',
       highlights: ['Panchabyanajan Feast', 'Esraj Recital', 'Childhood Memories'],
       nativeHighlights: ['ঐতিহ্যবাহী পঞ্চব্যঞ্জন ভোজ', 'এসরাজ বাদন', 'মধুর স্মৃতিচারণ'],
-      calendarTimes: { start: '2026-12-10T12:30:00', end: '2026-12-10T16:00:00' }
+      calendarTimes: { start: '2027-12-10T12:30:00', end: '2027-12-10T16:00:00' }
     },
     {
       id: 'shola-ev-2',
@@ -104,8 +104,8 @@ export const sholaTemplate: CulturalTemplate = {
       nativeTitle: '২য় পর্ব • গায়ে হলুদ',
       tagline: 'The Auspicious Turmeric Blessing',
       nativeTagline: 'কাঁচা হলুদ ও সুবাসিত চন্দনের স্পর্শে মাঙ্গলিক স্নান',
-      date: '11 Dec 2026',
-      nativeDate: '১১ ডিসেম্বর ২০২৬, বৃহস্পতিবার',
+      date: '11 Dec 2027',
+      nativeDate: '১১ ডিসেম্বর ২০২৭, বৃহস্পতিবার',
       time: '09:30 AM Onwards',
       nativeTime: 'সকাল ০৯:৩০ ঘটিকা',
       venueName: 'Amrakunja Grounds, Santiniketan',
@@ -119,7 +119,7 @@ export const sholaTemplate: CulturalTemplate = {
       nativeDescription: 'শালবনের স্নিগ্ধ ছায়ায় গাঁদা ফুলের তোরণে মোড়া সকালের আনন্দময় হলুদ অনুষ্ঠান।',
       highlights: ['Fresh Turmeric Touch', 'Baul Folk Ballads', 'Kolkata Tattwa Unveiling'],
       nativeHighlights: ['কাঁচা হলুদ ও চন্দন লেপন', 'বাউল লোকগান', 'তত্ত্বের নৈবেদ্য প্রদর্শন'],
-      calendarTimes: { start: '2026-12-11T09:30:00', end: '2026-12-11T13:30:00' }
+      calendarTimes: { start: '2027-12-11T09:30:00', end: '2027-12-11T13:30:00' }
     },
     {
       id: 'shola-ev-3',
@@ -128,8 +128,8 @@ export const sholaTemplate: CulturalTemplate = {
       nativeTitle: '৩য় পর্ব • শুভ বিবাহ ও সাতপাক',
       tagline: 'Sacred Vows, Kanyadaan & Sindoor Daan',
       nativeTagline: 'শোভাবাজার রাজবাড়ি নাটমন্দিরে শুভ দৃষ্টি, মালা বদল ও সাতপাক',
-      date: '12 Dec 2026',
-      nativeDate: '১২ ডিসেম্বর ২০২৬, শুক্রবার',
+      date: '12 Dec 2027',
+      nativeDate: '১২ ডিসেম্বর ২০২৭, শুক্রবার',
       time: '06:45 PM (Godhuli Lagna)',
       nativeTime: 'সন্ধ্যা ০৬:৪৫ ঘটিকা (গোধূলি লগ্ন)',
       venueName: 'Sovabazar Rajbari Natmandir, Kolkata',
@@ -143,7 +143,7 @@ export const sholaTemplate: CulturalTemplate = {
       nativeDescription: 'ঐতিহাসিক রাজবাড়ির নাটমন্দিরে শোলার শুভ্রতার মাঝে অগ্নিসাক্ষী সাতপাক ও সিঁদুর দান।',
       highlights: ['Saat Paak & Shubho Drishti', 'Sindoor Daan', 'Shola Topor Crowning'],
       nativeHighlights: ['সাতপাক ও শুভ দৃষ্টি', 'শোলার টোপর ও মুকুট বরণ', 'সিঁদুর দান ও লাজাহোম'],
-      calendarTimes: { start: '2026-12-12T18:45:00', end: '2026-12-13T01:30:00' }
+      calendarTimes: { start: '2027-12-12T18:45:00', end: '2027-12-13T01:30:00' }
     },
     {
       id: 'shola-ev-4',
@@ -152,8 +152,8 @@ export const sholaTemplate: CulturalTemplate = {
       nativeTitle: '৪র্থ পর্ব • প্রীতিভোজ ও বৌভাত',
       tagline: 'Grand Reception & Heritage Dinner',
       nativeTagline: 'নববধূর শুভাগমন ও বিশিষ্ট সান্ধ্যকালীন সংবর্ধনা',
-      date: '14 Dec 2026',
-      nativeDate: '১৪ ডিসেম্বর ২০২৬, রবিবার',
+      date: '14 Dec 2027',
+      nativeDate: '১৪ ডিসেম্বর ২০২৭, রবিবার',
       time: '07:30 PM Onwards',
       nativeTime: 'রাত্রি ০৭:৩০ ঘটিকা',
       venueName: 'The Glasshouse Pavilion, Kolkata',
@@ -167,7 +167,7 @@ export const sholaTemplate: CulturalTemplate = {
       nativeDescription: 'বিশিষ্ট সুরকারদের সান্ধ্য আসর এবং শেফ দ্বারা সাজানো বাংলার বিশিষ্ট রাজকীয় ভোজ।',
       highlights: ['Chamber Orchestra', 'Royal Bengali Menu', 'Couple First Dance'],
       nativeHighlights: ['শাস্ত্রীয় রাগ আসর', 'ঐতিহ্যবাহী রাজকীয় প্রীতিভোজ', 'শুভ সন্ধ্যাযাপন'],
-      calendarTimes: { start: '2026-12-14T19:30:00', end: '2026-12-14T23:45:00' }
+      calendarTimes: { start: '2027-12-14T19:30:00', end: '2027-12-14T23:45:00' }
     }
   ],
   venue: {

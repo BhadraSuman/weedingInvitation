@@ -129,9 +129,10 @@ export const BollywoodPremiereView: React.FC<BollywoodPremiereViewProps> = ({
       `👤 *Star Guest:* ${name}\n` +
       `🎟️ *Reserved Seats:* ${seats}\n` +
       `🍿 *Snack Preference:* ${snack}\n\n` +
-      `See you on 26th December 2026 on the Red Carpet!`;
+      `See you on 26th December 2027 on the Red Carpet!`;
 
-    const targetNumber = '916203868358';
+    const hostNumber = template?.rsvpContacts?.[0]?.whatsappNumber?.replace(/[^0-9]/g, '');
+    const targetNumber = hostNumber || '916203868358';
     const waUrl = `https://api.whatsapp.com/send?phone=${targetNumber}&text=${encodeURIComponent(msg)}`;
     window.open(waUrl, '_blank');
   };
@@ -269,7 +270,7 @@ export const BollywoodPremiereView: React.FC<BollywoodPremiereViewProps> = ({
                   style={{ fontFamily: "'Barlow Condensed', sans-serif" }}
                 >
                   ★ OFFICIAL SELECTION ★<br />
-                  <span className="text-white text-[9px] tracking-[0.1em]">MOST ANTICIPATED NUPTIALS 2026</span>
+                  <span className="text-white text-[9px] tracking-[0.1em]">MOST ANTICIPATED NUPTIALS 2027</span>
                 </span>
               </div>
             </div>
@@ -326,7 +327,7 @@ export const BollywoodPremiereView: React.FC<BollywoodPremiereViewProps> = ({
               <span className="text-white font-bold">KISMET</span> • WARDROBE & COSTUMES BY{' '}
               <span className="text-white font-bold">CHANDNI CHOWK ATELIER</span> • CHOREOGRAPHY BY{' '}
               <span className="text-white font-bold">LATE NIGHT COUSINS CLUB</span> • WORLDWIDE SATELLITE & MANDAP RELEASE:{' '}
-              <span className="text-[#F2CA50] font-bold">26 DECEMBER 2026</span>
+              <span className="text-[#F2CA50] font-bold">26 DECEMBER 2027</span>
             </p>
           </div>
         </section>
@@ -395,7 +396,7 @@ export const BollywoodPremiereView: React.FC<BollywoodPremiereViewProps> = ({
                   >
                     Sangeet Dance Battle: Soundtrack Launch
                   </h3>
-                  <span className="text-xs text-[#F2CA50] font-medium font-mono">24 Dec 2026 • 7:00 PM IST Onwards</span>
+                  <span className="text-xs text-[#F2CA50] font-medium font-mono">24 Dec 2027 • 7:00 PM IST Onwards</span>
                 </div>
                 <Radio className="w-6 h-6 text-[#F2CA50] shrink-0" />
               </div>
@@ -449,7 +450,7 @@ export const BollywoodPremiereView: React.FC<BollywoodPremiereViewProps> = ({
                   >
                     Haldi Chronicles: The Yellow Sunshine
                   </h3>
-                  <span className="text-xs text-[#FFC461] font-medium font-mono">25 Dec 2026 • 10:30 AM Matinee</span>
+                  <span className="text-xs text-[#FFC461] font-medium font-mono">25 Dec 2027 • 10:30 AM Matinee</span>
                 </div>
                 <Sparkles className="w-6 h-6 text-[#FFC461] shrink-0" />
               </div>
@@ -505,7 +506,7 @@ export const BollywoodPremiereView: React.FC<BollywoodPremiereViewProps> = ({
                   >
                     The Main Premiere: 7 Sacred Pheras
                   </h3>
-                  <span className="text-xs text-[#F2CA50] font-semibold font-mono">26 Dec 2026 • 6:30 PM (Godhuli Vela)</span>
+                  <span className="text-xs text-[#F2CA50] font-semibold font-mono">26 Dec 2027 • 6:30 PM (Godhuli Vela)</span>
                 </div>
                 <Film className="w-6 h-6 text-[#FFDAD4] shrink-0" />
               </div>
@@ -850,7 +851,7 @@ export const BollywoodPremiereView: React.FC<BollywoodPremiereViewProps> = ({
                   ))}
                 </div>
                 <span className="text-[9px] text-[#99907C] tracking-[0.4em] uppercase font-mono mt-1">
-                  PKK-2026-MANDAP-TKT
+                  PKK-2027-MANDAP-TKT
                 </span>
               </div>
             </div>
@@ -875,7 +876,7 @@ export const BollywoodPremiereView: React.FC<BollywoodPremiereViewProps> = ({
               <span>BOOK PREMIERE PASS (RSVP VIA WHATSAPP)</span>
             </button>
             <p className="text-xs text-center text-[#99907C] font-mono">
-              Admit One Parivaar. Strictly No Spoilers Before 26 December 2026.
+              Admit One Parivaar. Strictly No Spoilers Before 26 December 2027.
             </p>
           </div>
         </section>

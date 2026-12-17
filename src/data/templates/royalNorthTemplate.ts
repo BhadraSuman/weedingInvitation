@@ -42,8 +42,8 @@ export const royalNorthTemplate: CulturalTemplate = {
     familySignoff: '॥ Awaiting Your Blessings — Kshatriya & Paruthi Families ॥',
     nativeFamilySignoff: '॥ दर्शनाभिलाषी — क्षत्रिय एवं पारुथी परिवार ॥'
   },
-  targetDate: '2026-12-14T19:30:00+05:30',
-  targetDateNative: 'सोमवार, १४ दिसम्बर २०२६ | सायं ७:३० बजे',
+  targetDate: '2027-12-14T19:30:00+05:30',
+  targetDateNative: 'सोमवार, १४ दिसम्बर २०२৭ | सायं ७:३० बजे',
   groom: {
     name: 'Ayush Kshatriya',
     nativeName: 'आयुष क्षत्रिय',
@@ -80,8 +80,8 @@ export const royalNorthTemplate: CulturalTemplate = {
       nativeTitle: 'हल्दी कार्निवल',
       tagline: 'Turning Yellow for Bright Beginnings',
       nativeTagline: 'हल्दी का उबटन और खुशियों की फुहार',
-      date: 'Sunday, 13th December 2026',
-      nativeDate: 'रविवार, १३ दिसम्बर २०२६',
+      date: 'Sunday, 13th December 2027',
+      nativeDate: 'रविवार, १३ दिसम्बर २०२৭',
       time: '11:00 AM Onwards',
       nativeTime: 'प्रातः ११:०० बजे से',
       venueName: 'Poolside Lawn, Shawn Elizey',
@@ -95,7 +95,7 @@ export const royalNorthTemplate: CulturalTemplate = {
       nativeDescription: 'वर-वधू को शुभ हल्दी का लेप, फूलों की बारिश, ढोलक की थाप और रंग-बिरंगे कार्निवल का आनंद।',
       highlights: ['Flower Petal Rain', 'Live Dhol & Punjabi Boliyan', 'Chaat & Mocktail Counters'],
       nativeHighlights: ['पुष्प वर्षा', 'लाइव ढोलक और लोकगीत', 'चाट एवं ठंडाई बार'],
-      calendarTimes: { start: '20261213T053000Z', end: '20261213T093000Z' }
+      calendarTimes: { start: '20271213T053000Z', end: '20271213T093000Z' }
     },
     {
       id: 'rn-event-2',
@@ -104,8 +104,8 @@ export const royalNorthTemplate: CulturalTemplate = {
       nativeTitle: 'संगीत संध्या एवं अंगूठी रस्म',
       tagline: 'Where Beats Meet Hearts & Memories Are Made',
       nativeTagline: 'सुरों का संगम और सुरमयी रात',
-      date: 'Sunday, 13th December 2026',
-      nativeDate: 'रविवार, १३ दिसम्बर २०२६',
+      date: 'Sunday, 13th December 2027',
+      nativeDate: 'रविवार, १३ दिसम्बर २०२৭',
       time: '07:30 PM Onwards',
       nativeTime: 'सायं ७:३० बजे से',
       venueName: 'The Grand Ballroom, Shawn Elizey',
@@ -119,7 +119,7 @@ export const royalNorthTemplate: CulturalTemplate = {
       nativeDescription: 'दोनों परिवारों के मनमोहक नृत्य, अंगूठी पहनाने की रस्म और धमाकेदार संगीत का उत्सव।',
       highlights: ['Couple First Dance', 'Family Performances', 'Celebrity DJ Night'],
       nativeHighlights: ['युगल नृत्य', 'पारिवारिक प्रस्तुतियां', 'डीजे नाइट'],
-      calendarTimes: { start: '20261213T140000Z', end: '20261213T190000Z' }
+      calendarTimes: { start: '20271213T140000Z', end: '20271213T190000Z' }
     },
     {
       id: 'rn-event-3',
@@ -128,8 +128,8 @@ export const royalNorthTemplate: CulturalTemplate = {
       nativeTitle: 'बारात प्रस्थान एवं शुभ विवाह',
       tagline: 'Dancing Into Forever with Love & Laughter',
       nativeTagline: 'शाही बारात, जयमाला एवं सात फेरे',
-      date: 'Monday, 14th December 2026',
-      nativeDate: 'सोमवार, १४ दिसम्बर २०२६',
+      date: 'Monday, 14th December 2027',
+      nativeDate: 'सोमवार, १४ दिसम्बर २०२৭',
       time: 'Baraat: 6:00 PM | Varmala: 8:30 PM',
       nativeTime: 'बारात: सायं ६:०० | जयमाला: रात्रि ८:३०',
       venueName: 'The Royal Mandap, Shawn Elizey',
@@ -143,7 +143,7 @@ export const royalNorthTemplate: CulturalTemplate = {
       nativeDescription: 'शाही बारात आगमन, भव्य वरमाला, पवित्र अग्नि के सात फेरे और सिन्दूर दान के साथ पावन परिणय।',
       highlights: ['Grand Elephant/Vintage Baraat', 'Fireworks Varmala', 'Vedic Saat Phere'],
       nativeHighlights: ['शाही बारात', 'आतिशबाजी संग जयमाला', 'पवित्र सात फेरे'],
-      calendarTimes: { start: '20261214T123000Z', end: '20261214T183000Z' }
+      calendarTimes: { start: '20271214T123000Z', end: '20271214T183000Z' }
     }
   ],
   venue: {

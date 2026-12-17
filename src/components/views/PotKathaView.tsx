@@ -517,7 +517,7 @@ export const PotKathaView: React.FC<PotKathaViewProps> = ({
                   {isNative ? 'আইবুড়োভাত উৎসব' : 'Aiburobhat Feast'}
                 </span>
                 <span className="text-xs text-[#5a403d]">
-                  {isNative ? '১০ ডিসেম্বর ২০২৬ • দুপুর ১২:৩০ ঘটিকা' : '10 Dec 2026 • 12:30 PM Onwards'}
+                  {isNative ? '১০ ডিসেম্বর ২০২৭ • দুপুর ১২:৩০ ঘটিকা' : '10 Dec 2027 • 12:30 PM Onwards'}
                 </span>
                 <span className="text-xs text-[#6f4c00] font-semibold">
                   {isNative ? 'কন্যার পৈতৃক ভবন, বালিগঞ্জ' : 'Bride Residence, Ballygunge'}
@@ -535,7 +535,7 @@ export const PotKathaView: React.FC<PotKathaViewProps> = ({
                   {isNative ? 'গায়ে হলুদ ও তত্ত্ব বিনিময়' : 'Gaye Holud & Tattwa'}
                 </span>
                 <span className="text-xs text-[#5a403d]">
-                  {isNative ? '১১ ডিসেম্বর ২০২৬ • সকাল ০৯:০০ ঘটিকা' : '11 Dec 2026 • 09:00 AM'}
+                  {isNative ? '১১ ডিসেম্বর ২০২৭ • সকাল ০৯:০০ ঘটিকা' : '11 Dec 2027 • 09:00 AM'}
                 </span>
                 <span className="text-xs text-[#485f84] font-semibold">
                   {isNative ? 'সুগন্ধি চন্দন ও মঙ্গল শঙ্খধ্বনি সহ' : 'Fragrant Chandan & Conch Sounds'}
@@ -553,7 +553,7 @@ export const PotKathaView: React.FC<PotKathaViewProps> = ({
                   {isNative ? 'শুভ বিবাহ ও সাতপাক' : 'Shuvo Bibaho & Saat Paak'}
                 </span>
                 <span className="text-xs text-[#930306] font-semibold">
-                  {isNative ? '১২ ডিসেম্বর ২০২৬ • গোধূলিলগ্ন সন্ধ্যা ০৬:৪৫' : '12 Dec 2026 • Godhuli Lagna 06:45 PM'}
+                  {isNative ? '১২ ডিসেম্বর ২০২৭ • গোধূলিলগ্ন সন্ধ্যা ০৬:৪৫' : '12 Dec 2027 • Godhuli Lagna 06:45 PM'}
                 </span>
                 <span className="text-xs text-[#a51611] font-bold">
                   {isNative ? 'শোভাবাজার ঐতিহ্যবাহী রাজবাড়ি, কলকাতা' : 'Sovabazar Rajbari Natmandir, Kolkata'}
@@ -571,7 +571,7 @@ export const PotKathaView: React.FC<PotKathaViewProps> = ({
                   {isNative ? 'প্রীতিভোজ ও বৌভাত' : 'Bou Bhaat & Reception'}
                 </span>
                 <span className="text-xs text-[#5a403d]">
-                  {isNative ? '১৪ ডিসেম্বর ২০২৬ • রাত্রি ০৭:৩০ ঘটিকা' : '14 Dec 2026 • 07:30 PM Onwards'}
+                  {isNative ? '১৪ ডিসেম্বর ২০২৭ • রাত্রি ০৭:৩০ ঘটিকা' : '14 Dec 2027 • 07:30 PM Onwards'}
                 </span>
                 <span className="text-xs text-[#8e6300] font-semibold">
                   {isNative ? 'বরযাত্রী বরণ ও রাজকীয় ভোজসভা' : 'Grand Nuptial Dinner Reception'}

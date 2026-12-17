@@ -168,7 +168,7 @@ export const ModernMinimalWeddingView: React.FC<ModernMinimalWeddingViewProps> =
           <SectionReveal direction="up" delay={80}>
             <div className="inline-flex flex-wrap items-center justify-center gap-3 mt-2 text-xs font-sans tracking-widest uppercase text-[#1E3A2F]">
               <span className="px-4 py-1.5 rounded-full bg-[#F9F7F2] border border-stone-200 hover:border-[#4A7C59] transition-colors">
-                December 20, 2026
+                December 20, 2027
               </span>
               <span className="px-4 py-1.5 rounded-full bg-[#F9F7F2] border border-stone-200 hover:border-[#4A7C59] transition-colors">
                 Cabo Serai, South Goa

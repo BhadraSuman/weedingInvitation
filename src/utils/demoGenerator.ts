@@ -17,7 +17,7 @@ export interface DemoFormData {
   createdAt?: number;    // Timestamp in ms for 24-hr expiry
 
   // Theme-Specific Customization Fields
-  trainName?: string;          // vivah_express: e.g. "BHARAT VIVAH EXPRESS #2026"
+  trainName?: string;          // vivah_express: e.g. "BHARAT VIVAH EXPRESS #2027"
   trainPnr?: string;           // vivah_express: e.g. "2612-ANIDEB"
   newspaperHeadline?: string;  // wedding_gazette: e.g. "ANIRBAN & DEBOLEENA TO TIE THE KNOT; CITY BRACES FOR BIRIYANI!"
   newspaperSubhead?: string;   // wedding_gazette: e.g. "Seven Sacred Pheras Scheduled Under Auspicious Constellation"
@@ -34,7 +34,7 @@ export const defaultDemoData: DemoFormData = {
   groomName: 'Rahul',
   brideName: 'Pooja',
   childName: 'Aarav',
-  eventDate: '2026-12-15',
+  eventDate: '2027-12-15',
   eventTime: '07:00 PM',
   venueName: 'The Heritage Grand Palace',
   city: 'Kolkata',

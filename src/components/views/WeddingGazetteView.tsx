@@ -239,7 +239,7 @@ export const WeddingGazetteView: React.FC<WeddingGazetteViewProps> = ({
   const vivahEvent = events.find(e => e.key === 'wedding' || e.key === 'vivah') || events[1] || events[0];
   const receptionEvent = events.find(e => e.key === 'reception') || events[2] || events[events.length - 1];
 
-  const mainDateStr = template?.targetDateNative || (template?.targetDate ? new Date(template.targetDate).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '12 Dec 2026');
+  const mainDateStr = template?.targetDateNative || (template?.targetDate ? new Date(template.targetDate).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '12 Dec 2027');
   const mainVenueName = template?.venue?.name || 'The Heritage Rajbari';
 
   const handleAddToCalendar = (title: string, isoDate: string) => {
@@ -282,7 +282,7 @@ export const WeddingGazetteView: React.FC<WeddingGazetteViewProps> = ({
   // Dynamic Headline by language
   const headlines = {
     en: {
-      edition: 'THE SPECIAL EDITION • AUTUMN 2026',
+      edition: 'THE SPECIAL EDITION • AUTUMN 2027',
       subdeck: customSubhead || 'Seven sacred pheras scheduled under auspicious planetary alignment; lifelong bachelorhood officially declared an endangered species.',
       mainTitle: customHeadline || `${groom.toUpperCase()} & ${bride.toUpperCase()} TO TIE THE KNOT; CITY BRACES FOR BIRIYANI!`,
       articleTitle: `A CHRONICLE OF TWO HEARTS: ${groom.toUpperCase()} & ${bride.toUpperCase()}'S SACRED MATRIMONY`,
@@ -302,7 +302,7 @@ export const WeddingGazetteView: React.FC<WeddingGazetteViewProps> = ({
       groomQuote: `"কলকাতা বিরিয়ানির প্রতিটি প্লেটে সোনালী ভাজা আলুর উপস্থিতি এই বৈবাহিক চুক্তির প্রধান শর্ত ছিল।" — ${groom}`
     },
     hi: {
-      edition: 'विशेष वैवाहिक संस्करण • शरद ऋतु २०२६',
+      edition: 'विशेष वैवाहिक संस्करण • शरद ऋतु २०२৭',
       subdeck: customSubhead || 'शुभ लग्न और वैदिक मंत्रोच्चार के साथ सात फेरों की घोषणा; बैचलरहुड की विदाई समारोह शुरू।',
       mainTitle: customHeadline || `${groom} एवं ${bride} का शुभ विवाह; कोलकाता में जश्न का ऐलान!`,
       articleTitle: `दो दिलों की अमर दास्तान: ${groom} और ${bride} के सात जन्मों का बंधन`,
@@ -681,7 +681,7 @@ export const WeddingGazetteView: React.FC<WeddingGazetteViewProps> = ({
                   Bachelor status formally revoked by order of council. Candidate will present himself for final family feast (Aiburobhat) followed by unrestrained rhythmic choreography.
                 </p>
                 <div className="flex flex-wrap gap-2 text-[#1C1C16] font-mono text-[11px] mb-3 bg-[#F2EEE4] p-2 rounded border border-[#1C1C16]/10">
-                  <span><strong>DATE:</strong> {sangeetEvent?.date || '11 Dec 2026'}</span>
+                  <span><strong>DATE:</strong> {sangeetEvent?.date || '11 Dec 2027'}</span>
                   <span>•</span>
                   <span><strong>DRESS:</strong> {sangeetEvent?.dressCode || 'Handloom Tussar & Kurtas'}</span>
                   <span>•</span>
@@ -690,7 +690,7 @@ export const WeddingGazetteView: React.FC<WeddingGazetteViewProps> = ({
               </div>
               <button
                 type="button"
-                onClick={() => handleAddToCalendar(sangeetEvent?.title || 'Aiburobhat & Sangeet', sangeetEvent?.calendarTimes?.start || '2026-12-11T18:00:00')}
+                onClick={() => handleAddToCalendar(sangeetEvent?.title || 'Aiburobhat & Sangeet', sangeetEvent?.calendarTimes?.start || '2027-12-11T18:00:00')}
                 className="self-start flex items-center gap-1.5 bg-[#1C1C16] text-[#FDF9EF] font-mono text-[10px] uppercase px-3 py-1.5 rounded transition-transform active:scale-95 shadow-sm hover:bg-[#B51C12]"
               >
                 <Calendar className="w-3.5 h-3.5" />
@@ -724,7 +724,7 @@ export const WeddingGazetteView: React.FC<WeddingGazetteViewProps> = ({
               </div>
               <button
                 type="button"
-                onClick={() => handleAddToCalendar(vivahEvent?.title || 'Shubh Vivah Nuptials', vivahEvent?.calendarTimes?.start || (template?.targetDate || '2026-12-12T18:45:00'))}
+                onClick={() => handleAddToCalendar(vivahEvent?.title || 'Shubh Vivah Nuptials', vivahEvent?.calendarTimes?.start || (template?.targetDate || '2027-12-12T18:45:00'))}
                 className="self-start flex items-center gap-1.5 bg-[#B51C12] text-white font-mono text-[10px] uppercase px-3 py-1.5 rounded transition-transform active:scale-95 shadow-sm hover:bg-[#1C1C16]"
               >
                 <Clock className="w-3.5 h-3.5" />
@@ -749,7 +749,7 @@ export const WeddingGazetteView: React.FC<WeddingGazetteViewProps> = ({
                   Generous provisions of Kolkata Mutton Rezala, Bhetki Paturi, and hot syrupy sweets prepared for guests of honor. Tight waistbands strictly discouraged.
                 </p>
                 <div className="flex flex-wrap gap-2 text-[#1C1C16] font-mono text-[11px] mb-3 bg-[#F2EEE4] p-2 rounded border border-[#1C1C16]/10">
-                  <span><strong>DATE:</strong> {receptionEvent?.date || '13 Dec 2026'}</span>
+                  <span><strong>DATE:</strong> {receptionEvent?.date || '13 Dec 2027'}</span>
                   <span>•</span>
                   <span><strong>DINNER:</strong> {receptionEvent?.time || '7:30 PM Till Midnight'}</span>
                   <span>•</span>
@@ -758,7 +758,7 @@ export const WeddingGazetteView: React.FC<WeddingGazetteViewProps> = ({
               </div>
               <button
                 type="button"
-                onClick={() => handleAddToCalendar(receptionEvent?.title || 'Royal Reception & Feast', receptionEvent?.calendarTimes?.start || '2026-12-13T19:30:00')}
+                onClick={() => handleAddToCalendar(receptionEvent?.title || 'Royal Reception & Feast', receptionEvent?.calendarTimes?.start || '2027-12-13T19:30:00')}
                 className="self-start flex items-center gap-1.5 bg-[#1C1C16] text-[#FDF9EF] font-mono text-[10px] uppercase px-3 py-1.5 rounded transition-transform active:scale-95 shadow-sm hover:bg-[#B51C12]"
               >
                 <Calendar className="w-3.5 h-3.5" />
@@ -820,7 +820,7 @@ export const WeddingGazetteView: React.FC<WeddingGazetteViewProps> = ({
                   IN LOVING MEMORY OF BACHELORHOOD
                 </h4>
                 <div className="font-mono text-[10px] text-[#B51C12] mb-2">
-                  (BORN CIRCA 1995 — SOLEMNLY DEPARTED 2026)
+                  (BORN CIRCA 1995 — SOLEMNLY DEPARTED 2027)
                 </div>
                 <p className="text-xs text-[#1C1C16]/75 italic mb-2 leading-relaxed font-serif">
                   Survived by unmade mattresses, 2 AM video game lobbies, spontaneous road trips, and questionable kitchen experiments. Rejoicing in its place is blissful domestic partnership, gourmet dinners, and joint calendar invites.
@@ -1162,7 +1162,7 @@ export const WeddingGazetteView: React.FC<WeddingGazetteViewProps> = ({
             Published with love, laughter, and an excess of Kolkata sweets. All rights to happiness reserved.
           </p>
           <span className="font-mono text-[10px] tracking-widest uppercase text-[#B51C12] font-bold">
-            PRINTED AT PRESS BUREAU • EDITION 2026
+            PRINTED AT PRESS BUREAU • EDITION 2027
           </span>
         </footer>
       </main>

@@ -30,7 +30,7 @@ export const vivahExpressTemplate: CulturalTemplate = {
     theme: 'vivah_express'
   },
   quotes: {
-    invocation: '🚂 ॥ BHARAT VIVAH EXPRESS • IRCTC SPECIAL #2026 ॥ 🚂',
+    invocation: '🚂 ॥ BHARAT VIVAH EXPRESS • IRCTC SPECIAL #2027 ॥ 🚂',
     subInvocation: 'From Single Life (SGL) to Married Life (MRD)',
     verse: 'जीवन की सबसे खूबसूरत रेल यात्रा का आरंभ!\n\n"PNR: 2612-ANIDEB • Class: 1A (Pure Love)\nCoach B-1 • Berth 72 (Window Seat to Forever)\nStatus: Confirmed (CNF) • Zero Cancellation Allowed."',
     verseTranslation: 'Fare: ₹0.00 (Pure Blessings & Love). Departure on time with green signal from family.',
@@ -42,8 +42,8 @@ export const vivahExpressTemplate: CulturalTemplate = {
     familySignoff: '॥ Station Master & Chief Hosts: The Sharma & Verma Families ॥',
     nativeFamilySignoff: '॥ स्नेहपूर्वक आमंत्रण — शर्मा एवं वर्मा परिवार ॥'
   },
-  targetDate: '2026-12-26T18:30:00+05:30',
-  targetDateNative: 'शनिवार, २६ दिसम्बर २०२६ | सायं ६:३० बजे',
+  targetDate: '2027-12-26T18:30:00+05:30',
+  targetDateNative: 'शनिवार, २६ दिसम्बर २०२৭ | सायं ६:३० बजे',
   groom: {
     name: 'Sandeep Sharma',
     nativeName: 'संदीप शर्मा',
@@ -94,8 +94,8 @@ export const vivahExpressTemplate: CulturalTemplate = {
       nativeTitle: 'स्टेशन १: हल्दी जंक्शन (शुभ आगमन)',
       tagline: 'Platform 1 • Yellow Alert & Marigold Welcome',
       nativeTagline: 'प्लेटफॉर्म १ • पीतांबरी हल्दी एवं फूलों का स्वागत',
-      date: 'Thursday, 24 December 2026',
-      nativeDate: 'गुरुवार, २४ दिसम्बर २०२६',
+      date: 'Thursday, 24 December 2027',
+      nativeDate: 'गुरुवार, २४ दिसम्बर २०२৭',
       time: '10:00 AM Departure',
       nativeTime: 'प्रातः १०:०० बजे प्रस्थान',
       venueName: 'Station Garden Courtyard',
@@ -109,7 +109,7 @@ export const vivahExpressTemplate: CulturalTemplate = {
       nativeDescription: 'सफर का पहला मंगल पड़ाव! सुगंधित उबटन, ठंडाई और पारंपरिक मंगल गीतों की मधुर गूंज।',
       highlights: ['Special IRCTC Kulhad Chai', 'Organic Turmeric Bar', 'Folk Dholak'],
       nativeHighlights: ['कुल्हड़ चाय', 'हल्दी बार', 'ढोलक की थाप'],
-      calendarTimes: { start: '20261224T043000Z', end: '20261224T083000Z' }
+      calendarTimes: { start: '20271224T043000Z', end: '20271224T083000Z' }
     },
     {
       id: 'stn2-sangeet',
@@ -118,8 +118,8 @@ export const vivahExpressTemplate: CulturalTemplate = {
       nativeTitle: 'स्टेशन २: संगीत सेंट्रल (धमाकेदार नॉन-स्टॉप)',
       tagline: 'Platform 2 • High Voltage Dance & DJ Night',
       nativeTagline: 'प्लेटफॉर्म २ • रॉकस्टार डांस एवं डीजे नाइट',
-      date: 'Friday, 25 December 2026',
-      nativeDate: 'शुक्रवार, २५ दिसम्बर २०२६',
+      date: 'Friday, 25 December 2027',
+      nativeDate: 'शुक्रवार, २५ दिसम्बर २०२৭',
       time: '07:00 PM to Midnight',
       nativeTime: 'सायं ७:०० बजे से मध्यरात्रि तक',
       venueName: 'The Junction Grand Ballroom',
@@ -133,7 +133,7 @@ export const vivahExpressTemplate: CulturalTemplate = {
       nativeDescription: 'दोनों परिवारों की जोशीली प्रस्तुतियां, ग्रीन सिग्नल डीजे बीट्स और शाही जलपान।',
       highlights: ['Dance Antakshari', 'Live Street Food Counters', 'DJ Tracklist'],
       nativeHighlights: ['अंताक्षरी जुगलबंदी', 'स्ट्रीट फूड ठेला', 'डीजे पार्टी'],
-      calendarTimes: { start: '20261225T133000Z', end: '20261225T183000Z' }
+      calendarTimes: { start: '20271225T133000Z', end: '20271225T183000Z' }
     },
     {
       id: 'stn3-vivah',
@@ -142,8 +142,8 @@ export const vivahExpressTemplate: CulturalTemplate = {
       nativeTitle: 'टर्मिनल: विवाह धाम (पावन सात फेरे)',
       tagline: 'Platform 7 • The 7 Sacred Pheras to Eternity',
       nativeTagline: 'प्लेटफॉर्म ७ • सात पावन वचनों के साथ सुखद जीवन का आरंभ',
-      date: 'Saturday, 26 December 2026',
-      nativeDate: 'शनिवार, २६ दिसम्बर २०२६',
+      date: 'Saturday, 26 December 2027',
+      nativeDate: 'शनिवार, २६ दिसम्बर २०२৭',
       time: '06:30 PM (Shubh Muhurat: 07:15 PM)',
       nativeTime: 'सायं ६:३० बजे (शुभ लग्न: ७:१५ बजे)',
       venueName: 'Vivah Dham Mandap Lawns',
@@ -157,7 +157,7 @@ export const vivahExpressTemplate: CulturalTemplate = {
       nativeDescription: 'शाही बारात आगमन, वरमाला और वैदिक मंत्रोच्चार के मध्य सात फेरों के साथ पावन परिणय सूत्र।',
       highlights: ['Platform 7 Varmala', '7 Pheras', 'Royal Bhoj banquet'],
       nativeHighlights: ['वरमाला', 'सप्तपदी सात फेरे', 'शाही प्रीतिभोज'],
-      calendarTimes: { start: '20261226T130000Z', end: '20261226T190000Z' }
+      calendarTimes: { start: '20271226T130000Z', end: '20271226T190000Z' }
     }
   ],
   rsvpContacts: [

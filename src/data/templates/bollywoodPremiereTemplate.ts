@@ -42,8 +42,8 @@ export const bollywoodPremiereTemplate: CulturalTemplate = {
     familySignoff: '॥ Presented in Ultra-HD Romance by The Sen & Roy Families ॥',
     nativeFamilySignoff: '॥ शुभकामनाओं सहित — सेन एवं रॉय परिवार ॥'
   },
-  targetDate: '2026-12-26T18:30:00+05:30',
-  targetDateNative: 'शनिवार, २६ दिसम्बर २०२६ | सायं ६:३० बजे',
+  targetDate: '2027-12-26T18:30:00+05:30',
+  targetDateNative: 'शनिवार, २६ दिसम्बर २०२৭ | सायं ६:३० बजे',
   groom: {
     name: 'Anirban Sen',
     nativeName: 'अनिर्बान सेन',
@@ -94,8 +94,8 @@ export const bollywoodPremiereTemplate: CulturalTemplate = {
       nativeTitle: 'एपिसोड १: हल्दी — पीली धूप और मस्ती',
       tagline: 'Yellow Alert & Organic Floral Splash',
       nativeTagline: 'हल्दी, धूप और गीतों की बहार',
-      date: 'Thursday, 24 December 2026',
-      nativeDate: 'गुरुवार, २४ दिसम्बर २०२६',
+      date: 'Thursday, 24 December 2027',
+      nativeDate: 'गुरुवार, २४ दिसम्बर २०२৭',
       time: '10:00 AM Onwards',
       nativeTime: 'प्रातः १०:०० बजे से',
       venueName: 'The Sunlit Courtyard, Studio 1',
@@ -109,7 +109,7 @@ export const bollywoodPremiereTemplate: CulturalTemplate = {
       nativeDescription: 'सुगंधित हल्दी, ढोल की थाप और फूलों की बारिश के साथ ब्लॉकबस्टर उत्सव की शुरुआत।',
       highlights: ['Organic Haldi Bar', 'Dhol Jugalbandi', 'Live Chaat Counter'],
       nativeHighlights: ['हल्दी बार', 'ढोल जुगलबंदी', 'लाइव चाट काउंटर'],
-      calendarTimes: { start: '20261224T043000Z', end: '20261224T093000Z' }
+      calendarTimes: { start: '20271224T043000Z', end: '20271224T093000Z' }
     },
     {
       id: 'ep2-sangeet',
@@ -118,8 +118,8 @@ export const bollywoodPremiereTemplate: CulturalTemplate = {
       nativeTitle: 'एपिसोड २: संगीत — सितारों की महफ़िल',
       tagline: 'High Voltage Choreography & DJ Beats',
       nativeTagline: 'धमाकेदार डांस और रॉकस्टार परफॉर्मेंस',
-      date: 'Friday, 25 December 2026',
-      nativeDate: 'शुक्रवार, २५ दिसम्बर २०२६',
+      date: 'Friday, 25 December 2027',
+      nativeDate: 'शुक्रवार, २५ दिसम्बर २०२৭',
       time: '07:00 PM to Late Night',
       nativeTime: 'सायं ७:०० बजे से देर रात तक',
       venueName: 'The Starlight Ballroom',
@@ -133,7 +133,7 @@ export const bollywoodPremiereTemplate: CulturalTemplate = {
       nativeDescription: 'परिवार की धमाकेदार प्रस्तुतियां, स्पेशल एंट्री और नॉन-स्टॉप बॉलीवुड डीजे बीट्स।',
       highlights: ['Awards Ceremony', 'Cocktail Lounge', 'Late-Night DJ'],
       nativeHighlights: ['अवॉर्ड्स सेरेमनी', 'कॉकटेल लाउंज', 'डीजे नाइट'],
-      calendarTimes: { start: '20261225T133000Z', end: '20261225T193000Z' }
+      calendarTimes: { start: '20271225T133000Z', end: '20271225T193000Z' }
     },
     {
       id: 'ep3-vivah',
@@ -142,8 +142,8 @@ export const bollywoodPremiereTemplate: CulturalTemplate = {
       nativeTitle: 'एपिसोड ३: क्लाइमेक्स — सात फेरे एवं वरमाला',
       tagline: 'The Holy Vows Under The Starlit Mandap',
       nativeTagline: 'तारों की छांव में पावन सात फेरे',
-      date: 'Saturday, 26 December 2026',
-      nativeDate: 'शनिवार, २६ दिसम्बर २०२६',
+      date: 'Saturday, 26 December 2027',
+      nativeDate: 'शनिवार, २६ दिसम्बर २०२৭',
       time: '06:30 PM Onwards (Muhurat: 07:15 PM)',
       nativeTime: 'सायं ६:३० बजे से (शुभ लग्न: ७:१५ बजे)',
       venueName: 'The Royal Heritage Amphitheatre',
@@ -157,7 +157,7 @@ export const bollywoodPremiereTemplate: CulturalTemplate = {
       nativeDescription: 'भव्य बारात, आतिशबाजी के बीच वरमाला और अग्नि को साक्षी मानकर जीवन भर का सात फेरों का गठबंधन।',
       highlights: ['Grand Red Carpet Barat', 'Pyro Varmala Stage', 'Royal Feasts'],
       nativeHighlights: ['रेड कार्पेट बारात', 'वरमाला स्टेज', 'शाही भोज'],
-      calendarTimes: { start: '20261226T130000Z', end: '20261226T183000Z' }
+      calendarTimes: { start: '20271226T130000Z', end: '20271226T183000Z' }
     }
   ],
   rsvpContacts: [

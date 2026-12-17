@@ -565,7 +565,7 @@ export const MithilaVivahView: React.FC<MithilaVivahViewProps> = ({
               <span className="px-2.5 py-0.5 rounded-lg bg-[#ffdcc3] text-[#904d00] text-xs font-bold">
                 {isNative ? '१. मटकोर व तिलक' : '1. Matkor & Tilak'}
               </span>
-              <span className="text-xs text-[#59413b] font-semibold">20 Nov 2026</span>
+              <span className="text-xs text-[#59413b] font-semibold">20 Nov 2027</span>
             </div>
             <h3 className="text-base font-bold text-[#962200]">
               {isNative ? 'माटि कोड़ब आ तिलक उत्सव' : 'Sacred Soil Mining & Groom Tilak'}
@@ -591,7 +591,7 @@ export const MithilaVivahView: React.FC<MithilaVivahViewProps> = ({
               <span className="px-2.5 py-0.5 rounded-lg bg-[#ffdcc3] text-[#904d00] text-xs font-bold">
                 {isNative ? '२. हरिद्रा लेपन' : '2. Haldi & Sohar'}
               </span>
-              <span className="text-xs text-[#59413b] font-semibold">21 Nov 2026</span>
+              <span className="text-xs text-[#59413b] font-semibold">21 Nov 2027</span>
             </div>
             <h3 className="text-base font-bold text-[#904d00]">
               {isNative ? 'हल्दी, उबटन आ सोहर गान' : 'Haldi & Sohar Singing'}
@@ -617,7 +617,7 @@ export const MithilaVivahView: React.FC<MithilaVivahViewProps> = ({
               <span className="px-2.5 py-0.5 rounded-lg bg-[#ffdbd2] text-[#962200] text-xs font-bold">
                 {isNative ? '३. बरियात आगमन' : '3. Barat Agaman'}
               </span>
-              <span className="text-xs text-[#59413b] font-semibold">22 Nov 2026</span>
+              <span className="text-xs text-[#59413b] font-semibold">22 Nov 2027</span>
             </div>
             <h3 className="text-base font-bold text-[#962200]">
               {isNative ? 'वरयात्री स्वागत व द्वारपूजा' : 'Barat Welcome & Dwar Puja'}
@@ -643,7 +643,7 @@ export const MithilaVivahView: React.FC<MithilaVivahViewProps> = ({
               <span className="px-2.5 py-0.5 rounded-lg bg-white text-[#962200] text-xs font-bold">
                 {isNative ? '४. मुख्य परिणय लग्न' : '4. Sacred Nuptials'}
               </span>
-              <span className="text-xs text-white/90 font-semibold">22 Nov 2026</span>
+              <span className="text-xs text-white/90 font-semibold">22 Nov 2027</span>
             </div>
             <h3 className="text-lg font-bold text-white">
               {isNative ? 'शुभ विवाह व सिन्दूर दान' : 'Shubh Vivah & Sindoor Daan'}

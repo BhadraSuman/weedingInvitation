@@ -180,8 +180,8 @@ export const BihariMarwariWeddingView: React.FC<BihariMarwariWeddingViewProps> =
     const title = isHindi ? evt.nativeTitle : evt.title;
     const desc = isHindi ? evt.nativeDescription : evt.description;
     const vName = isHindi ? evt.nativeVenueName : evt.venueName;
-    const start = evt.calendarTimes?.start || '20261212T130000Z';
-    const end = evt.calendarTimes?.end || '20261212T190000Z';
+    const start = evt.calendarTimes?.start || '20271212T130000Z';
+    const end = evt.calendarTimes?.end || '20271212T190000Z';
     return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${start}/${end}&details=${encodeURIComponent(desc)}&location=${encodeURIComponent(vName)}`;
   };
 
@@ -309,7 +309,7 @@ export const BihariMarwariWeddingView: React.FC<BihariMarwariWeddingViewProps> =
         <div className="relative z-10 flex flex-wrap items-center justify-center gap-3 mt-6 pt-4 border-t border-[#E5C158]/30">
           <div className="px-5 py-2.5 rounded-full bg-[#042017]/90 border border-[#E5C158] text-xs sm:text-sm font-serif text-[#FDF2C7] shadow-sm flex items-center gap-2">
             <span>📅</span>
-            <span>{isHindi ? template.targetDateNative : 'Saturday, 12th December 2026 | Lagna: 09:15 PM'}</span>
+            <span>{isHindi ? template.targetDateNative : 'Saturday, 12th December 2027 | Lagna: 09:15 PM'}</span>
           </div>
           <div className="px-5 py-2.5 rounded-full bg-[#042017]/90 border border-[#E5C158] text-xs sm:text-sm font-serif text-[#FDF2C7] shadow-sm flex items-center gap-2">
             <span>📍</span>
@@ -372,8 +372,8 @@ export const BihariMarwariWeddingView: React.FC<BihariMarwariWeddingViewProps> =
 
           <p className="mt-6 text-xs sm:text-sm font-serif text-[#FDF2C7]/90">
             {isHindi
-              ? '॥ शनिवार, १२ दिसम्बर २०२६ | होटल मौर्या, पटना ॥'
-              : '॥ Saturday, 12th December 2026 | Hotel Maurya, Patna ॥'}
+              ? '॥ शनिवार, १२ दिसम्बर २०२৭ | होटल मौर्या, पटना ॥'
+              : '॥ Saturday, 12th December 2027 | Hotel Maurya, Patna ॥'}
           </p>
         </div>
       </section>

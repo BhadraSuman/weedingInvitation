@@ -43,7 +43,7 @@ export const SholaWeddingView: React.FC<SholaWeddingViewProps> = ({
   const [mealPref, setMealPref] = useState<'traditional' | 'satvik'>('traditional');
   const [copiedUpi, setCopiedUpi] = useState(false);
 
-  // Live countdown state (Targeting 12 Dec 2026)
+  // Live countdown state (Targeting 12 Dec 2027)
   const [timeLeft, setTimeLeft] = useState({
     days: 72,
     hours: 14,
@@ -279,7 +279,7 @@ export const SholaWeddingView: React.FC<SholaWeddingViewProps> = ({
             {isNative ? 'শুভ বিবাহ লগ্ন • Sacred Muhurat' : 'Sacred Muhurat'}
           </span>
           <p className="text-base font-bold text-[#1f1b1a]">
-            {isNative ? '২৬ অগ্রহায়ণ, ১৪৩৩ • ১২ ডিসেম্বর ২০২৬' : '26 Agrahayana 1433 • 12 December 2026'}
+            {isNative ? '২৬ অগ্রহায়ণ, ১৪৩৩ • ১২ ডিসেম্বর ২০২৭' : '26 Agrahayana 1433 • 12 December 2027'}
           </p>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white text-xs font-semibold text-[#9b414c] border border-[#9b414c]/20 shadow-xs">
             <span>🌅</span>
@@ -333,7 +333,7 @@ export const SholaWeddingView: React.FC<SholaWeddingViewProps> = ({
               <span className="text-[11px] font-bold tracking-widest text-[#775a19] uppercase bg-[#f6ecea] px-2.5 py-0.5 rounded-full">
                 {isNative ? '১ম পর্ব • Act I' : 'Act I'}
               </span>
-              <span className="text-xs text-[#7f7667]">10 Dec 2026</span>
+              <span className="text-xs text-[#7f7667]">10 Dec 2027</span>
             </div>
             <h3 className="text-base font-bold text-[#1f1b1a]">
               {isNative ? '১. আইবুড়োভাত উৎসব' : '1. Aiburobhat Feast'}
@@ -359,7 +359,7 @@ export const SholaWeddingView: React.FC<SholaWeddingViewProps> = ({
               <span className="text-[11px] font-bold tracking-widest text-[#775a19] uppercase bg-[#f6ecea] px-2.5 py-0.5 rounded-full">
                 {isNative ? '২য় পর্ব • Act II' : 'Act II'}
               </span>
-              <span className="text-xs text-[#7f7667]">11 Dec 2026</span>
+              <span className="text-xs text-[#7f7667]">11 Dec 2027</span>
             </div>
             <h3 className="text-base font-bold text-[#775a19]">
               {isNative ? '২. গায়ে হলুদ ও তত্ত্ব' : '2. Gaye Holud Blessing'}
@@ -385,7 +385,7 @@ export const SholaWeddingView: React.FC<SholaWeddingViewProps> = ({
               <span className="text-[11px] font-bold tracking-widest text-[#9b414c] uppercase bg-[#ffdadb] px-2.5 py-0.5 rounded-full">
                 {isNative ? '৩য় পর্ব • মূল লগ্ন' : 'Act III • Main Nuptials'}
               </span>
-              <span className="text-xs text-[#9b414c] font-semibold">12 Dec 2026</span>
+              <span className="text-xs text-[#9b414c] font-semibold">12 Dec 2027</span>
             </div>
             <h3 className="text-lg font-bold text-[#9b414c]">
               {isNative ? '৩. শুভ বিবাহ ও সাতপাক' : '3. Shuvo Bibaho & Saat Paak'}
@@ -411,7 +411,7 @@ export const SholaWeddingView: React.FC<SholaWeddingViewProps> = ({
               <span className="text-[11px] font-bold tracking-widest text-[#775a19] uppercase bg-[#f6ecea] px-2.5 py-0.5 rounded-full">
                 {isNative ? '৪র্থ পর্ব • Act IV' : 'Act IV'}
               </span>
-              <span className="text-xs text-[#7f7667]">14 Dec 2026</span>
+              <span className="text-xs text-[#7f7667]">14 Dec 2027</span>
             </div>
             <h3 className="text-base font-bold text-[#1f1b1a]">
               {isNative ? '৪. প্রীতিভোজ ও বৌভাত' : '4. Bou Bhaat & Reception'}

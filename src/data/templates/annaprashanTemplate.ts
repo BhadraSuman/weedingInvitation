@@ -42,8 +42,8 @@ export const annaprashanTemplate: CulturalTemplate = {
     familySignoff: '॥ Awaiting Your Blessings — Roy & Mukherjee Family ॥',
     nativeFamilySignoff: '॥ সস্নেহ আশীর্বাদের প্রতীক্ষায় — রায় ও মুখার্জী পরিবার ॥'
   },
-  targetDate: '2026-11-15T12:30:00+05:30',
-  targetDateNative: 'রবিবার, ২৯শে কার্তিক ১৪৩৩ (১৫ই নভেম্বর ২০২৬) | লগ্ন: দুপুর ১২:৩০',
+  targetDate: '2027-11-15T12:30:00+05:30',
+  targetDateNative: 'রবিবার, ২৯শে কার্তিক ১৪৩৩ (১৫ই নভেম্বর ২০২৭) | লগ্ন: দুপুর ১২:৩০',
   groom: {
     name: 'Baby Aarav Roy',
     nativeName: 'বাবু আরভ রায়',
@@ -80,8 +80,8 @@ export const annaprashanTemplate: CulturalTemplate = {
       nativeTitle: 'শিশু স্নান ও চন্দন লেপন',
       tagline: 'Sacred Turmeric Bath & Royal Attire',
       nativeTagline: 'পবিত্র সুগন্ধি স্নান, চন্দন লেপন ও রেশমি ধুতি-পাঞ্জাবি পরিধান',
-      date: 'Sunday, 15th November 2026',
-      nativeDate: 'রবিবার, ১৫ই নভেম্বর ২০২৬',
+      date: 'Sunday, 15th November 2027',
+      nativeDate: 'রবিবার, ১৫ই নভেম্বর ২০২৭',
       time: '10:00 AM Onwards',
       nativeTime: 'সকাল ১০:০০ ঘটিকা',
       venueName: 'The Courtyard, Raajkutir Swabhumi, Kolkata',
@@ -95,7 +95,7 @@ export const annaprashanTemplate: CulturalTemplate = {
       nativeDescription: 'কাঁচা হলুদ ও গঙ্গার পবিত্র জলে স্নানান্তে ছোট্ট আরভের কপালে চন্দনের মঙ্গল ফোঁটা এবং মাথায় নতুন শিশুর শোলার টোপর পরানো।',
       highlights: ['Turmeric Bath', 'Sandalwood Bindi', 'Baby Topor Ceremony'],
       nativeHighlights: ['কাঁচা হলুদের স্নান', 'চন্দনের রাজটিকা', 'শিশুর টোপর পরিধান'],
-      calendarTimes: { start: '20261115T043000Z', end: '20261115T060000Z' }
+      calendarTimes: { start: '20271115T043000Z', end: '20271115T060000Z' }
     },
     {
       id: 'ap-event-2',
@@ -104,8 +104,8 @@ export const annaprashanTemplate: CulturalTemplate = {
       nativeTitle: 'শ্রী শ্রী নারায়ণ পূজা ও হোম',
       tagline: 'Vedic Chanting for Health & Prosperity',
       nativeTagline: 'সন্তানের দীর্ঘায়ু ও সুস্বাস্থ্যের কামনায় নারায়ণ আরাধনা',
-      date: 'Sunday, 15th November 2026',
-      nativeDate: 'রবিবার, ১৫ই নভেম্বর ২০২৬',
+      date: 'Sunday, 15th November 2027',
+      nativeDate: 'রবিবার, ১৫ই নভেম্বর ২০২৭',
       time: '11:00 AM Onwards',
       nativeTime: 'সকাল ১১:০০ ঘটিকা',
       venueName: 'Mandir Pavilion, Raajkutir Swabhumi, Kolkata',
@@ -119,7 +119,7 @@ export const annaprashanTemplate: CulturalTemplate = {
       nativeDescription: 'পুরোহিতের বৈদিক মন্ত্রোচ্চারণে নারায়ণ পূজা ও মঙ্গল হোমযজ্ঞ সুসম্পন্ন হবে।',
       highlights: ['Vedic Chants', 'Sankalpa', 'Sacred Tilak'],
       nativeHighlights: ['বৈদিক স্তোত্রপাঠ', 'পারিবারিক সংকল্প', 'শান্তিজল গ্রহণ'],
-      calendarTimes: { start: '20261115T053000Z', end: '20261115T070000Z' }
+      calendarTimes: { start: '20271115T053000Z', end: '20271115T070000Z' }
     },
     {
       id: 'ap-event-3',
@@ -128,8 +128,8 @@ export const annaprashanTemplate: CulturalTemplate = {
       nativeTitle: 'মামার কোলে মুখে ভাত ও পায়েস প্রদান',
       tagline: 'The First Taste of Holy Payesh',
       nativeTagline: 'মামার আশীর্বাদে রূপোর ঝিনুক ও বাটিতে প্রথম অন্নগ্রহণ',
-      date: 'Sunday, 15th November 2026',
-      nativeDate: 'রবিবার, ১৫ই নভেম্বর ২০২৬',
+      date: 'Sunday, 15th November 2027',
+      nativeDate: 'রবিবার, ১৫ই নভেম্বর ২০২৭',
       time: '12:30 PM (Auspicious Lagna)',
       nativeTime: 'দুপুর ১২:৩০ ঘটিকা (শুভ মাহেন্দ্রক্ষণ)',
       venueName: 'The Grand Durbar Hall, Raajkutir Swabhumi',
@@ -143,7 +143,7 @@ export const annaprashanTemplate: CulturalTemplate = {
       nativeDescription: 'শঙ্খ ও উলুধ্বনির আনন্দঘন পরিবেশে মামা নিজের কোলে বসিয়ে রূপোর বাটি-ঝিনুকে তৈরি পায়েস শিশুর মুখে প্রথম স্পর্শ করাবেন।',
       highlights: ['Uncle Feeding Rice', 'Conch & Ulu Dhwani', 'Silver Spoon Ritual'],
       nativeHighlights: ['মামার কোলে মুখে ভাত', 'শঙ্খ ও উলুধ্বনি', 'রূপোর বাটি-চামচ আচার'],
-      calendarTimes: { start: '20261115T070000Z', end: '20261115T083000Z' }
+      calendarTimes: { start: '20271115T070000Z', end: '20271115T083000Z' }
     },
     {
       id: 'ap-event-4',
@@ -152,8 +152,8 @@ export const annaprashanTemplate: CulturalTemplate = {
       nativeTitle: 'থালা পরীক্ষা ও ভবিষ্যৎ নির্বাচন',
       tagline: 'The Fun Sacred Prophecy Ritual',
       nativeTagline: 'মাটি, গীতা/কলম, টাকা ও সোনার গহনা থেকে শিশুর পছন্দ',
-      date: 'Sunday, 15th November 2026',
-      nativeDate: 'রবিবার, ১৫ই নভেম্বর ২০২৬',
+      date: 'Sunday, 15th November 2027',
+      nativeDate: 'রবিবার, ১৫ই নভেম্বর ২০২৭',
       time: '01:15 PM Onwards',
       nativeTime: 'দুপুর ১:১৫ ঘটিকা',
       venueName: 'The Grand Durbar Hall, Raajkutir Swabhumi',
@@ -167,7 +167,7 @@ export const annaprashanTemplate: CulturalTemplate = {
       nativeDescription: 'শিশুর সামনে থালায় মাটি, বই, কলম ও স্বর্ণমুদ্রা রাখা হয়। শিশু যেটিতে প্রথম হাত ছোঁয়ায়, সেটির প্রতীকী তাৎপর্যে মেতে ওঠেন পরিবারের সকলে।',
       highlights: ['Fun Prophecy Choice', 'Cheering Relatives', 'Instant Photography'],
       nativeHighlights: ['শিশুর ভবিষ্যৎ নির্বাচন', 'পারিবারিক উল্লাস', 'ফটোগ্রাফি'],
-      calendarTimes: { start: '20261115T074500Z', end: '20261115T084500Z' }
+      calendarTimes: { start: '20271115T074500Z', end: '20271115T084500Z' }
     },
     {
       id: 'ap-event-5',
@@ -176,8 +176,8 @@ export const annaprashanTemplate: CulturalTemplate = {
       nativeTitle: 'বাঙালি রাজকীয় প্রীতিভোজ',
       tagline: 'Traditional 5-Bhaja, Fish Delicacies & Sweets',
       nativeTagline: '৫ রকমের ভাজা, ইলিশ-চিংড়ি ও নলেন গুড়ের পায়েসের মহাভোজ',
-      date: 'Sunday, 15th November 2026',
-      nativeDate: 'রবিবার, ১৫ই নভেম্বর ২০২৬',
+      date: 'Sunday, 15th November 2027',
+      nativeDate: 'রবিবার, ১৫ই নভেম্বর ২০২৭',
       time: '01:30 PM Onwards',
       nativeTime: 'দুপুর ১:৩০ ঘটিকা থেকে',
       venueName: 'The Royal Banquets, Raajkutir Swabhumi',
@@ -191,7 +191,7 @@ export const annaprashanTemplate: CulturalTemplate = {
       nativeDescription: 'পঞ্চব্যঞ্জন সহকারে পঞ্চভাজা, গন্ধরাজ লেবু, বাসন্তী পোলাও, গলদা চিংড়ি মালাইকারি, ইলিশ ভাপা, কষা মাংস, নলেন গুড়ের পায়েস ও রসগোল্লার রাজকীয় আপ্যায়ন।',
       highlights: ['Authentic 5-Bhaja', 'Ilish & Chingri Delicacies', 'Nolen Gurer Payesh & Doi'],
       nativeHighlights: ['ঐতিহ্যবাহী ৫ রকমের ভাজা', 'ইলিশ ও চিংড়ির যুগলবন্দি', 'নলেন গুড়ের পায়েস ও মিষ্টি দই'],
-      calendarTimes: { start: '20261115T080000Z', end: '20261115T120000Z' }
+      calendarTimes: { start: '20271115T080000Z', end: '20271115T120000Z' }
     }
   ],
   venue: {

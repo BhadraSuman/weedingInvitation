@@ -104,7 +104,7 @@ export const BengaliWeddingView: React.FC<BengaliWeddingViewProps> = ({
           <div className="my-6 text-center max-w-xl mx-auto font-bengali text-base sm:text-lg text-[#3E2723] leading-relaxed">
             <p className="italic font-medium">
               {lang === 'native'
-                ? 'মহাশয় / মহাশয়া, আগামী ১২ই অগ্রহায়ণ, ১৪৩৩ (২৮শে নভেম্বর ২০২৬, শনিবার) আমাদের প্রিয় সন্তানদ্বয়ের শুভ বিবাহ সুসম্পন্ন হইবে। উক্ত মাঙ্গলিক অনুষ্ঠানে সবান্ধব সপরিবারে আপনার উপস্থিতি ও আশির্বাদ একান্ত প্রার্থনীয়।'
+                ? 'মহাশয় / মহাশয়া, আগামী ১২ই অগ্রহায়ণ, ১৪৩৩ (২৮শে নভেম্বর ২০২৭, শনিবার) আমাদের প্রিয় সন্তানদ্বয়ের শুভ বিবাহ সুসম্পন্ন হইবে। উক্ত মাঙ্গলিক অনুষ্ঠানে সবান্ধব সপরিবারে আপনার উপস্থিতি ও আশির্বাদ একান্ত প্রার্থনীয়।'
                 : 'With the divine blessings of the Almighty and our ancestors, we cordially invite you with family and friends to celebrate the sacred wedding ceremony of our beloved children.'}
             </p>
           </div>
@@ -164,7 +164,7 @@ export const BengaliWeddingView: React.FC<BengaliWeddingViewProps> = ({
               শুভ বিবাহ লগ্ন ও স্থান
             </p>
             <p className="font-bengali text-xl sm:text-2xl font-bold mt-1">
-              ১২ই অগ্রহায়ণ, ১৪৩৩ | ২৮ নভেম্বর ২০২৬ (শনিবার রাত্রি ৮:১৫)
+              ১২ই অগ্রহায়ণ, ১৪৩৩ | ২৮ নভেম্বর ২০২৭ (শনিবার রাত্রি ৮:১৫)
             </p>
             <p className="font-bengali text-sm sm:text-base opacity-95 mt-1 font-medium">
               বাসর: রাজকুটির স্বভূমি, কলকাতা

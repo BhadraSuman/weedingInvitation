@@ -298,7 +298,7 @@ export const BirthdayView: React.FC<BirthdayViewProps> = ({
           <div className="my-6 inline-flex flex-wrap items-center justify-center gap-3">
             <div className="px-5 py-2.5 rounded-full bg-[#5B21B6] text-white font-serif text-xs sm:text-sm font-black shadow-md flex items-center gap-2">
               <Cake className="w-4 h-4 text-yellow-300" />
-              <span>{isBengali ? template.targetDateNative : 'Sunday, 20th December 2026 | Cake Cutting: 7:00 PM'}</span>
+              <span>{isBengali ? template.targetDateNative : 'Sunday, 20th December 2027 | Cake Cutting: 7:00 PM'}</span>
             </div>
             <div className="px-5 py-2.5 rounded-full bg-white border-2 border-[#BE185D] text-[#9D174D] font-serif text-xs sm:text-sm font-black shadow-sm flex items-center gap-2">
               <span>📍</span>

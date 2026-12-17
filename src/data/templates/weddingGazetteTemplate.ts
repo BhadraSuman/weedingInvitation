@@ -42,7 +42,7 @@ export const weddingGazetteTemplate: CulturalTemplate = {
     familySignoff: '॥ Published by Order of The Chief Editorial Families ॥',
     nativeFamilySignoff: '॥ প্রেস অনুমোদন ও সপরিবারে শুভ কামনা — উভয় পরিবার ॥'
   },
-  targetDate: '2026-12-13T18:00:00+05:30',
+  targetDate: '2027-12-13T18:00:00+05:30',
   targetDateNative: 'রবিবার, ২৭শে অগ্রহায়ণ ১৪৩৩ | সন্ধ্যা ৬:০০ টা',
   groom: {
     name: 'Anirban Sen',
@@ -94,7 +94,7 @@ export const weddingGazetteTemplate: CulturalTemplate = {
       nativeTitle: 'সংবাদ ১: গায়ে হলুদ ও সরষে বার্তার শুভ সূচনা',
       tagline: 'Torrential shower of turmeric pastes and mustard oil',
       nativeTagline: 'কাঁচা হলুদ ও সুবাসিত তেলের মাঙ্গলিক স্নান',
-      date: 'Friday, 11 December 2026',
+      date: 'Friday, 11 December 2027',
       nativeDate: 'শুক্রবার, ২৫শে অগ্রহায়ণ ১৪৩৩',
       time: '10:00 AM (Morning Edition)',
       nativeTime: 'সকাল ১০:০০ টা (প্রাতঃকালীন সংস্করণ)',
@@ -109,7 +109,7 @@ export const weddingGazetteTemplate: CulturalTemplate = {
       nativeDescription: 'পরিবারের সকলের উপস্থিতিতে হর্ষোল্লাসের সহিত বর ও কনের পবিত্র গায়ে হলুদের মাঙ্গলিক স্নান।',
       highlights: ['Pure Sylhet Turmeric', 'Kolkata Fish Tattva Display', 'Folk Shehnai'],
       nativeHighlights: ['সিলেটি হলুদ', 'তত্ত্ব প্রদর্শনী', 'সানাই বাদন'],
-      calendarTimes: { start: '20261211T043000Z', end: '20261211T083000Z' }
+      calendarTimes: { start: '20271211T043000Z', end: '20271211T083000Z' }
     },
     {
       id: 'gz-wedding',
@@ -118,7 +118,7 @@ export const weddingGazetteTemplate: CulturalTemplate = {
       nativeTitle: 'সংবাদ ২: মূল শুভ বিবাহ ও শুভদৃষ্টির মহা সমাহার',
       tagline: 'Historic Treaty Signed with Seven Sacred Pheras',
       nativeTagline: 'সাত পাকে বাঁধা ও শুভদৃষ্টির ঐতিহাসিক ক্ষণ',
-      date: 'Saturday, 12 December 2026',
+      date: 'Saturday, 12 December 2027',
       nativeDate: 'শনিবার, ২৬শে অগ্রহায়ণ ১৪৩৩',
       time: '06:30 PM (Evening Special Edition)',
       nativeTime: 'সন্ধ্যা ৬:৩০ টা (সান্ধ্যকালীন বিশেষ মহরৎ)',
@@ -133,7 +133,7 @@ export const weddingGazetteTemplate: CulturalTemplate = {
       nativeDescription: 'পান পাতার আড়াল থেকে শুভদৃষ্টি, মালাবদল ও পবিত্র হোমাগ্নিকে সাক্ষী রেখে সপ্তপদী সম্পন্ন।',
       highlights: ['Paan Pata Reveal', 'Saat Paak', 'Sindoor Daan', 'Heritage Bhoj'],
       nativeHighlights: ['পান পাতা শুভদৃষ্টি', 'সাত পাক', 'সিঁদুর দান', 'ঐতিহ্যবাহী ভোজ'],
-      calendarTimes: { start: '20261212T130000Z', end: '20261212T190000Z' }
+      calendarTimes: { start: '20271212T130000Z', end: '20271212T190000Z' }
     }
   ],
   rsvpContacts: [

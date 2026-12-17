@@ -42,8 +42,8 @@ export const southIndianTemplate: CulturalTemplate = {
     familySignoff: '॥ Solicit Your Blessings — Subramanian & Sundaram Families ॥',
     nativeFamilySignoff: '॥ தங்களின் வருகையை நாடும் சுப்பிரமணியன் மற்றும் சுந்தரம் குடும்பத்தினர் ॥'
   },
-  targetDate: '2026-12-04T07:30:00+05:30',
-  targetDateNative: 'வெள்ளிக்கிழமை, 4 டிசம்பர் 2026 | சுப முகூர்த்தம்: காலை 7:30 - 9:00',
+  targetDate: '2027-12-04T07:30:00+05:30',
+  targetDateNative: 'வெள்ளிக்கிழமை, 4 டிசம்பர் 2027 | சுப முகூர்த்தம்: காலை 7:30 - 9:00',
   groom: {
     name: 'Karthik Subramanian',
     nativeName: 'கார்த்திக் சுப்பிரமணியன்',
@@ -80,8 +80,8 @@ export const southIndianTemplate: CulturalTemplate = {
       nativeTitle: 'ஊஞ்சல் உற்சவம் & ஜானவாசம்',
       tagline: 'The Sacred Floral Swing & Welcoming The Groom',
       nativeTagline: 'பூஞ்சோலை ஊஞ்சல் மற்றும் மங்கள வாத்தியங்கள்',
-      date: 'Thursday, 3rd December 2026',
-      nativeDate: 'வியாழக்கிழமை, 3 டிசம்பர் 2026',
+      date: 'Thursday, 3rd December 2027',
+      nativeDate: 'வியாழக்கிழமை, 3 டிசம்பர் 2027',
       time: '05:30 PM Onwards',
       nativeTime: 'மாலை 5:30 மணி முதல்',
       venueName: 'The Palm Temple Hall, Taj Fisherman’s Cove',
@@ -95,7 +95,7 @@ export const southIndianTemplate: CulturalTemplate = {
       nativeDescription: 'மணமக்களை மல்லிகை மலர்களால் அலங்கரித்த ஊஞ்சலில் அமர்த்தி, பெரியோர்கள் ஊஞ்சல் பாடல்கள் பாடி ஆசீர்வதிக்கும் வைபவம்.',
       highlights: ['Oonjal Folk Songs', 'Milk & Plantain Blessing', 'Evening Nadaswaram Katcheri'],
       nativeHighlights: ['ஊஞ்சல் பாடல்கள்', 'பால் பழம் வழங்குதல்', 'நாதஸ்வர கச்சேரி'],
-      calendarTimes: { start: '20261203T120000Z', end: '20261203T160000Z' }
+      calendarTimes: { start: '20271203T120000Z', end: '20271203T160000Z' }
     },
     {
       id: 'si-event-2',
@@ -104,8 +104,8 @@ export const southIndianTemplate: CulturalTemplate = {
       nativeTitle: 'சுப முகூர்த்தம் & மாங்கல்ய தாரணம்',
       tagline: 'The Auspicious Thaali Tying & Saptapadi',
       nativeTagline: 'மாங்கல்யம் தந்துனானேன - புனித ஏழு அடிகள்',
-      date: 'Friday, 4th December 2026',
-      nativeDate: 'வெள்ளிக்கிழமை, 4 டிசம்பர் 2026',
+      date: 'Friday, 4th December 2027',
+      nativeDate: 'வெள்ளிக்கிழமை, 4 டிசம்பர் 2027',
       time: 'Auspicious Muhurtham: 07:30 AM - 09:00 AM',
       nativeTime: 'சுப முகூர்த்த நேரம்: காலை 7:30 - 9:00 மணி',
       venueName: 'Kalyana Mandapam, Mahabalipuram',
@@ -119,7 +119,7 @@ export const southIndianTemplate: CulturalTemplate = {
       nativeDescription: 'கெட்டிமேளம் முழங்க, அட்சதை தூவி மாங்கல்ய தாரணம் மற்றும் அக்னியை வலம் வந்து சப்தபதி எடுத்தல்.',
       highlights: ['Kasi Yatra & Malai Maatral', 'Ketti Melam Thaali Dharanam', 'Saptapadi & Arundhati Viewing'],
       nativeHighlights: ['காசி யாத்திரை & மாலை மாற்றல்', 'கெட்டி மேளம் மாங்கல்ய தாரணம்', 'சப்தபதி & அருந்ததி பார்த்தல்'],
-      calendarTimes: { start: '20261204T020000Z', end: '20261204T060000Z' }
+      calendarTimes: { start: '20271204T020000Z', end: '20271204T060000Z' }
     }
   ],
   venue: {

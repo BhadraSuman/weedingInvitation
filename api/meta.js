@@ -22,7 +22,7 @@ export default function handler(req, res) {
     'anirban-weds-deboleena': {
       title: 'Anirban & Deboleena — Bengali Wedding Lagna Patrika',
       category: 'Bengali Heritage Vivah',
-      date: '18th December 2026',
+      date: '18th December 2027',
       venue: 'The Rajbari Bawali, Kolkata',
       image: 'https://utsavpatra.uddiptatech.com/images/couples/bengali_cinematic.jpg',
       summary: 'বাঙালি শুভ বিবাহ | Sacred Lagna Patrika, 1-tap Google Maps to Rajbari Bawali, and Digital Ashirbaad.'
@@ -30,7 +30,7 @@ export default function handler(req, res) {
     'sandeep-weds-priya': {
       title: 'Sandeep & Priya — Shubh Vivah — North Indian Royal Vivah',
       category: 'Shubh Vivah — North Indian Royal Wedding',
-      date: '28th November 2026',
+      date: '28th November 2027',
       venue: 'Patliputra Heritage Palace, Patna',
       image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'पावन विवाह संस्कार | Sacred Vivah Nimantran, 1-tap Google Maps directions, and Digital Shagun.'
@@ -38,7 +38,7 @@ export default function handler(req, res) {
     'mithila-vivah': {
       title: 'Abhishek & Maithili — Mithila Vivah (Madhubani Folk Heritage)',
       category: 'Mithila Vivah & Kohbar',
-      date: '22nd November 2026',
+      date: '22nd November 2027',
       venue: 'Raj Darbhanga Palace, Bihar',
       image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'मिथिला पावन विवाह | Sacred Kohbar Folk Canvas, Maithili Vivah Geet & Royal Darbhanga Palace.'
@@ -46,7 +46,7 @@ export default function handler(req, res) {
     'pot-katha': {
       title: 'Debashish & Aditi — Pot Katha (Kalighat Patachitra Wedding Scroll)',
       category: 'Kalighat Patachitra Scroll',
-      date: '12th December 2026',
+      date: '12th December 2027',
       venue: 'Sovabazar Rajbari, Kolkata',
       image: 'https://utsavpatra.uddiptatech.com/images/couples/bengali_cinematic.jpg',
       summary: 'কালীঘাট পটচিত্র বিবাহগাঁথা | Hand-painted folk scroll with wooden dandi rollers & Sovabazar Rajbari celebrations.'
@@ -54,7 +54,7 @@ export default function handler(req, res) {
     'shola': {
       title: 'Anindya & Mahashweta — Shola (Bengali Minimal-Luxury Wedding)',
       category: 'Bengali Minimal-Luxury Shola',
-      date: '12th December 2026',
+      date: '12th December 2027',
       venue: 'Sovabazar Rajbari Natmandir, Kolkata',
       image: 'https://utsavpatra.uddiptatech.com/images/couples/bengali_cinematic.jpg',
       summary: 'শোভা শুভ পরিণয় | Pure Ivory Sholapith Craft, Gold-Foil Shimmer & Santiniketan Traditions.'
@@ -62,7 +62,7 @@ export default function handler(req, res) {
     'rangla-punjab': {
       title: 'Manpreet & Simran — Rangla Punjab (Loud & Kinetic Dhol Wedding)',
       category: 'Rangla Punjab Dhol Wedding',
-      date: '28th November 2026',
+      date: '28th November 2027',
       venue: 'Heritage Haveli, Amritsar',
       image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'ਰੰਗਲਾ ਪੰਜਾਬ | 128 BPM Dhol Pulse, Swaying Parandi Tassels & High-Octane Bhangra!'
@@ -70,7 +70,7 @@ export default function handler(req, res) {
     'the-wedding-gazette': {
       title: 'The Wedding Gazette — Vintage Broadsheet Nuptial Edition',
       category: 'Vintage Broadsheet Newspaper',
-      date: '12th December 2026',
+      date: '12th December 2027',
       venue: 'The Heritage Townhall Lawns, Kolkata',
       image: 'https://utsavpatra.uddiptatech.com/images/couples/vintage_gazette.jpg',
       summary: 'The Wedding Gazette | Retro Broadsheet Press, Halftone Photography & Front Page Nuptials.'
@@ -78,7 +78,7 @@ export default function handler(req, res) {
     'the-grand-premiere': {
       title: 'The Grand Premiere — Bollywood & OTT Blockbuster Wedding',
       category: 'Bollywood Blockbuster Premiere',
-      date: '26th December 2026',
+      date: '26th December 2027',
       venue: 'The Grand Palace Studios, Mumbai',
       image: 'https://utsavpatra.uddiptatech.com/images/couples/bollywood_poster.jpg',
       summary: 'The Grand Premiere | 35mm Vintage Countdown, Red Carpet Gala & Sangeet Jukebox.'
@@ -86,7 +86,7 @@ export default function handler(req, res) {
     'vivah-express': {
       title: 'Vivah Express — Indian Railway Boarding Pass Nuptials',
       category: 'IRCTC Vivah Special Express',
-      date: '26th December 2026',
+      date: '26th December 2027',
       venue: 'Vivah Dham Junction',
       image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'Vivah Express | PNR Live Status, Berth Reservation Pass & Ceremonial Stations.'
@@ -94,7 +94,7 @@ export default function handler(req, res) {
     'kunal-weds-shreya': {
       title: 'Kunal & Shreya — 3D Animated Royal Vivah Celebration',
       category: '3D Pixar Style Animation',
-      date: '18th December 2026',
+      date: '18th December 2027',
       venue: 'The Oberoi Sukhvilas Spa Resort, Chandigarh',
       image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: '3D कार्टून एवं एनिमेटेड विवाह | Pixar style 3D royal mandap with floating petals & blessings.'
@@ -102,7 +102,7 @@ export default function handler(req, res) {
     'aarav-annaprashan': {
       title: 'Baby Aarav — Mukhe Bhaat & Annaprashan Ceremony',
       category: 'Annaprashan First Rice Ceremony',
-      date: '15th October 2026',
+      date: '15th October 2027',
       venue: 'Sonar Bangla Banquet, Salt Lake, Kolkata',
       image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'শুভ অন্নপ্রাশন ও মুখে ভাত | First Rice Ceremony invitation, schedule, venue directions, and blessings.'
@@ -110,7 +110,7 @@ export default function handler(req, res) {
     'ananya-turns-1': {
       title: 'Princess Ananya Turns One — 1st Birthday Gala',
       category: '1st Birthday Celebration',
-      date: '20th November 2026',
+      date: '20th November 2027',
       venue: 'Grand Crystal Ballroom, Kolkata',
       image: 'https://utsavpatra.uddiptatech.com/images/og-cover.jpg',
       summary: 'প্রথম শুভ জন্মদিন উৎসব | Join us for Princess Ananya\'s 1st birthday cake cutting, dinner & celebration!'

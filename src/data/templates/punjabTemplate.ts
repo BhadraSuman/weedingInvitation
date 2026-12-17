@@ -42,7 +42,7 @@ export const punjabTemplate: CulturalTemplate = {
     familySignoff: '॥ With love & warmest hugs from Dhillon & Sandhu Families ॥',
     nativeFamilySignoff: '॥ ਸਵਾਗਤੀ ਕਰਤਾ: ਢਿੱਲੋਂ ਅਤੇ ਸੰਧੂ ਪਰਿਵਾਰ (ਅੰਮ੍ਰਿਤਸਰ) ॥'
   },
-  targetDate: '2026-11-28T10:00:00+05:30',
+  targetDate: '2027-11-28T10:00:00+05:30',
   targetDateNative: '੧੪ ਮੱਘਰ, ਸੰਮਤ ੫੫੮ | ਸਵੇਰੇ ੧੦:੦੦ ਵਜੇ',
   groom: {
     name: 'Manpreet Singh Dhillon',
@@ -80,7 +80,7 @@ export const punjabTemplate: CulturalTemplate = {
       nativeTitle: 'ਜਾਗੋ ਨਾਈਟ ਅਤੇ ਕਾਕਟੇਲ ਪਾਰਟੀ',
       tagline: 'Traditional illuminated brass pots, street folk dance, and giddha showdowns',
       nativeTagline: 'ਜਗਮਗਾਉਂਦੇ ਪਿੱਤਲ ਦੇ ਦੀਵੇ, ਗਿੱਧੇ ਦੀਆਂ ਬੋਲੀਆਂ ਅਤੇ ਦੇਸੀ ਢੋਲ ਧਮਾਕਾ',
-      date: '26 Nov 2026',
+      date: '26 Nov 2027',
       nativeDate: '੨੬ ਨਵੰਬਰ ੨੦੨੬',
       time: '07:00 PM Till Late',
       nativeTime: 'ਸ਼ਾਮ ੦੭:੦੦ ਵਜੇ ਤੋਂ ਦੇਰ ਰਾਤ',
@@ -95,7 +95,7 @@ export const punjabTemplate: CulturalTemplate = {
       nativeDescription: 'ਤਾਰਿਆਂ ਦੀ ਛਾਂ ਹੇਠ ਜਾਗੋ ਕੱਢਣਾ, ਭਾਬੀਆਂ ਦਾ ਗਿੱਧਾ ਅਤੇ ਮਸਤ ਬੋਲੀਆਂ ਦਾ ਦੌਰ।',
       highlights: ['Jaggo Procession', 'Live Giddha Boliyan', 'Midnight Tandoori Snacks'],
       nativeHighlights: ['ਜਾਗੋ ਪਰਕਰਮਾ', 'ਲਾਈਵ ਬੋਲੀਆਂ', 'ਤੰਦੂਰੀ ਸਨੈਕਸ'],
-      calendarTimes: { start: '2026-11-26T19:00:00', end: '2026-11-27T01:00:00' }
+      calendarTimes: { start: '2027-11-26T19:00:00', end: '2027-11-27T01:00:00' }
     },
     {
       id: 'punjab-ev-2',
@@ -104,7 +104,7 @@ export const punjabTemplate: CulturalTemplate = {
       nativeTitle: 'ਗ੍ਰੈਂਡ ਸੰਗੀਤ ਅਤੇ ਭੰਗੜਾ ਡਾਂਸ ਆਫ',
       tagline: 'Ladkewale vs Ladkiwale high-stakes stage battles and live DJ beats',
       nativeTagline: 'ਮੁੰਡੇਵਾਲੇ ਬਨਾਮ ਕੁੜੀਵਾਲੇ ਸਟੇਜ ਮੁਕਾਬਲਾ ਤੇ ਸੁਪਰਹਿਟ ਪੰਜਾਬੀ ਧੁਨਾਂ',
-      date: '27 Nov 2026',
+      date: '27 Nov 2027',
       nativeDate: '੨੭ ਨਵੰਬਰ ੨੦੨੬',
       time: '08:00 PM Onwards',
       nativeTime: 'ਰਾਤ ੦੮:੦੦ ਵਜੇ ਤੋਂ',
@@ -119,7 +119,7 @@ export const punjabTemplate: CulturalTemplate = {
       nativeDescription: 'ਪੂਰੇ ਪਰਿਵਾਰ ਦੀਆਂ ਧਮਾਕੇਦਾਰ ਪਰਫਾਰਮੈਂਸਾਂ, ਲਾਈਵ ਡੀਜੇ ਅਤੇ ਡਾਂਸ ਫਲੋਰ ਤੇ ਨਾਨ-ਸਟੌਪ ਭੰਗੜਾ।',
       highlights: ['Dance Face-Off', 'Live Dhol Trio', 'Cocktail Lounge'],
       nativeHighlights: ['ਸਟੇਜ ਮੁਕਾਬਲਾ', 'ਤਿੰਨ ਢੋਲੀਆਂ ਦਾ ਜੁਗਲਬੰਦੀ', 'ਕਾਕਟੇਲ ਲਾਊਂਜ'],
-      calendarTimes: { start: '2026-11-27T20:00:00', end: '2026-11-28T02:00:00' }
+      calendarTimes: { start: '2027-11-27T20:00:00', end: '2027-11-28T02:00:00' }
     },
     {
       id: 'punjab-ev-3',
@@ -128,7 +128,7 @@ export const punjabTemplate: CulturalTemplate = {
       nativeTitle: 'ਪਵਿੱਤਰ ਅਨੰਦ ਕਾਰਜ ਸਮਾਗਮ',
       tagline: 'Morning sacred ceremony with holy shabad hymns and traditional Langar',
       nativeTagline: 'ਗੁਰਬਾਣੀ ਦੇ ਸ਼ਬਦ ਕੀਰਤਨ, ਚਾਰ ਲਾਵਾਂ ਅਤੇ ਗੁਰੂ ਕਾ ਅਤੁੱਟ ਲੰਗਰ',
-      date: '28 Nov 2026',
+      date: '28 Nov 2027',
       nativeDate: '੨੮ ਨਵੰਬਰ ੨੦੨੬',
       time: '09:30 AM Sharp',
       nativeTime: 'ਸਵੇਰੇ ੦੯:੩੦ ਵਜੇ ਸਹੀ',
@@ -143,7 +143,7 @@ export const punjabTemplate: CulturalTemplate = {
       nativeDescription: 'ਰਾਗ ਸੂਹੀ ਵਿੱਚ ਚਾਰ ਲਾਵਾਂ ਦਾ ਪਾਠ, ਅਰਦਾਸ ਅਤੇ ਸੰਗਤ ਲਈ ਸ਼ਰਧਾ ਭਰਿਆ ਲੰਗਰ।',
       highlights: ['Four Sacred Laavan', 'Bhai Sahib Kirtan', 'Guru Ka Langar'],
       nativeHighlights: ['ਚਾਰ ਪਾਵਨ ਲਾਵਾਂ', 'ਰੱਬੀ ਕੀਰਤਨ', 'ਗੁਰੂ ਕਾ ਲੰਗਰ ਪ੍ਰਸ਼ਾਦ'],
-      calendarTimes: { start: '2026-11-28T09:30:00', end: '2026-11-28T14:00:00' }
+      calendarTimes: { start: '2027-11-28T09:30:00', end: '2027-11-28T14:00:00' }
     },
     {
       id: 'punjab-ev-4',
@@ -152,7 +152,7 @@ export const punjabTemplate: CulturalTemplate = {
       nativeTitle: 'ਸ਼ਾਨਦਾਰ ਰਿਸੈਪਸ਼ਨ ਅਤੇ ਆਫਟਰ ਪਾਰਟੀ',
       tagline: 'Grand couple entry, live tandoor BBQ counters, and DJ party till dawn',
       nativeTagline: 'ਸ਼ਾਨਦਾਰ ਜੋੜੀ ਐਂਟਰੀ, ਲਾਈਵ ਤੰਦੂਰ ਕਾਊਂਟਰ ਅਤੇ ਸਵੇਰ ਤੱਕ ਜਸ਼ਨ',
-      date: '29 Nov 2026',
+      date: '29 Nov 2027',
       nativeDate: '੨੯ ਨਵੰਬਰ ੨੦੨੬',
       time: '08:00 PM Till Sunrise',
       nativeTime: 'ਰਾਤ ੦੮:੦੦ ਵਜੇ ਤੋਂ ਸਵੇਰ ਤੱਕ',
@@ -167,7 +167,7 @@ export const punjabTemplate: CulturalTemplate = {
       nativeDescription: 'ਆਤਿਸ਼ਬਾਜ਼ੀ ਦੀ ਰੌਸ਼ਨੀ ਵਿੱਚ ਖਾਸ ਜੋੜੀ ਦਾ ਸਵਾਗਤ, ਸ਼ਾਹੀ ਡਿਨਰ ਅਤੇ ਖੁਸ਼ੀਆਂ ਭਰੀ ਮਹਿਫ਼ਿਲ।',
       highlights: ['Cold Pyro Entry', 'Live Amritsari Buffet', 'DJ Sunny Encore'],
       nativeHighlights: ['ਸ਼ਾਹੀ ਐਂਟਰੀ', 'ਅੰਮ੍ਰਿਤਸਰੀ ਜ਼ਾਇਕਾ ਬੁਫੇ', 'ਡੀਜੇ ਸਨੀ ਧਮਾਕਾ'],
-      calendarTimes: { start: '2026-11-29T20:00:00', end: '2026-11-30T04:00:00' }
+      calendarTimes: { start: '2027-11-29T20:00:00', end: '2027-11-30T04:00:00' }
     }
   ],
   venue: {

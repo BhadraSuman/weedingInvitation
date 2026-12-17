@@ -73,7 +73,7 @@ export const RanglaPunjabView: React.FC<RanglaPunjabViewProps> = ({
   const [mealPref, setMealPref] = useState<'punjabi' | 'veg'>('punjabi');
   const [copiedUpi, setCopiedUpi] = useState(false);
 
-  // Live Countdown State (Targeting 28 Nov 2026)
+  // Live Countdown State (Targeting 28 Nov 2027)
   const [timeLeft, setTimeLeft] = useState({
     days: 56,
     hours: 14,
@@ -358,7 +358,7 @@ export const RanglaPunjabView: React.FC<RanglaPunjabViewProps> = ({
               <span>🚂</span> PUNJAB MAIL EXPRESS • SPECIAL
             </span>
             <span className="text-xs font-extrabold text-[#ff4a8d] tracking-widest">
-              PNR: VIVAH2026
+              PNR: VIVAH2027
             </span>
           </div>
 

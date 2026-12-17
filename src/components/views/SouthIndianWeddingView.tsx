@@ -211,7 +211,7 @@ export const SouthIndianWeddingView: React.FC<SouthIndianWeddingViewProps> = ({
                   சுப முகூர்த்த நேரம் • Auspicious Muhurtham
                 </p>
                 <p className="text-lg sm:text-xl font-bold font-serif mt-1">
-                  வெள்ளிக்கிழமை, 4 டிசம்பர் 2026 | காலை 7:30 - 9:00 மணி
+                  வெள்ளிக்கிழமை, 4 டிசம்பர் 2027 | காலை 7:30 - 9:00 மணி
                 </p>
                 <p className="text-xs font-serif opacity-90 mt-0.5">
                   மணவறை: தாஜ் பிஷர்மேன்ஸ் கோவ், சென்னை

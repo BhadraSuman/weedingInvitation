@@ -42,7 +42,7 @@ export const bengaliTemplate: CulturalTemplate = {
     familySignoff: '॥ With Warmest Regards — Mukherjee & Banerjee Families ॥',
     nativeFamilySignoff: '॥ ইতি — মুখোপাধ্যায় ও বন্দ্যোপাধ্যায় পরিবার ॥'
   },
-  targetDate: '2026-11-28T20:15:00+05:30',
+  targetDate: '2027-11-28T20:15:00+05:30',
   targetDateNative: '১২ই অগ্রহায়ণ, ১৪৩৩ | রাত্রি ৮:১৫ ঘটিকায়',
   groom: {
     name: 'Anirban Mukherjee',
@@ -80,7 +80,7 @@ export const bengaliTemplate: CulturalTemplate = {
       nativeTitle: 'আইবুড়োভাত',
       tagline: 'The Traditional Bachelorhood Feast',
       nativeTagline: 'মধুর স্মৃতি ও স্নেহের পঞ্চব্যঞ্জন',
-      date: 'Thursday, 26th November 2026',
+      date: 'Thursday, 26th November 2027',
       nativeDate: '১০ই অগ্রহায়ণ, ১৪৩৩ (বৃহস্পতিবার)',
       time: '12:30 PM Onwards',
       nativeTime: 'দুপুর ১২:৩০ ঘটিকা হইতে',
@@ -95,7 +95,7 @@ export const bengaliTemplate: CulturalTemplate = {
       nativeDescription: 'পারিবারিক স্নেহ আর আদরের আয়োজনে পঞ্চভাজা, ইলিশ-চিংড়ি ও পায়েস সহযোগে আইবুড়ো জীবনের শেষ মধুর মধ্যাহ্নভোজ।',
       highlights: ['Maternal Blessings', '5-Course Traditional Thali', 'Kahaar Songs'],
       nativeHighlights: ['স্নেহাশিস ও শঙ্খধ্বনি', 'পঞ্চব্যঞ্জনে অন্নপ্রসাদ', 'পারিবারিক স্মৃতিচারণ'],
-      calendarTimes: { start: '20261126T070000Z', end: '20261126T110000Z' }
+      calendarTimes: { start: '20271126T070000Z', end: '20271126T110000Z' }
     },
     {
       id: 'bn-event-2',
@@ -104,7 +104,7 @@ export const bengaliTemplate: CulturalTemplate = {
       nativeTitle: 'গায়ে হলুদ ও শুভ অধিবাস',
       tagline: 'Turmeric, Dhaak & Laughter',
       nativeTagline: 'হরিদ্রার ছোঁয়া ও উলুধ্বনির উল্লাস',
-      date: 'Friday, 27th November 2026',
+      date: 'Friday, 27th November 2027',
       nativeDate: '১১ই অগ্রহায়ণ, ১৪৩৩ (শুক্রবার)',
       time: '10:00 AM Onwards',
       nativeTime: 'প্রভাত ১০:০০ ঘটিকা হইতে',
@@ -119,7 +119,7 @@ export const bengaliTemplate: CulturalTemplate = {
       nativeDescription: 'বর ও কনেকে শুভ কাঁচা হলুদের স্নিগ্ধ ছোঁয়া, বরতত্ত্ব ও কনেতত্ত্ব বিনিময়, আর ঢাকের তালে প্রাঙ্গণ মাতানো উৎসব।',
       highlights: ['Tattva Unveiling', 'Live Dhaak & Shankho', 'Mishti Bar'],
       nativeHighlights: ['তত্ত্ব প্রদর্শনী', 'লাইভ ঢাকের বোল ও উলুধ্বনি', 'রসগোল্লা ও মিষ্টিমুখ'],
-      calendarTimes: { start: '20261127T043000Z', end: '20261127T090000Z' }
+      calendarTimes: { start: '20271127T043000Z', end: '20271127T090000Z' }
     },
     {
       id: 'bn-event-3',
@@ -128,7 +128,7 @@ export const bengaliTemplate: CulturalTemplate = {
       nativeTitle: 'শুভ বিবাহ',
       tagline: 'Saat Paak, Shubho Drishti & Sindoor Daan',
       nativeTagline: 'সাত পাক, শুভ দৃষ্টি ও চিরন্তন বন্ধন',
-      date: 'Saturday, 28th November 2026',
+      date: 'Saturday, 28th November 2027',
       nativeDate: '১২ই অগ্রহায়ণ, ১৪৩৩ (শনিবার)',
       time: 'Bor Jatri: 6:30 PM | Lagna: 8:15 PM',
       nativeTime: 'বরযাত্রী: সন্ধ্যা ৬:৩০ | শুভ লগ্ন: রাত্রি ৮:১৫',
@@ -143,7 +143,7 @@ export const bengaliTemplate: CulturalTemplate = {
       nativeDescription: 'বৈদিক মন্ত্রোচ্চারণে পিঁড়িতে বসে সাত পাক, পান পাতার আড়ালে প্রথম মিলন শুভ দৃষ্টি, মালা বদল, কন্যাদান এবং পবিত্র সিঁদুর দান।',
       highlights: ['Bor Boron', 'Saat Paak & Shubho Drishti', 'Sindoor Daan'],
       nativeHighlights: ['বরণ ডালা ও বর বরণ', 'সাত পাক ও শুভ দৃষ্টি', 'সিঁদুর দান ও মালাবদল'],
-      calendarTimes: { start: '20261128T130000Z', end: '20261128T190000Z' }
+      calendarTimes: { start: '20271128T130000Z', end: '20271128T190000Z' }
     },
     {
       id: 'bn-event-4',
@@ -152,7 +152,7 @@ export const bengaliTemplate: CulturalTemplate = {
       nativeTitle: 'বৌভাত ও প্রীতিভোজ',
       tagline: 'Welcoming The Bride & Grand Banquet',
       nativeTagline: 'ভাত-কাপড় সংকল্প ও আনন্দ সংবর্ধনা',
-      date: 'Sunday, 29th November 2026',
+      date: 'Sunday, 29th November 2027',
       nativeDate: '১৩ই অগ্রহায়ণ, ১৪৩৩ (রবিবার)',
       time: '7:00 PM Onwards',
       nativeTime: 'সন্ধ্যা ৭:০০ ঘটিকা হইতে',
@@ -167,7 +167,7 @@ export const bengaliTemplate: CulturalTemplate = {
       nativeDescription: 'ভাত-কাপড়ের অঙ্গীকারে নতুন কনেকে পরিবারের বরণ, আত্মীয়-পরিজনের মিলনমেলা এবং সুস্বাদু রাজকীয় নৈশভোজ।',
       highlights: ['Bhaat Kapor Ceremony', 'Royal Bengali Buffet', 'Live Rabindrasangeet'],
       nativeHighlights: ['ভাত-কাপড় অনুষ্ঠান', 'রাজকীয় ভোজ ও মিষ্টি সম্ভার', 'লাইভ সুরের মূর্ছনা'],
-      calendarTimes: { start: '20261129T133000Z', end: '20261129T183000Z' }
+      calendarTimes: { start: '20271129T133000Z', end: '20271129T183000Z' }
     }
   ],
   venue: {

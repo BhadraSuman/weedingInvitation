@@ -3,8 +3,7 @@ import { Link } from 'react-router-dom';
 import { 
   Users, CheckCircle2, Clock, XCircle, Eye, Send, 
   Download, Plus, Search, Sparkles, Utensils, 
-  ExternalLink, Check, Copy, MessageCircle, Music,
-  Train, Film, Radio, Disc, ThumbsUp
+  ExternalLink, Check, Copy
 } from 'lucide-react';
 import { weddingsRegistry } from '../data/weddings';
 import { usePageMeta } from '../utils/seo';
@@ -22,18 +21,8 @@ interface GuestRecord {
   kidsCount: number;
   mealPref: 'traditional' | 'satvik';
   seatOrBerth?: string;
-  requestedSong?: string;
   lastReminderSent?: string;
   shagunAmount?: number;
-}
-
-interface DJRequest {
-  id: string;
-  guestName: string;
-  songTitle: string;
-  submittedAt: string;
-  status: 'queued' | 'approved' | 'played';
-  votes: number;
 }
 
 const INITIAL_GUESTS: Record<string, GuestRecord[]> = {
@@ -50,7 +39,6 @@ const INITIAL_GUESTS: Record<string, GuestRecord[]> = {
       adultsCount: 4,
       kidsCount: 2,
       mealPref: 'traditional',
-      requestedSong: '3 Peg (Sharry Mann)',
       shagunAmount: 11000
     },
     {
@@ -65,7 +53,6 @@ const INITIAL_GUESTS: Record<string, GuestRecord[]> = {
       adultsCount: 2,
       kidsCount: 1,
       mealPref: 'traditional',
-      requestedSong: 'Morni Banke (Bhangra Mix)',
       shagunAmount: 5100
     },
     {
@@ -80,7 +67,6 @@ const INITIAL_GUESTS: Record<string, GuestRecord[]> = {
       adultsCount: 3,
       kidsCount: 0,
       mealPref: 'satvik',
-      requestedSong: 'Sauda Khara Khara',
       shagunAmount: 21000
     },
     {
@@ -208,14 +194,6 @@ const INITIAL_GUESTS: Record<string, GuestRecord[]> = {
   ]
 };
 
-const INITIAL_DJ_REQUESTS: DJRequest[] = [
-  { id: 'dj-1', guestName: 'Harpreet Singh', songTitle: '3 Peg — Sharry Mann', submittedAt: '1 hour ago', status: 'approved', votes: 14 },
-  { id: 'dj-2', guestName: 'Jasleen Sandhu', songTitle: 'London Thumakda — Queen', submittedAt: '2 hours ago', status: 'approved', votes: 19 },
-  { id: 'dj-3', guestName: 'Daljeet Chawla', songTitle: 'Sauda Khara Khara — Good Newwz', submittedAt: 'Yesterday', status: 'queued', votes: 9 },
-  { id: 'dj-4', guestName: 'Simran & Gang', songTitle: 'Kala Chashma — Baar Baar Dekho', submittedAt: 'Yesterday', status: 'queued', votes: 24 },
-  { id: 'dj-5', guestName: 'Rohit Verma', songTitle: 'Mundian To Bach Ke — Panjabi MC', submittedAt: '2 days ago', status: 'played', votes: 31 }
-];
-
 const CULTURAL_FEAST_NAMES: Record<string, { label: string; tradName: string; satvikName: string }> = {
   'rangla-punjab': {
     label: 'Majha Royal Dhaba Feast',
@@ -286,8 +264,6 @@ export const HostDashboardPage: React.FC = () => {
 
   const [selectedEventSlug, setSelectedEventSlug] = useState('rangla-punjab');
   const [guestStore, setGuestStore] = useState<Record<string, GuestRecord[]>>(INITIAL_GUESTS);
-  const [djRequests, setDjRequests] = useState<DJRequest[]>(INITIAL_DJ_REQUESTS);
-  const [activeViewTab, setActiveViewTab] = useState<'guests' | 'dj' | 'feast'>('guests');
   const [searchQuery, setSearchQuery] = useState('');
   const [filterTab, setFilterTab] = useState<'all' | 'attending' | 'pending' | 'unopened' | 'declined'>('all');
   const [copiedId, setCopiedId] = useState<string | null>(null);
@@ -302,9 +278,8 @@ export const HostDashboardPage: React.FC = () => {
 
   // Active Wedding Entry
   const currentWedding = weddingsRegistry[selectedEventSlug] || weddingsRegistry['rangla-punjab'];
-  const cultureType = currentWedding?.cultureType || 'rangla_punjab';
   const coupleTitle = currentWedding?.title || 'Wedding Celebration';
-  const eventDate = currentWedding?.template?.targetDateNative || 'Winter 2026';
+  const eventDate = currentWedding?.template?.targetDateNative || 'Winter 2027';
   
   // Custom greeting message based on selected event
   const reminderNote = CULTURAL_GREETINGS[selectedEventSlug] || 
@@ -407,25 +382,8 @@ export const HostDashboardPage: React.FC = () => {
     setNewGuestPhone('');
   };
 
-  const toggleDjStatus = (id: string) => {
-    setDjRequests(prev => prev.map(req => {
-      if (req.id !== id) return req;
-      const nextStatus = req.status === 'queued' ? 'approved' : req.status === 'approved' ? 'played' : 'queued';
-      return { ...req, status: nextStatus };
-    }));
-  };
-
-  const copyDjPlaylist = () => {
-    const approved = djRequests.filter(r => r.status === 'approved');
-    const text = `🎧 *MIDNIGHT SANGEET DJ PLAYLIST*\n\n` +
-      approved.map((r, i) => `${i + 1}. ${r.songTitle} (Requested by ${r.guestName} • ${r.votes} votes)`).join('\n') +
-      `\n\n🎶 Total Approved Songs: ${approved.length}`;
-    navigator.clipboard.writeText(text);
-    alert('DJ Playlist copied to clipboard! You can paste it directly to your DJ or sound coordinator via WhatsApp.');
-  };
-
   const exportCsv = () => {
-    const headers = ['Guest Name', 'Phone', 'Category', 'Card Opened', 'RSVP Status', 'Adults', 'Kids', 'Feast Choice', 'Song Request'];
+    const headers = ['Guest Name', 'Phone', 'Category', 'Card Opened', 'RSVP Status', 'Adults', 'Kids', 'Feast Choice'];
     const rows = guests.map(g => [
       `"${g.name}"`,
       `"${g.phone}"`,
@@ -434,8 +392,7 @@ export const HostDashboardPage: React.FC = () => {
       g.rsvpStatus,
       g.adultsCount,
       g.kidsCount,
-      g.mealPref === 'traditional' ? 'Traditional Regional' : 'Satvik Pure Veg',
-      `"${g.requestedSong || 'None'}"`
+      g.mealPref === 'traditional' ? 'Traditional Regional' : 'Satvik Pure Veg'
     ]);
 
     const csvContent = 'data:text/csv;charset=utf-8,' + [headers.join(','), ...rows.map(e => e.join(','))].join('\n');
@@ -470,6 +427,9 @@ export const HostDashboardPage: React.FC = () => {
           </Link>
           <span className="text-xs bg-[#8B181B]/10 text-[#8B181B] px-2.5 py-0.5 rounded-full font-serif font-bold uppercase tracking-wider">
             Host Dashboard
+          </span>
+          <span className="hidden sm:inline-block text-[11px] bg-amber-100 text-amber-900 border border-amber-300 px-2.5 py-0.5 rounded-full font-serif font-semibold">
+            Sample Interactive Demo
           </span>
         </div>
 
@@ -515,7 +475,7 @@ export const HostDashboardPage: React.FC = () => {
               {coupleTitle}
             </h1>
             <p className="text-xs sm:text-sm font-serif text-[#F3E5AB]/90 mt-1 max-w-2xl">
-              📅 Date: <strong>{eventDate}</strong> • Live guest link clicks, regional feast counts, and DJ song requests.
+              📅 Date: <strong>{eventDate}</strong> • Sample guest link tracking, regional feast headcounts, and VIP WhatsApp reminders.
             </p>
           </div>
 
@@ -654,36 +614,8 @@ export const HostDashboardPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Section Navigation Tabs: Guest Roster vs Midnight DJ Console */}
-        <div className="flex items-center gap-2 border-b border-stone-200 pb-2">
-          <button
-            onClick={() => setActiveViewTab('guests')}
-            className={`px-4 py-2 rounded-2xl text-xs font-serif font-bold transition-all flex items-center gap-2 ${
-              activeViewTab === 'guests'
-                ? 'bg-[#8B181B] text-white shadow-md'
-                : 'bg-stone-100 text-stone-600 hover:bg-stone-200'
-            }`}
-          >
-            <Users className="w-4 h-4" />
-            <span>Guest Roster &amp; RSVP Links ({guests.length})</span>
-          </button>
-
-          <button
-            onClick={() => setActiveViewTab('dj')}
-            className={`px-4 py-2 rounded-2xl text-xs font-serif font-bold transition-all flex items-center gap-2 ${
-              activeViewTab === 'dj'
-                ? 'bg-purple-900 text-[#F3E5AB] shadow-md'
-                : 'bg-stone-100 text-stone-600 hover:bg-stone-200'
-            }`}
-          >
-            <Music className="w-4 h-4" />
-            <span>Midnight DJ Console &amp; Requests ({djRequests.length})</span>
-          </button>
-        </div>
-
-        {/* VIEW 1: GUEST ROSTER TABLE */}
-        {activeViewTab === 'guests' && (
-          <div className="bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden">
+        {/* VIEW: GUEST ROSTER TABLE */}
+        <div className="bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden">
             
             {/* Table Controls (Search & Filter Tabs) */}
             <div className="p-5 border-b border-stone-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -880,74 +812,6 @@ export const HostDashboardPage: React.FC = () => {
             </div>
 
           </div>
-        )}
-
-        {/* VIEW 2: MIDNIGHT DJ CONSOLE */}
-        {activeViewTab === 'dj' && (
-          <div className="bg-stone-900 text-[#F3E5AB] rounded-3xl p-6 border-2 border-[#D4AF37]/40 shadow-xl space-y-6">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-white/10">
-              <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-2xl bg-[#D4AF37] text-stone-950 flex items-center justify-center font-bold shadow-lg">
-                  <Disc className="w-6 h-6 animate-spin [animation-duration:6s]" />
-                </div>
-                <div>
-                  <h3 className="font-serif font-bold text-lg text-white">
-                    Live Sangeet DJ Request Queue
-                  </h3>
-                  <p className="text-xs font-serif text-[#F3E5AB]/70">
-                    Real-time songs requested by guests via Rangla Punjab and Bollywood Premiere turntable polls.
-                  </p>
-                </div>
-              </div>
-
-              <button
-                type="button"
-                onClick={copyDjPlaylist}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#D4AF37] hover:bg-[#C29D2C] text-stone-950 text-xs font-serif font-bold transition-transform active:scale-95 shadow-lg whitespace-nowrap self-start sm:self-auto"
-              >
-                <Radio className="w-4 h-4" />
-                <span>Export Approved Playlist for DJ</span>
-              </button>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {djRequests.map((req) => (
-                <div
-                  key={req.id}
-                  className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between hover:bg-white/10 transition-colors"
-                >
-                  <div className="space-y-1">
-                    <div className="flex items-center gap-2">
-                      <span className="font-bold text-white text-sm">{req.songTitle}</span>
-                      <span className="text-[10px] font-mono bg-[#D4AF37]/20 text-[#D4AF37] px-2 py-0.5 rounded-full font-bold">
-                        {req.votes} guest votes
-                      </span>
-                    </div>
-                    <p className="text-xs text-stone-400">
-                      Requested by <strong>{req.guestName}</strong> • {req.submittedAt}
-                    </p>
-                  </div>
-
-                  <div className="flex items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={() => toggleDjStatus(req.id)}
-                      className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
-                        req.status === 'approved'
-                          ? 'bg-emerald-500 text-stone-950 shadow-md'
-                          : req.status === 'played'
-                          ? 'bg-stone-700 text-stone-400'
-                          : 'bg-amber-600 text-white'
-                      }`}
-                    >
-                      {req.status === 'approved' ? '✓ Approved' : req.status === 'played' ? 'Played' : 'Queued'}
-                    </button>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
 
       </main>
 

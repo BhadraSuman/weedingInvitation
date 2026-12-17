@@ -199,7 +199,7 @@ export const RoyalNorthWeddingView: React.FC<RoyalNorthWeddingViewProps> = ({
           {/* Date & Venue badges */}
           <div className="relative z-10 inline-flex flex-wrap items-center justify-center gap-3 mt-4">
             <div className="px-5 py-2 rounded-full bg-[#3B0709] border border-[#D4AF37] text-xs font-serif text-[#F3E5AB] hover:bg-[#D4AF37] hover:text-[#3B0709] transition-colors duration-300">
-              📅 {lang === 'native' ? template.targetDateNative : 'Monday, 14th December 2026'}
+              📅 {lang === 'native' ? template.targetDateNative : 'Monday, 14th December 2027'}
             </div>
             <div className="px-5 py-2 rounded-full bg-[#3B0709] border border-[#D4AF37] text-xs font-serif text-[#F3E5AB] hover:bg-[#D4AF37] hover:text-[#3B0709] transition-colors duration-300">
               📍 {lang === 'native' ? template.venue.nativeName : template.venue.name}

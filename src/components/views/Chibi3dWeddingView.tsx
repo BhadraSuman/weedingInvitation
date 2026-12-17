@@ -66,7 +66,7 @@ export const Chibi3dWeddingView: React.FC<Chibi3dWeddingViewProps> = ({
       emoji: '🌊'
     },
     {
-      year: '2026',
+      year: '2027',
       title: isHindi ? 'शुभ विवाह — जीवन भर का साथ 🔔' : 'Forever & Always — The Wedding 🔔',
       desc: isHindi
         ? 'अब हम अपने नए सफर की शुरुआत कर रहे हैं, आप सभी के प्यार और आशीर्वाद के साथ।'
@@ -211,7 +211,7 @@ export const Chibi3dWeddingView: React.FC<Chibi3dWeddingViewProps> = ({
           <div className="my-6 inline-flex flex-wrap items-center justify-center gap-3">
             <div className="px-5 py-2.5 rounded-full bg-[#E11D48] text-white font-bold text-xs sm:text-sm shadow-md flex items-center gap-2">
               <Calendar className="w-4 h-4 text-yellow-300" />
-              <span>{isHindi ? template.targetDateNative : 'Friday, 18th December 2026 | Vivah: 07:30 PM'}</span>
+              <span>{isHindi ? template.targetDateNative : 'Friday, 18th December 2027 | Vivah: 07:30 PM'}</span>
             </div>
             <div className="px-5 py-2.5 rounded-full bg-white border-2 border-[#8B5CF6] text-[#8B5CF6] font-bold text-xs sm:text-sm shadow-sm flex items-center gap-2">
               <MapPin className="w-4 h-4 text-[#8B5CF6]" />

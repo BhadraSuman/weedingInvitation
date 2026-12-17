@@ -42,8 +42,8 @@ export const modernMinimalTemplate: CulturalTemplate = {
     familySignoff: '॥ With Love — Kabir & Alisha and Families ॥',
     nativeFamilySignoff: '॥ Warmly Invited by Roy & Mehta Families ॥'
   },
-  targetDate: '2026-12-20T17:00:00+05:30',
-  targetDateNative: 'Sunday, December 20, 2026 | Sunset at 05:00 PM',
+  targetDate: '2027-12-20T17:00:00+05:30',
+  targetDateNative: 'Sunday, December 20, 2027 | Sunset at 05:00 PM',
   groom: {
     name: 'Kabir Roy',
     nativeName: 'Kabir Roy',
@@ -80,8 +80,8 @@ export const modernMinimalTemplate: CulturalTemplate = {
       nativeTitle: 'Sunset & Jazz Soirée',
       tagline: 'Coastal Breeze, Acoustic Tunes & Aperitifs',
       nativeTagline: 'Unwinding by the sea with wine & melodies',
-      date: 'Saturday, 19th December 2026',
-      nativeDate: 'Saturday, 19th December 2026',
+      date: 'Saturday, 19th December 2027',
+      nativeDate: 'Saturday, 19th December 2027',
       time: '04:30 PM Till Dusk',
       nativeTime: '04:30 PM Onwards',
       venueName: 'The Cliffside Deck, Cabo Serai, South Goa',
@@ -95,7 +95,7 @@ export const modernMinimalTemplate: CulturalTemplate = {
       nativeDescription: 'Relaxed sundowner with ocean views, craft cocktails, woodfired bites, and good vibes.',
       highlights: ['Sunset Jazz & Saxophone', 'Gelato & Aperitif Bar', 'Polaroid Guest Memory Wall'],
       nativeHighlights: ['Live Saxophone', 'Signature Cocktails', 'Polaroid Keepsakes'],
-      calendarTimes: { start: '20261219T110000Z', end: '20261219T150000Z' }
+      calendarTimes: { start: '20271219T110000Z', end: '20271219T150000Z' }
     },
     {
       id: 'mm-event-2',
@@ -104,8 +104,8 @@ export const modernMinimalTemplate: CulturalTemplate = {
       nativeTitle: 'Exchange of Vows & Sunset Feast',
       tagline: 'Promise of a Lifetime Under the Banyan Canopy',
       nativeTagline: 'Two souls, one heartfelt promise',
-      date: 'Sunday, 20th December 2026',
-      nativeDate: 'Sunday, 20th December 2026',
+      date: 'Sunday, 20th December 2027',
+      nativeDate: 'Sunday, 20th December 2027',
       time: 'Ceremony: 05:00 PM | Dinner: 07:30 PM',
       nativeTime: '05:00 PM Sunset Ceremony',
       venueName: 'The Coastal Banyan Lawn, Cabo Serai, Goa',
@@ -119,7 +119,7 @@ export const modernMinimalTemplate: CulturalTemplate = {
       nativeDescription: 'Heartwarming ceremony surrounded by loved ones, followed by multi-course dining and midnight dancing.',
       highlights: ['Violin & Cello Processional', 'Personal Written Vows', 'Candlelit Chef Tasting Menu'],
       nativeHighlights: ['String Quartet', 'Champagne Toast', 'Starlit After-Party'],
-      calendarTimes: { start: '20261220T113000Z', end: '20261220T173000Z' }
+      calendarTimes: { start: '20271220T113000Z', end: '20271220T173000Z' }
     }
   ],
   venue: {

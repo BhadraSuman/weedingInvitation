@@ -133,7 +133,7 @@ export const HostDashboardSpotlight: React.FC = () => {
 
             <div className="mt-4 pt-3 border-t border-stone-800 text-center">
               <span className="text-[11px] font-serif text-[#D4AF37]">
-                ✨ Included complimentary with all Premium &amp; Royal Packages
+                ✨ Included complimentary with Gold &amp; Platinum Packages
               </span>
             </div>
 

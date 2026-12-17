@@ -342,7 +342,7 @@ export const AnnaprashanView: React.FC<AnnaprashanViewProps> = ({
           <div className="my-6 inline-flex flex-wrap items-center justify-center gap-3">
             <div className="px-5 py-2.5 rounded-full bg-[#92400E] text-[#FFFBEB] font-bengali text-xs sm:text-sm font-black shadow-md flex items-center gap-2">
               <span>📅</span>
-              <span>{isBengali ? template.targetDateNative : 'Sunday, 15th November 2026 | Lagna: 12:30 PM'}</span>
+              <span>{isBengali ? template.targetDateNative : 'Sunday, 15th November 2027 | Lagna: 12:30 PM'}</span>
             </div>
             <div className="px-5 py-2.5 rounded-full bg-white border-2 border-emerald-500 text-[#065F46] font-bengali text-xs sm:text-sm font-black shadow-sm flex items-center gap-2">
               <span>📍</span>

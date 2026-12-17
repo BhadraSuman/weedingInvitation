@@ -42,7 +42,7 @@ export const potKathaTemplate: CulturalTemplate = {
     familySignoff: '॥ With blessings of Roy & Basu Families ॥',
     nativeFamilySignoff: '॥ আশীর্বাদকামী: রায় ও বসু পরিবার, কলকাতা ॥'
   },
-  targetDate: '2026-12-12T18:45:00+05:30',
+  targetDate: '2027-12-12T18:45:00+05:30',
   targetDateNative: '২৬ অগ্রহায়ণ ১৪৩৩ | গোধূলিলগ্ন সন্ধ্যা ০৬:৪৫',
   groom: {
     name: 'Debashish Roy',
@@ -80,8 +80,8 @@ export const potKathaTemplate: CulturalTemplate = {
       nativeTitle: 'প্রথম পর্ব: আইবুড়োভাত উৎসব',
       tagline: 'Traditional farewell bachelorhood feast with home delicacies',
       nativeTagline: 'কন্যার পৈতৃক ভবনে আশীর্বাদ, শাঁখা-পলা বরণ ও পঞ্চব্যঞ্জন ভোজ',
-      date: '10 Dec 2026',
-      nativeDate: '১০ ডিসেম্বর ২০২৬',
+      date: '10 Dec 2027',
+      nativeDate: '১০ ডিসেম্বর ২০২৭',
       time: '12:30 PM',
       nativeTime: 'দুপুর ১২:৩০ ঘটিকা',
       venueName: 'Basu Residence, Ballygunge Circular Road, Kolkata',
@@ -95,7 +95,7 @@ export const potKathaTemplate: CulturalTemplate = {
       nativeDescription: 'দুই বাড়ির ঠাকুমা-দিদিমাদের মিষ্টি হাসি, নারকেল নাড়ু ও ভোজের পাতে পদ্মার টাটকা ইলিশের আতিথেয়তা।',
       highlights: ['Panchabyanajan Feast', 'Grandmother Blessings', 'Uludhoni'],
       nativeHighlights: ['পঞ্চব্যঞ্জন ও ইলিশ ভোজ', 'ঠাকুমা-দিদিমার আশীর্বাদ', 'শঙ্খ ও উলুধ্বনি'],
-      calendarTimes: { start: '2026-12-10T12:30:00', end: '2026-12-10T16:00:00' }
+      calendarTimes: { start: '2027-12-10T12:30:00', end: '2027-12-10T16:00:00' }
     },
     {
       id: 'pot-ev-2',
@@ -104,8 +104,8 @@ export const potKathaTemplate: CulturalTemplate = {
       nativeTitle: 'দ্বিতীয় পর্ব: গায়ে হলুদ ও তত্ত্ব বিনিময়',
       tagline: 'Pure chandan, turmeric glow, fish tray gifts and rolling laughter',
       nativeTagline: 'সুগন্ধি চন্দন ও মঙ্গল শঙ্খধ্বনি সহ তত্ত্ব বরণ',
-      date: '11 Dec 2026',
-      nativeDate: '১১ ডিসেম্বর ২০২৬',
+      date: '11 Dec 2027',
+      nativeDate: '১১ ডিসেম্বর ২০২৭',
       time: '09:00 AM',
       nativeTime: 'সকাল ০৯:০০ ঘটিকা',
       venueName: 'Roy Kutir Aangan, Kolkata',
@@ -119,7 +119,7 @@ export const potKathaTemplate: CulturalTemplate = {
       nativeDescription: 'সিঁদুর-হলুদে চর্চিত গঙ্গাজলের আশীর্বাদে তত্ত্বের সাজানো রুই-ইলিশ ও মঙ্গল ঢাকের উৎসব।',
       highlights: ['Tattwa Fish Display', 'Ubtan & Chandan', 'Dhaaki Drummers'],
       nativeHighlights: ['সাজানো তত্ত্বের মাছ', 'কাঁচা হলুদ ও চন্দন চর্চা', 'মঙ্গল ঢাকির বাজনা'],
-      calendarTimes: { start: '2026-12-11T09:00:00', end: '2026-12-11T13:00:00' }
+      calendarTimes: { start: '2027-12-11T09:00:00', end: '2027-12-11T13:00:00' }
     },
     {
       id: 'pot-ev-3',
@@ -128,8 +128,8 @@ export const potKathaTemplate: CulturalTemplate = {
       nativeTitle: 'তৃতীয় পর্ব: শুভ বিবাহ ও সাতপাক',
       tagline: 'Seven sacred vows around the holy fire at Sovabazar Rajbari',
       nativeTagline: 'শোভাবাজার ঐতিহ্যবাহী রাজবাড়ি প্রাঙ্গণে গোধূলিলগ্নে শুভ দৃষ্টি ও সাতপাক',
-      date: '12 Dec 2026',
-      nativeDate: '১২ ডিসেম্বর ২০২৬',
+      date: '12 Dec 2027',
+      nativeDate: '১২ ডিসেম্বর ২০২৭',
       time: '06:45 PM (Godhuli Lagna)',
       nativeTime: 'গোধূলিলগ্ন সন্ধ্যা ০৬:৪৫',
       venueName: 'Sovabazar Rajbari Natmandir, Kolkata',
@@ -143,7 +143,7 @@ export const potKathaTemplate: CulturalTemplate = {
       nativeDescription: 'ঐতিহাসিক রাজবাড়ির নাটমন্দিরে শুভ দৃষ্টি, মালা বদল, কন্যাদান ও অগ্নিসাক্ষী সাতপাক।',
       highlights: ['Saat Paak & Shubho Drishti', 'Kanyadaan', 'Sindoor Daan'],
       nativeHighlights: ['সাতপাক ও শুভ দৃষ্টি', 'মালা বদল', 'সিঁদুর দান ও লাজাহোম'],
-      calendarTimes: { start: '2026-12-12T18:45:00', end: '2026-12-13T01:00:00' }
+      calendarTimes: { start: '2027-12-12T18:45:00', end: '2027-12-13T01:00:00' }
     },
     {
       id: 'pot-ev-4',
@@ -152,8 +152,8 @@ export const potKathaTemplate: CulturalTemplate = {
       nativeTitle: 'চতুর্থ পর্ব: প্রীতিভোজ ও বৌভাত',
       tagline: 'Welcoming the new bride and royal Bengali feast',
       nativeTagline: 'বরযাত্রী বরণ, ভাতের থালি দান ও রাজকীয় নৈশভোজ',
-      date: '14 Dec 2026',
-      nativeDate: '১৪ ডিসেম্বর ২০২৬',
+      date: '14 Dec 2027',
+      nativeDate: '১৪ ডিসেম্বর ২০২৭',
       time: '07:30 PM',
       nativeTime: 'রাত্রি ০৭:৩০ ঘটিকা',
       venueName: 'The Royal Bengal Hall, Kolkata',
@@ -167,7 +167,7 @@ export const potKathaTemplate: CulturalTemplate = {
       nativeDescription: 'নববধূর ভাত-কাপড় অর্পণ, বিশিষ্ট গুণীজন সংবর্ধনা ও রসনাতৃপ্তিকর প্রীতিভোজ।',
       highlights: ['Bhaat-Kapor Vow', 'Grand Feast', 'Music Mehfil'],
       nativeHighlights: ['ভাত-কাপড়ের দায়িত্ব গ্রহণ', 'রাজকীয় প্রীতিভোজ', 'সুর-সঙ্গীত আসর'],
-      calendarTimes: { start: '2026-12-14T19:30:00', end: '2026-12-14T23:30:00' }
+      calendarTimes: { start: '2027-12-14T19:30:00', end: '2027-12-14T23:30:00' }
     }
   ],
   venue: {

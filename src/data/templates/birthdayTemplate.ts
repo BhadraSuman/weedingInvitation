@@ -42,8 +42,8 @@ export const birthdayTemplate: CulturalTemplate = {
     familySignoff: '॥ Awaiting Your Smiles — Sen & Banerjee Family ॥',
     nativeFamilySignoff: '॥ একরাশ ভালোবাসা ও প্রতীক্ষায় — সেন ও ব্যানার্জী পরিবার ॥'
   },
-  targetDate: '2026-12-20T18:30:00+05:30',
-  targetDateNative: 'রবিবার, ২০শে ডিসেম্বর ২০২৬ | কেক কাটার শুভক্ষণ: সন্ধ্যা ৭:০০',
+  targetDate: '2027-12-20T18:30:00+05:30',
+  targetDateNative: 'রবিবার, ২০শে ডিসেম্বর ২০২৭ | কেক কাটার শুভক্ষণ: সন্ধ্যা ৭:০০',
   groom: {
     name: 'Princess Ananya Sen',
     nativeName: 'রাজকন্যা অনন্যা সেন',
@@ -80,8 +80,8 @@ export const birthdayTemplate: CulturalTemplate = {
       nativeTitle: 'রাজকন্যার আগমন ও জাদুকরী শো',
       tagline: 'Bubble Welcoming & Illusion Magic for Kids',
       nativeTagline: 'রঙিন বেলুন ও শিশুদের জন্য চমকপ্রদ ম্যাজিক শো',
-      date: 'Sunday, 20th December 2026',
-      nativeDate: 'রবিবার, ২০শে ডিসেম্বর ২০২৬',
+      date: 'Sunday, 20th December 2027',
+      nativeDate: 'রবিবার, ২০শে ডিসেম্বর ২০২৭',
       time: '06:00 PM Onwards',
       nativeTime: 'সন্ধ্যা ৬:০০ ঘটিকা',
       venueName: 'The Imperial Lawn, ITC Sonar Kolkata',
@@ -95,7 +95,7 @@ export const birthdayTemplate: CulturalTemplate = {
       nativeDescription: 'স্বাগত পানীয়, শিশুদের জন্য ফেস-পেইন্টিং, বেলুন আর্ট ও জাদুকরের আকর্ষণীয় ম্যাজিক প্রদর্শনী।',
       highlights: ['Live Magic Show', 'Face Painting & Balloon Art', 'Bubble Welcome'],
       nativeHighlights: ['লাইভ ম্যাজিক শো', 'ফেস পেইন্টিং ও কার্টুন আর্ট', 'বাবল এন্ট্রান্স'],
-      calendarTimes: { start: '20261220T123000Z', end: '20261220T133000Z' }
+      calendarTimes: { start: '20271220T123000Z', end: '20271220T133000Z' }
     },
     {
       id: 'bd-event-2',
@@ -104,8 +104,8 @@ export const birthdayTemplate: CulturalTemplate = {
       nativeTitle: 'রাজকীয় কেক কাটার মাহেন্দ্রক্ষণ',
       tagline: 'Singing Happy Birthday with Confetti & Sparklers',
       nativeTagline: 'কনফেটি ব্লাস্ট ও রঙিন স্পার্কলার্স সহযোগে কেক কাটার উৎসব',
-      date: 'Sunday, 20th December 2026',
-      nativeDate: 'রবিবার, ২০শে ডিসেম্বর ২০২৬',
+      date: 'Sunday, 20th December 2027',
+      nativeDate: 'রবিবার, ২০শে ডিসেম্বর ২০২৭',
       time: '07:15 PM Sharp',
       nativeTime: 'সন্ধ্যা ৭:১৫ ঘটিকা',
       venueName: 'The Grand Ballroom, ITC Sonar Kolkata',
@@ -119,7 +119,7 @@ export const birthdayTemplate: CulturalTemplate = {
       nativeDescription: 'রূপকথার ৩ তলা ক্যাসেল কেক কাটবে ছোট্ট অনন্যা। আতশবাজি ও জন্মদিনের গানের সুরে মেতে উঠবে সবাই।',
       highlights: ['Fairytale 3-Tier Cake', 'Indoor Cold Pyro', 'Happy Birthday Chorus'],
       nativeHighlights: ['রূপকথার ৩-তলা রাজকীয় কেক', 'রঙিন কনফেটি ও স্পার্কলার্স', 'সমবেত জন্মদিনের গান'],
-      calendarTimes: { start: '20261220T134500Z', end: '20261220T143000Z' }
+      calendarTimes: { start: '20271220T134500Z', end: '20271220T143000Z' }
     },
     {
       id: 'bd-event-3',
@@ -128,8 +128,8 @@ export const birthdayTemplate: CulturalTemplate = {
       nativeTitle: 'উৎসুক নৈশভোজ ও লাইভ মিউজিক',
       tagline: 'Multi-Cuisine Buffet, Chocolate Fountain & Acoustic Beats',
       nativeTagline: 'চকোলেট ফাউন্টেন, লাইভ ফুড কাউন্টার ও সুরমায়ী গান',
-      date: 'Sunday, 20th December 2026',
-      nativeDate: 'রবিবার, ২০শে ডিসেম্বর ২০২৬',
+      date: 'Sunday, 20th December 2027',
+      nativeDate: 'রবিবার, ২০শে ডিসেম্বর ২০২৭',
       time: '08:00 PM Onwards',
       nativeTime: 'রাত ৮:০০ ঘটিকা থেকে',
       venueName: 'The Grand Ballroom & Terrace, ITC Sonar',
@@ -143,7 +143,7 @@ export const birthdayTemplate: CulturalTemplate = {
       nativeDescription: 'কলকাতা বিরিয়ানি, লাইভ পাস্তা কাউন্টার, চকোলেট ফাউন্টেন, কাপকেক বার ও জনপ্রিয় গানের সুরে রাজকীয় নৈশভোজ।',
       highlights: ['Artisanal Food Counters', 'Chocolate Fountain & Cupcakes', 'Live Acoustic Band'],
       nativeHighlights: ['লাইভ পাস্তা ও চাট কাউন্টার', 'চকোলেট ফাউন্টেন বার', 'লাইভ ব্যান্ডের মনমাতানো গান'],
-      calendarTimes: { start: '20261220T143000Z', end: '20261220T180000Z' }
+      calendarTimes: { start: '20271220T143000Z', end: '20271220T180000Z' }
     }
   ],
   venue: {

@@ -42,8 +42,8 @@ export const chibi3dTemplate: CulturalTemplate = {
     familySignoff: '॥ With Warm Hugs & Excitement — Sharma & Verma Families ॥',
     nativeFamilySignoff: '॥ स्नेहाभिलाषी — शर्मा एवं वर्मा परिवार ॥'
   },
-  targetDate: '2026-12-18T19:30:00+05:30',
-  targetDateNative: 'शुक्रवार, १८ दिसम्बर २०२६ | सायं ७:३० बजे',
+  targetDate: '2027-12-18T19:30:00+05:30',
+  targetDateNative: 'शुक्रवार, १८ दिसम्बर २०२৭ | सायं ७:३० बजे',
   groom: {
     name: 'Kunal Sharma',
     nativeName: 'कुणाल शर्मा',
@@ -80,8 +80,8 @@ export const chibi3dTemplate: CulturalTemplate = {
       nativeTitle: 'उमंग हल्दी उत्सव',
       tagline: 'Yellow splash, flower rain & dhol beats',
       nativeTagline: 'हल्दी, फूल और खुशियों की बौछार',
-      date: 'Thursday, Dec 17, 2026',
-      nativeDate: '१७ दिसम्बर २०२६ (गुरुवार)',
+      date: 'Thursday, Dec 17, 2027',
+      nativeDate: '१७ दिसम्बर २०२৭ (गुरुवार)',
       time: '11:00 AM onwards',
       nativeTime: 'प्रातः ११:०० बजे',
       venueName: 'Poolside Lawns, The Oberoi Sukhvilas, Chandigarh',
@@ -95,7 +95,7 @@ export const chibi3dTemplate: CulturalTemplate = {
       nativeDescription: 'सुगंधित उबटन, गेंदे के फूलों की होली और ढोल की थाप पर शानदार जश्न।',
       highlights: ['Flower Petal Shower', 'Live Dholak Beats', 'Chilled Thandai Bar', 'Floral Jewelry Stall'],
       nativeHighlights: ['फूलों की होली', 'लाइव ढोल', 'ठंडाई बार', 'फ्लोरल ज्वेलरी'],
-      calendarTimes: { start: '20261217T053000Z', end: '20261217T093000Z' }
+      calendarTimes: { start: '20271217T053000Z', end: '20271217T093000Z' }
     },
     {
       id: 'chibi-sangeet',
@@ -104,8 +104,8 @@ export const chibi3dTemplate: CulturalTemplate = {
       nativeTitle: 'धमाकेदार संगीत निशा',
       tagline: 'Family dance battles, glitter & DJ till 2 AM',
       nativeTagline: 'डांस फेस-ऑफ और डीजे की धमाकेदार धुन',
-      date: 'Thursday, Dec 17, 2026',
-      nativeDate: '१७ दिसम्बर २०२६ (गुरुवार)',
+      date: 'Thursday, Dec 17, 2027',
+      nativeDate: '१७ दिसम्बर २०२৭ (गुरुवार)',
       time: '07:30 PM onwards',
       nativeTime: 'सायं ०७:३० बजे',
       venueName: 'Grand Crystal Ballroom, The Oberoi Sukhvilas',
@@ -119,7 +119,7 @@ export const chibi3dTemplate: CulturalTemplate = {
       nativeDescription: 'दूल्हे और दुल्हन के परिवारों के बीच शानदार डांस मुकाबला, कॉकटेल और धमाकेदार संगीत।',
       highlights: ['Family Dance Face-Off', 'DJ Night & EDM Mashups', 'Late Night Taco & Chaat Counter', 'Photo Booth with Fun Props'],
       nativeHighlights: ['फैमिली डांस फेस-ऑफ', 'डीजे नाइट', 'चाट एवं टैको कॉर्नर', 'फन फोटो बूथ'],
-      calendarTimes: { start: '20261217T140000Z', end: '20261217T203000Z' }
+      calendarTimes: { start: '20271217T140000Z', end: '20271217T203000Z' }
     },
     {
       id: 'chibi-wedding',
@@ -128,8 +128,8 @@ export const chibi3dTemplate: CulturalTemplate = {
       nativeTitle: 'शुभ वरमाला एवं पावन फेरे',
       tagline: 'Saat Pheras under the starry open-air mandap',
       nativeTagline: 'तारों की छांव में सात पावन वचन',
-      date: 'Friday, Dec 18, 2026',
-      nativeDate: '१८ दिसम्बर २०२६ (शुक्रवार)',
+      date: 'Friday, Dec 18, 2027',
+      nativeDate: '१८ दिसम्बर २०२৭ (शुक्रवार)',
       time: '07:30 PM (Baraat) | 09:15 PM (Pheras)',
       nativeTime: 'सायं ७:३० (बारात) | रात्रि ९:१५ (फेरे)',
       venueName: 'The Royal Courtyard, The Oberoi Sukhvilas',
@@ -143,7 +143,7 @@ export const chibi3dTemplate: CulturalTemplate = {
       nativeDescription: 'विंटेज कार में बारात का आगमन, तारों की रोशनी में जयमाला और पवित्र अग्नि के समक्ष सात फेरे।',
       highlights: ['Grand Vintage Car Baraat', 'Fireworks & Cold Sparks', 'Vedic Chanting with Live Shehnai', 'Royal Rajasthani & Continental Feast'],
       nativeHighlights: ['विंटेज बारात', 'आतिशबाजी', 'लाइव शहनाई', 'शाही प्रीतिभोज'],
-      calendarTimes: { start: '20261218T140000Z', end: '20261218T193000Z' }
+      calendarTimes: { start: '20271218T140000Z', end: '20271218T193000Z' }
     }
   ],
   venue: {

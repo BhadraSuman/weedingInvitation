@@ -152,14 +152,15 @@ export const VivahExpressView: React.FC<VivahExpressViewProps> = ({
 
     const mealLabel = mealOption === 'veg' ? 'Veg Maharaja (Pure Satvik/Jain)' : 'Royal Non-Veg (Awadhi Feast)';
     const msg =
-      `🚂 *VIVAH EXPRESS (TRAIN #2026) RSVP CONFIRMATION*\n\n` +
+      `🚂 *VIVAH EXPRESS (TRAIN #2027) RSVP CONFIRMATION*\n\n` +
       `👤 *Primary Passenger:* ${passengerName}\n` +
       `🎟 *Berths Requested:* ${berthCount}\n` +
       `🍛 *Pantry Meal Choice:* ${mealLabel}\n` +
       `📋 *PNR:* 2612-ANIDEB\n` +
       `Status: Allotted (CNF). Looking forward to the wedding journey!`;
 
-    const targetNumber = '916203868358';
+    const hostNumber = template?.rsvpContacts?.[0]?.whatsappNumber?.replace(/[^0-9]/g, '');
+    const targetNumber = hostNumber || '916203868358';
     const waUrl = `https://api.whatsapp.com/send?phone=${targetNumber}&text=${encodeURIComponent(msg)}`;
     setTimeout(() => {
       window.open(waUrl, '_blank');
@@ -243,7 +244,7 @@ export const VivahExpressView: React.FC<VivahExpressViewProps> = ({
                   </span>
                 </div>
                 <span className="ticket-stamp-chip text-[11px] font-mono bg-[#002046] text-white px-2 py-0.5 rounded tracking-widest font-bold">
-                  SPL #2026
+                  SPL #2027
                 </span>
               </div>
               <div className="flex items-center justify-between text-[#44474E] text-[11px] font-mono">
@@ -427,7 +428,7 @@ export const VivahExpressView: React.FC<VivahExpressViewProps> = ({
                 PLATFORM ELECTRONIC DISPLAY • VIVAH COUNTDOWN
               </span>
             </div>
-            <span className="text-[10px] font-mono text-[#D3E4FE]">TRAIN 2026</span>
+            <span className="text-[10px] font-mono text-[#D3E4FE]">TRAIN 2027</span>
           </div>
 
           {/* Monospace Amber Flip Digits Grid */}
@@ -473,7 +474,7 @@ export const VivahExpressView: React.FC<VivahExpressViewProps> = ({
           {/* Running LED Marquee Ticker */}
           <div className="overflow-hidden bg-[#090B10] py-1 px-2 rounded flex items-center">
             <div className="whitespace-nowrap inline-block animate-marquee text-[10px] font-mono text-[#FEA619] font-bold tracking-wider">
-              ★★★ TRAIN NO. 2026 VIVAH EXPRESS IS RUNNING STRICTLY ON TIME ★ GUESTS REQUESTED TO ASSEMBLE AT PLATFORM 1 ★ NO WAITING LIST (WL) / NO RAC — ALL TICKETS DIRECTLY CONFIRMED (CNF) WITH ROYAL HOSPITALITY ★★★
+              ★★★ TRAIN NO. 2027 VIVAH EXPRESS IS RUNNING STRICTLY ON TIME ★ GUESTS REQUESTED TO ASSEMBLE AT PLATFORM 1 ★ NO WAITING LIST (WL) / NO RAC — ALL TICKETS DIRECTLY CONFIRMED (CNF) WITH ROYAL HOSPITALITY ★★★
             </div>
           </div>
         </section>
@@ -536,7 +537,7 @@ export const VivahExpressView: React.FC<VivahExpressViewProps> = ({
                 </div>
                 <button
                   type="button"
-                  onClick={() => handleAddToCalendar('Haldi Junction - Vivah Express', '2026-12-24T10:00:00', 'Peeli Kothi Lawns')}
+                  onClick={() => handleAddToCalendar('Haldi Junction - Vivah Express', '2027-12-24T10:00:00', 'Peeli Kothi Lawns')}
                   className="mt-1 bg-[#EFF4FF] hover:bg-[#D3E4FE] text-[#002046] text-xs font-mono py-1.5 px-3 rounded flex items-center justify-center gap-1.5 font-bold transition-all"
                 >
                   <Calendar className="w-3.5 h-3.5" /> ADD TO IRCTC CALENDAR
@@ -581,7 +582,7 @@ export const VivahExpressView: React.FC<VivahExpressViewProps> = ({
                 </div>
                 <button
                   type="button"
-                  onClick={() => handleAddToCalendar('Sangeet Central - Vivah Express', '2026-12-25T18:00:00', 'Courtyard Grand Ballroom')}
+                  onClick={() => handleAddToCalendar('Sangeet Central - Vivah Express', '2027-12-25T18:00:00', 'Courtyard Grand Ballroom')}
                   className="mt-1 bg-[#EFF4FF] hover:bg-[#D3E4FE] text-[#002046] text-xs font-mono py-1.5 px-3 rounded flex items-center justify-center gap-1.5 font-bold transition-all"
                 >
                   <Calendar className="w-3.5 h-3.5" /> ADD TO IRCTC CALENDAR
@@ -625,7 +626,7 @@ export const VivahExpressView: React.FC<VivahExpressViewProps> = ({
                 </div>
                 <button
                   type="button"
-                  onClick={() => handleAddToCalendar('Shubh Vivah Central - Vivah Express', '2026-12-26T18:30:00', 'Sheesh Mandap Poolside')}
+                  onClick={() => handleAddToCalendar('Shubh Vivah Central - Vivah Express', '2027-12-26T18:30:00', 'Sheesh Mandap Poolside')}
                   className="mt-1 bg-[#EFF4FF] hover:bg-[#D3E4FE] text-[#002046] text-xs font-mono py-1.5 px-3 rounded flex items-center justify-center gap-1.5 font-bold transition-all"
                 >
                   <Calendar className="w-3.5 h-3.5" /> ADD TO IRCTC CALENDAR
@@ -849,7 +850,7 @@ export const VivahExpressView: React.FC<VivahExpressViewProps> = ({
           <div className="flex items-center gap-2 font-bold text-[#002046]">
             <span>BHARAT SHUBH RAILWAYS</span>
             <span>•</span>
-            <span>COACH #LOVE-2026</span>
+            <span>COACH #LOVE-2027</span>
             <span>•</span>
             <span>HAPPY JOURNEY</span>
           </div>

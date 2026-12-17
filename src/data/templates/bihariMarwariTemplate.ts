@@ -42,8 +42,8 @@ export const bihariMarwariTemplate: CulturalTemplate = {
     familySignoff: '॥ Awaiting Your Blessings — Agarwal & Jha Families ॥',
     nativeFamilySignoff: '॥ दर्शनाभिलाषी — अग्रवाल एवं झा / माहेश्वरी परिवार ॥'
   },
-  targetDate: '2026-12-12T21:15:00+05:30',
-  targetDateNative: 'शनिवार, १२ दिसम्बर २०२६ | शुभ लग्न: रात्रि ९:१५ बजे',
+  targetDate: '2027-12-12T21:15:00+05:30',
+  targetDateNative: 'शनिवार, १२ दिसम्बर २०२৭ | शुभ लग्न: रात्रि ९:१५ बजे',
   groom: {
     name: 'Sandeep Kumar Agarwal',
     nativeName: 'संदीप कुमार अग्रवाल',
@@ -80,8 +80,8 @@ export const bihariMarwariTemplate: CulturalTemplate = {
       nativeTitle: 'शुभ तिलक एवं सगाई',
       tagline: 'The Sacred Auspicious Shagun Ceremony',
       nativeTagline: 'माथे पर रोली-अक्षत का तिलक एवं शगुन अर्पण',
-      date: 'Thursday, 10th December 2026',
-      nativeDate: 'गुरुवार, १० दिसम्बर २०२६',
+      date: 'Thursday, 10th December 2027',
+      nativeDate: 'गुरुवार, १० दिसम्बर २०२৭',
       time: '06:00 PM Onwards',
       nativeTime: 'सायं ६:०० बजे से',
       venueName: 'The Heritage Haveli, Frazer Road, Patna',
@@ -95,7 +95,7 @@ export const bihariMarwariTemplate: CulturalTemplate = {
       nativeDescription: 'वधू पक्ष द्वारा वर के माथे पर तिलक, नारियल, चांदी के सिक्के एवं फल-मिष्ठान्न भेंट कर रिश्ते पर मंगल मुहर लगाना।',
       highlights: ['Shagun Thali Exchange', 'Family Introductions', 'Mithila & Marwari Sweets'],
       nativeHighlights: ['शगुन थाल अर्पण', 'पारिवारिक मिलन', 'खाजा एवं बालूशाही मिष्ठान्न'],
-      calendarTimes: { start: '20261210T123000Z', end: '20261210T163000Z' }
+      calendarTimes: { start: '20271210T123000Z', end: '20271210T163000Z' }
     },
     {
       id: 'bm-event-2',
@@ -104,8 +104,8 @@ export const bihariMarwariTemplate: CulturalTemplate = {
       nativeTitle: 'पवित्र मटकोर एवं हल्दी कुटाई',
       tagline: 'Digging Auspicious Earth & Pithi Turmeric Blessings',
       nativeTagline: 'गीतों संग माटी कोड़ना एवं सुंगधित पीठी का लेप',
-      date: 'Friday, 11th December 2026',
-      nativeDate: 'शुक्रवार, ११ दिसम्बर २०२६',
+      date: 'Friday, 11th December 2027',
+      nativeDate: 'शुक्रवार, ११ दिसम्बर २०२৭',
       time: '10:30 AM Onwards',
       nativeTime: 'प्रातः १०:३० बजे से',
       venueName: 'Agarwal Courtyard, Patna',
@@ -119,7 +119,7 @@ export const bihariMarwariTemplate: CulturalTemplate = {
       nativeDescription: 'महिलाएं ढोलक की थाप पर लोकगीत गाते हुए मटकोर पूजा करती हैं, जिसके बाद वर-वधू को शुभ हल्दी-उबटन लगाया जाता है।',
       highlights: ['Traditional Matkor Pooja', 'Phoolon ki Haldi', 'Live Dholak Geet'],
       nativeHighlights: ['पारंपरिक मटकोर पूजन', 'फूलों की हल्दी', 'ढोलक पर लोकगीत'],
-      calendarTimes: { start: '20261211T050000Z', end: '20261211T090000Z' }
+      calendarTimes: { start: '20271211T050000Z', end: '20271211T090000Z' }
     },
     {
       id: 'bm-event-3',
@@ -128,8 +128,8 @@ export const bihariMarwariTemplate: CulturalTemplate = {
       nativeTitle: 'महिला संगीत एवं घूमर संध्या',
       tagline: 'Marwari Swirls & Bihari Wedding Beats',
       nativeTagline: 'घूमर की झंकार और सुरमयी संगीत का रंगारंग उत्सव',
-      date: 'Friday, 11th December 2026',
-      nativeDate: 'शुक्रवार, ११ दिसम्बर २०२६',
+      date: 'Friday, 11th December 2027',
+      nativeDate: 'शुक्रवार, ११ दिसम्बर २०२৭',
       time: '07:30 PM Onwards',
       nativeTime: 'सायं ७:३० बजे से',
       venueName: 'Maurya Crystal Lawn, Hotel Maurya, Patna',
@@ -143,7 +143,7 @@ export const bihariMarwariTemplate: CulturalTemplate = {
       nativeDescription: 'परंपरागत घूमर नृत्य, दोनों परिवारों के शानदार डांस परफॉर्मेंस एवं डीजे की धुनों पर देर रात तक जश्न।',
       highlights: ['Royal Ghoomar Performance', 'Couple Dance', 'DJ & Chaat Street'],
       nativeHighlights: ['शाही घूमर प्रस्तुति', 'युगल नृत्य', 'लाइव चाट एवं ठंडाई बार'],
-      calendarTimes: { start: '20261211T140000Z', end: '20261211T190000Z' }
+      calendarTimes: { start: '20271211T140000Z', end: '20271211T190000Z' }
     },
     {
       id: 'bm-event-4',
@@ -152,8 +152,8 @@ export const bihariMarwariTemplate: CulturalTemplate = {
       nativeTitle: 'तोरण द्वार, बारात एवं शुभ विवाह',
       tagline: 'Striking The Toran, Saat Phere & Sindoor Daan',
       nativeTagline: 'मौर की शोभा, तोरण की रस्म, सात फेरे एवं सिन्दूर दान',
-      date: 'Saturday, 12th December 2026',
-      nativeDate: 'शनिवार, १२ दिसम्बर २०२६',
+      date: 'Saturday, 12th December 2027',
+      nativeDate: 'शनिवार, १२ दिसम्बर २०२৭',
       time: 'Baraat: 06:30 PM | Vivah Lagna: 09:15 PM',
       nativeTime: 'बारात प्रस्थान: सायं ६:३० | शुभ लग्न: रात्रि ९:१५',
       venueName: 'The Royal Ballroom, Hotel Maurya, Patna',
@@ -167,7 +167,7 @@ export const bihariMarwariTemplate: CulturalTemplate = {
       nativeDescription: 'वर द्वारा मौर धारण कर तोरण मारना, भव्य वरमाला, वैदिक मंत्रों के बीच सात फेरे, कन्यादान एवं मांगलिक सिन्दूर दान।',
       highlights: ['Toran Striking Ceremony', 'Grand Varmala', 'Vedic Saat Phere & Sindoor Daan'],
       nativeHighlights: ['तोरण की रस्म', 'आतिशबाजी संग जयमाला', 'पवित्र सात फेरे एवं सिन्दूर दान'],
-      calendarTimes: { start: '20261212T130000Z', end: '20261212T190000Z' }
+      calendarTimes: { start: '20271212T130000Z', end: '20271212T190000Z' }
     },
     {
       id: 'bm-event-5',
@@ -176,8 +176,8 @@ export const bihariMarwariTemplate: CulturalTemplate = {
       nativeTitle: 'वधू आगमन एवं बहूभोज (प्रीतिभोज)',
       tagline: 'Welcoming The New Bride & Grand Royal Feast',
       nativeTagline: 'कलश ढलकाने की रस्म एवं पारिवारिक महाभोज',
-      date: 'Sunday, 13th December 2026',
-      nativeDate: 'रविवार, १३ दिसम्बर २०२६',
+      date: 'Sunday, 13th December 2027',
+      nativeDate: 'रविवार, १३ दिसम्बर २०२৭',
       time: '07:00 PM Onwards',
       nativeTime: 'सायं ७:०० बजे से',
       venueName: 'The Rajgir Greens Grand Lawns, Patna',
@@ -191,7 +191,7 @@ export const bihariMarwariTemplate: CulturalTemplate = {
       nativeDescription: 'वधू का गृह-प्रवेश, आलता के चरण-चिह्न, जिसके बाद दाल-बाटी-चूरमा, लिट्टी-चोखा एवं मखाना खीर संग शाही बहूभोज।',
       highlights: ['Griha Pravesh Ritual', 'Royal Feast (Dal Baati & Litti Chokha)', 'Live Classical Shehnai'],
       nativeHighlights: ['गृह प्रवेश रस्म', 'शाही दाल बाटी व लिट्टी चोखा भोज', 'शहनाई वादन'],
-      calendarTimes: { start: '20261213T133000Z', end: '20261213T183000Z' }
+      calendarTimes: { start: '20271213T133000Z', end: '20271213T183000Z' }
     }
   ],
   venue: {

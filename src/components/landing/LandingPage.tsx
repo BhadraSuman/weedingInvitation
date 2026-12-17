@@ -1,13 +1,12 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { weddingsRegistry } from '../../data/weddings';
-import { EventCategory } from '../../types/wedding';
 import {
   Sparkles,
   MapPin,
   Calendar,
   MessageCircle,
-  Music,
+  Gamepad2,
   Share2,
   CheckCircle2,
   Phone,
@@ -15,12 +14,7 @@ import {
   ArrowRight,
   ShieldCheck,
   Zap,
-  Globe2,
   Clock,
-  Baby,
-  Cake,
-  Heart,
-  UtensilsCrossed,
   Handshake,
   ChevronDown,
   Building2,
@@ -28,7 +22,8 @@ import {
   Award,
   HelpCircle,
   Wand2,
-  BarChart3
+  Menu,
+  X
 } from 'lucide-react';
 import { PersonalizedLinkSandbox } from './PersonalizedLinkSandbox';
 import { HostDashboardSpotlight } from './HostDashboardSpotlight';
@@ -39,11 +34,13 @@ export const LandingPage: React.FC = () => {
   usePageMeta({
     title: 'UtsavPatra | Cultural Digital Wedding & Celebration Invitations',
     description:
-      'Bespoke interactive digital invitations for Indian Weddings (Bengali Subho Bibaho, Bihari & Marwari Vivah, South Indian Kalyanam), Annaprashan (Mukhe Bhaat), and 1st Birthdays. Includes 1-tap Google Maps, WhatsApp RSVP, and Digital UPI Shagun. Ready in 24 hours.',
+      'Bespoke interactive digital invitations for Indian Weddings (Bengali Subho Bibaho, Bihari & Marwari Vivah, Punjabi & Mithila Heritage), Annaprashan (Mukhe Bhaat), and 1st Birthdays. Includes 1-tap Google Maps, WhatsApp RSVP, and Digital UPI Shagun. Ready in 24 hours.',
     canonicalPath: '/',
   });
 
   const [selectedCategory, setSelectedCategory] = useState<'all' | 'folk' | 'vintage' | 'wedding' | 'kids'>('all');
+  const [showAllDemos, setShowAllDemos] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const whatsappInquiryUrl = (packageTitle: string = "Celebration Invitation") => {
@@ -101,96 +98,181 @@ export const LandingPage: React.FC = () => {
     <div className="min-h-screen bg-[#FDFBF7] text-[#2C1810] font-sans selection:bg-[#8B181B] selection:text-[#F3E5AB]">
       
       {/* 1. Header Navigation */}
-      <header className="sticky top-0 z-50 bg-[#FDFBF7]/90 backdrop-blur-md border-b border-[#D4AF37]/30 px-4 sm:px-8 py-3.5 flex items-center justify-between">
-        <div className="flex items-center gap-2.5">
-          <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-[#8B181B] via-[#A82025] to-[#D4AF37] flex items-center justify-center text-white shadow-md">
-            <Sparkles className="w-5 h-5 text-[#F3E5AB]" />
+      <header className="sticky top-0 z-50 bg-[#FDFBF7]/95 backdrop-blur-md border-b border-[#D4AF37]/30">
+        <div className="px-4 sm:px-8 py-3 flex items-center justify-between">
+          <div className="flex items-center gap-2.5">
+            <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-[#8B181B] via-[#A82025] to-[#D4AF37] flex items-center justify-center text-white shadow-md">
+              <Sparkles className="w-5 h-5 text-[#F3E5AB]" />
+            </div>
+            <div>
+              <span className="font-serif font-extrabold text-lg sm:text-xl text-[#8B181B] tracking-tight block">
+                Utsav<span className="text-[#D4AF37]">Patra</span>
+              </span>
+              <span className="text-[9px] uppercase tracking-widest text-[#997819] font-serif font-bold block -mt-1">
+                উৎসবপত্র • Cultural Celebrations
+              </span>
+            </div>
           </div>
-          <div>
-            <span className="font-serif font-extrabold text-lg sm:text-xl text-[#8B181B] tracking-tight block">
-              Utsav<span className="text-[#D4AF37]">Patra</span>
-            </span>
-            <span className="text-[9px] uppercase tracking-widest text-[#997819] font-serif font-bold block -mt-1">
-              উৎসবপত্র • Cultural Celebrations
-            </span>
+
+          <nav className="hidden md:flex items-center gap-6 text-sm font-sans font-medium text-[#5C0C0F]">
+            <a href="#demos" className="hover:text-[#8B181B] transition-colors">Demos</a>
+            <a href="#personalization-engine" className="hover:text-[#8B181B] transition-colors">Customizer</a>
+            <a href="#pricing" className="hover:text-[#8B181B] transition-colors">Pricing</a>
+            <a href="#testimonials" className="hover:text-[#8B181B] transition-colors">Highlights</a>
+            <a href="#faq" className="hover:text-[#8B181B] transition-colors">FAQ</a>
+          </nav>
+
+          <div className="flex items-center gap-2 shrink-0">
+            <Link
+              to="/tryout"
+              className="inline-flex items-center gap-1.5 py-2 px-3 sm:px-3.5 rounded-full bg-gradient-to-r from-amber-600 to-amber-700 hover:from-amber-700 hover:to-amber-800 text-white text-xs font-serif font-bold shadow-sm transition-all hover:scale-105 whitespace-nowrap shrink-0"
+            >
+              <Wand2 className="w-3.5 h-3.5 text-amber-200" />
+              <span className="hidden sm:inline">Try It Free</span>
+              <span className="sm:hidden">Try Free</span>
+            </Link>
+
+            <a
+              href={whatsappInquiryUrl("General Inquiry")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 py-2 px-3.5 sm:px-4 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-semibold shadow-md transition-all active:scale-95 whitespace-nowrap shrink-0"
+            >
+              <MessageCircle className="w-4 h-4 fill-white" />
+              <span className="hidden sm:inline">WhatsApp</span>
+            </a>
+
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+              aria-label="Toggle navigation menu"
+              className="md:hidden p-2 rounded-full border border-[#D4AF37]/40 text-[#8B181B] hover:bg-[#8B181B]/10 transition-colors"
+            >
+              {mobileMenuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
+            </button>
           </div>
         </div>
 
-        <nav className="hidden md:flex items-center gap-6 text-sm font-sans font-medium text-[#5C0C0F]">
-          <a href="#demos" className="hover:text-[#8B181B] transition-colors">Demos</a>
-          <a href="#personalization-engine" className="hover:text-[#8B181B] transition-colors">Customizer</a>
-          <a href="#pricing" className="hover:text-[#8B181B] transition-colors">Pricing</a>
-          <a href="#testimonials" className="hover:text-[#8B181B] transition-colors">Reviews</a>
-          <a href="#faq" className="hover:text-[#8B181B] transition-colors">FAQ</a>
-        </nav>
-
-        <div className="flex items-center gap-2 shrink-0">
-          <Link
-            to="/tryout"
-            className="inline-flex items-center gap-1.5 py-2 px-3.5 rounded-full bg-gradient-to-r from-amber-600 to-amber-700 hover:from-amber-700 hover:to-amber-800 text-white text-xs font-serif font-bold shadow-sm transition-all hover:scale-105 whitespace-nowrap shrink-0"
-          >
-            <Wand2 className="w-3.5 h-3.5 text-amber-200" />
-            <span className="hidden sm:inline">Try It Free (Instant)</span>
-            <span className="sm:hidden">Try Free</span>
-          </Link>
-
-          <a
-            href={whatsappInquiryUrl("General Inquiry")}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 py-2 px-4 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-semibold shadow-md transition-all active:scale-95 whitespace-nowrap shrink-0"
-          >
-            <MessageCircle className="w-4 h-4 fill-white" />
-            <span className="hidden sm:inline">WhatsApp Booking</span>
-            <span className="sm:hidden">Chat</span>
-          </a>
-        </div>
+        {/* Mobile Drawer Navigation */}
+        {mobileMenuOpen && (
+          <nav className="md:hidden px-4 pb-4 pt-2 border-t border-[#D4AF37]/20 bg-[#FDFBF7] flex flex-wrap gap-2 text-xs font-serif font-semibold text-[#5C0C0F]">
+            {[
+              { href: '#demos', label: 'Themes' },
+              { href: '#personalization-engine', label: 'Guest Customizer' },
+              { href: '#pricing', label: 'Pricing' },
+              { href: '#host-portal', label: 'Host Portal' },
+              { href: '#partners', label: 'Partners' },
+              { href: '#faq', label: 'FAQ' },
+            ].map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                onClick={() => setMobileMenuOpen(false)}
+                className="px-3 py-1.5 rounded-full bg-white border border-[#D4AF37]/40 hover:border-[#8B181B]"
+              >
+                {item.label}
+              </a>
+            ))}
+          </nav>
+        )}
       </header>
 
       {/* 2. Hero Section */}
-      <section className="relative pt-16 pb-20 px-4 sm:px-6 max-w-5xl mx-auto text-center">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#8B181B]/10 border border-[#D4AF37]/50 text-xs font-serif font-bold text-[#8B181B] uppercase tracking-wider mb-6">
-          <Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" />
-          <span>India’s Premier Digital Celebration &amp; Cultural Invitation Platform</span>
+      <section className="relative pt-10 pb-14 sm:pt-14 sm:pb-16 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          {/* Left Copy Column */}
+          <div className="lg:col-span-7 text-center lg:text-left">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#8B181B]/10 border border-[#D4AF37]/50 text-[11px] font-serif font-bold text-[#8B181B] uppercase tracking-wider mb-5">
+              <Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" />
+              <span>Cultural Digital Celebration Invitations</span>
+            </div>
+
+            <h1 className="text-4xl sm:text-5xl lg:text-[3.4rem] font-serif font-extrabold text-[#8B181B] tracking-tight leading-[1.12]">
+              Every Life Milestone <br className="hidden sm:inline" />
+              <span className="text-[#997819] italic font-normal">Deserves a Sacred Digital E-Patra</span>
+            </h1>
+
+            <p className="mt-4 text-sm sm:text-base text-[#6E5D53] max-w-xl mx-auto lg:mx-0 leading-relaxed font-serif">
+              Bespoke interactive invitations for <strong>Weddings</strong>, <strong>Annaprashan</strong>, and <strong>1st Birthdays</strong> — with 1-tap Google Maps, WhatsApp RSVP, and direct UPI Shagun. Ready in 24 hours.
+            </p>
+
+            {/* Pan-India Geographic Trust Badge */}
+            <div className="mt-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-[#D4AF37]/50 shadow-sm text-[11px] font-serif text-[#6E5D53]">
+              <MapPin className="w-3 h-3 text-[#D4AF37] shrink-0" />
+              <span><strong className="text-[#8B181B]">Pan-India</strong> · Kolkata · Ranchi · Delhi · Mumbai · Bengaluru · NRI Worldwide</span>
+            </div>
+
+            {/* Hero Action Buttons */}
+            <div className="mt-7 flex flex-col sm:flex-row items-center lg:justify-start justify-center gap-3">
+              <Link
+                to="/tryout"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-[#8B181B] via-[#A82025] to-[#8B181B] hover:opacity-95 text-[#F3E5AB] font-serif font-bold text-sm shadow-xl transition-all hover:scale-105 ring-2 ring-[#D4AF37]/50 whitespace-nowrap shrink-0"
+              >
+                <Wand2 className="w-4 h-4 text-[#D4AF37]" />
+                <span>Create Free Preview (60 Secs)</span>
+                <ArrowRight className="w-4 h-4 text-[#D4AF37]" />
+              </Link>
+
+              <a
+                href="#demos"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full border border-stone-300 bg-white hover:bg-stone-50 text-[#2C1810] font-serif font-semibold text-xs sm:text-sm shadow-sm transition-all whitespace-nowrap shrink-0"
+              >
+                <span>Browse 12 Themes</span>
+              </a>
+            </div>
+          </div>
+
+          {/* Right Live Mobile Preview Mockup */}
+          <div className="lg:col-span-5 flex justify-center">
+            <div className="w-full max-w-[310px] rounded-[2.2rem] p-2.5 bg-[#2C1810] border-2 border-[#D4AF37] shadow-2xl relative">
+              <div className="bg-[#FAF5E8] rounded-[1.7rem] overflow-hidden border border-[#D4AF37]/40">
+                <div className="relative h-40 overflow-hidden">
+                  <img
+                    src="/images/couples/bengali-couple.jpg"
+                    alt="Bengali Heritage Digital Invitation Preview"
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#2C1810]/85 via-transparent to-black/20" />
+                  <span className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-[#8B181B]/90 text-[#F3E5AB] text-[10px] font-serif font-bold border border-[#D4AF37]/50">
+                    🪔 শুভ বিবাহ
+                  </span>
+                  <div className="absolute bottom-2.5 left-3 right-3 text-white">
+                    <div className="text-[10px] uppercase tracking-widest text-[#F3E5AB] font-serif">
+                      Dear Uncle Sharma Ji &amp; Family
+                    </div>
+                    <div className="font-serif font-bold text-base leading-tight">
+                      Anirban &amp; Deboleena
+                    </div>
+                  </div>
+                </div>
+
+                <div className="p-4 space-y-3 text-center">
+                  <div className="flex items-center justify-center gap-1.5 text-[11px] font-serif text-[#5C0C0F]">
+                    <Calendar className="w-3.5 h-3.5 text-[#8B181B]" />
+                    <span>28 Nov 2027 • Rajbari Bawali</span>
+                  </div>
+
+                  <div className="grid grid-cols-3 gap-1.5 text-[10px] font-serif font-semibold text-[#8B181B]">
+                    <span className="py-1.5 px-1 rounded-lg bg-white border border-[#D4AF37]/40">📍 Maps</span>
+                    <span className="py-1.5 px-1 rounded-lg bg-white border border-[#D4AF37]/40">💬 RSVP</span>
+                    <span className="py-1.5 px-1 rounded-lg bg-white border border-[#D4AF37]/40">🎁 Shagun</span>
+                  </div>
+
+                  <Link
+                    to="/anirban-weds-deboleena"
+                    className="w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-xl bg-[#8B181B] hover:bg-[#5E0B0E] text-[#F3E5AB] font-serif font-bold text-xs transition-colors"
+                  >
+                    <span>Open Sample Invite</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <h1 className="text-4xl sm:text-6xl font-serif font-extrabold text-[#8B181B] tracking-tight leading-tight max-w-3xl mx-auto">
-          Every Life Milestone <br className="hidden sm:inline" />
-          <span className="text-[#997819] italic font-normal">Deserves a Sacred Digital E-Patra</span>
-        </h1>
-
-        <p className="mt-5 text-sm sm:text-base text-[#6E5D53] max-w-2xl mx-auto leading-relaxed font-serif">
-          From grand <strong>Weddings</strong> to baby's <strong>Annaprashan</strong> (First Rice Ceremony) and joyous <strong>1st Birthdays</strong>. 
-          Share authentic cultural rituals, 1-tap Google Maps directions, and automated WhatsApp RSVPs with zero paper courier hassles.
-        </p>
-
-        {/* Pan-India Geographic Trust Badge — compact single line */}
-        <div className="mt-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-[#D4AF37]/50 shadow-sm text-[11px] font-serif text-[#6E5D53]">
-          <MapPin className="w-3 h-3 text-[#D4AF37]" />
-          <span><strong className="text-[#8B181B]">Pan-India</strong> · Kolkata · Ranchi · Delhi · Mumbai · Bengaluru · NRI Worldwide</span>
-        </div>
-
-        {/* Hero Tryout Action Buttons */}
-        <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-lg mx-auto">
-          <Link
-            to="/tryout"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-[#8B181B] via-[#A82025] to-[#8B181B] hover:opacity-95 text-[#F3E5AB] font-serif font-bold text-sm shadow-xl transition-all hover:scale-105 ring-2 ring-[#D4AF37]/50 whitespace-nowrap shrink-0"
-          >
-            <Wand2 className="w-4 h-4 text-[#D4AF37]" />
-            <span>Create Free Live Preview (60 Secs)</span>
-            <ArrowRight className="w-4 h-4 text-[#D4AF37]" />
-          </Link>
-
-          <a
-            href="#demos"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full border border-stone-300 bg-white hover:bg-stone-50 text-[#2C1810] font-serif font-semibold text-xs sm:text-sm shadow-sm transition-all whitespace-nowrap shrink-0"
-          >
-            <span>Browse 12 Distinct Themes</span>
-          </a>
-        </div>
-
-        {/* Scrolling Marquee — theme names, no visual noise */}
-        <div className="mt-8 w-full max-w-2xl mx-auto overflow-hidden rounded-full bg-[#2C1810]/5 border border-[#D4AF37]/20 py-2">
+        {/* Scrolling Marquee — matches real live themes */}
+        <div className="mt-10 w-full max-w-4xl mx-auto overflow-hidden rounded-full bg-[#2C1810]/5 border border-[#D4AF37]/20 py-2">
           <div
             className="flex gap-8 whitespace-nowrap text-xs font-serif text-[#6E5D53] font-semibold"
             style={{
@@ -202,12 +284,12 @@ export const LandingPage: React.FC = () => {
               '🪔 Bengali Heritage', '📰 Wedding Gazette 1926', '🎬 Bollywood Premiere',
               '🚂 Vivah Express', '🦚 Mithila Vivah', '📜 Pot Katha Scroll',
               '🤍 Shola Luxury', '🥁 Rangla Punjab', '🚩 Shubh Vivah North',
-              '🌺 South Indian Kalyanam', '✨ 3D Cartoon Vivah', '🥣 Annaprashan · 🎂 Birthday',
+              '✨ 3D Cartoon Vivah', '🥣 Annaprashan · 🎂 Birthday',
               // duplicate for seamless loop
               '🪔 Bengali Heritage', '📰 Wedding Gazette 1926', '🎬 Bollywood Premiere',
               '🚂 Vivah Express', '🦚 Mithila Vivah', '📜 Pot Katha Scroll',
               '🤍 Shola Luxury', '🥁 Rangla Punjab', '🚩 Shubh Vivah North',
-              '🌺 South Indian Kalyanam', '✨ 3D Cartoon Vivah', '🥣 Annaprashan · 🎂 Birthday',
+              '✨ 3D Cartoon Vivah', '🥣 Annaprashan · 🎂 Birthday',
             ].map((label, i) => (
               <span key={i} className="shrink-0 flex items-center gap-2">
                 <span>{label}</span>
@@ -268,7 +350,7 @@ export const LandingPage: React.FC = () => {
 
           {/* Live Micro-Sites Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {filteredEvents.map(evt => (
+            {(selectedCategory === 'all' && !showAllDemos ? filteredEvents.slice(0, 6) : filteredEvents).map(evt => (
               <div
                 key={evt.slug}
                 className="bg-white rounded-3xl p-6 sm:p-8 border-2 border-[#D4AF37]/60 shadow-lg flex flex-col justify-between group hover:border-[#8B181B] transition-all"
@@ -278,6 +360,8 @@ export const LandingPage: React.FC = () => {
                     <img
                       src={evt.previewImage}
                       alt={evt.title}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div
@@ -326,6 +410,19 @@ export const LandingPage: React.FC = () => {
               </div>
             ))}
           </div>
+
+          {selectedCategory === 'all' && filteredEvents.length > 6 && (
+            <div className="mt-10 text-center">
+              <button
+                type="button"
+                onClick={() => setShowAllDemos((prev) => !prev)}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-[#8B181B] text-[#8B181B] hover:text-[#F3E5AB] border-2 border-[#8B181B] font-serif font-bold text-xs sm:text-sm shadow-sm transition-all"
+              >
+                <span>{showAllDemos ? 'Show Featured 6 Themes' : `Explore All ${filteredEvents.length} Celebration Themes`}</span>
+                <ChevronDown className={`w-4 h-4 transition-transform ${showAllDemos ? 'rotate-180' : ''}`} />
+              </button>
+            </div>
+          )}
 
         </div>
       </section>
@@ -391,11 +488,11 @@ export const LandingPage: React.FC = () => {
 
           <div className="bg-white p-6 rounded-2xl border border-[#D4AF37]/50 shadow-sm space-y-3">
             <div className="w-10 h-10 rounded-xl bg-[#8B181B]/10 flex items-center justify-center text-[#8B181B]">
-              <Music className="w-5 h-5" />
+              <Gamepad2 className="w-5 h-5" />
             </div>
-            <h3 className="font-serif font-bold text-base text-[#2C1810]">Sacred Shehnai &amp; Melodies</h3>
+            <h3 className="font-serif font-bold text-base text-[#2C1810]">Interactive Rituals &amp; Mini-Games</h3>
             <p className="text-sm text-[#6E5D53] leading-relaxed font-serif">
-              Envelope unfolds with traditional Indian Shehnai, flutes, and auspicious wedding chimes, setting an emotional festive mood.
+              Delight guests with Shubhodrishti leaf reveals, 1926 broadsheet crosswords, and baby Thali Pariksha prediction cards.
             </p>
           </div>
 
@@ -408,6 +505,19 @@ export const LandingPage: React.FC = () => {
               Save thousands on paper printing, envelope stamps, and courier losses. Share your personalized site across WhatsApp in 1 second.
             </p>
           </div>
+
+          {selectedCategory === 'all' && filteredEvents.length > 6 && (
+            <div className="mt-10 text-center">
+              <button
+                type="button"
+                onClick={() => setShowAllDemos((prev) => !prev)}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-[#8B181B] text-[#8B181B] hover:text-[#F3E5AB] border-2 border-[#8B181B] font-serif font-bold text-xs sm:text-sm shadow-sm transition-all"
+              >
+                <span>{showAllDemos ? 'Show Featured 6 Themes' : `Explore All ${filteredEvents.length} Celebration Themes`}</span>
+                <ChevronDown className={`w-4 h-4 transition-transform ${showAllDemos ? 'rotate-180' : ''}`} />
+              </button>
+            </div>
+          )}
 
         </div>
       </section>
@@ -507,7 +617,7 @@ export const LandingPage: React.FC = () => {
                   Traditional Shubh Vivah
                 </h3>
                 <p className="text-sm text-stone-500 font-sans mt-1">
-                  Full cultural wedding suite (Bengali, Marwari, South Indian)
+                  Full cultural wedding suite (Bengali, Bihari, Marwari &amp; Punjabi)
                 </p>
 
                 <div className="my-5">
@@ -547,6 +657,10 @@ export const LandingPage: React.FC = () => {
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                     <span>Interactive wishes guestbook with hearts</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                    <span>Host RSVP &amp; Feast Management Portal</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -606,7 +720,7 @@ export const LandingPage: React.FC = () => {
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Custom background audio selection</span>
+                    <span>Custom animations &amp; interactive mini-games</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -670,7 +784,7 @@ export const LandingPage: React.FC = () => {
                   Bespoke Crafting &amp; Staging
                 </h4>
                 <p className="text-xs text-stone-600 font-serif leading-relaxed">
-                  We design your custom theme with audio shehnai, Google Maps, RSVP counter, and digital shagun E-lifafa.
+                  We design your custom theme with interactive animations, Google Maps, RSVP counter, and digital shagun E-lifafa.
                 </p>
               </div>
 
@@ -682,7 +796,7 @@ export const LandingPage: React.FC = () => {
                   Family Review &amp; Edits
                 </h4>
                 <p className="text-xs text-stone-600 font-serif leading-relaxed">
-                  Preview your live staging link with family on phone. We perform any text, photo, or music tweaks within 2 hours.
+                  Preview your live staging link with family on phone. We perform any text, photo, or schedule tweaks within 2 hours.
                 </p>
               </div>
 
@@ -926,7 +1040,7 @@ export const LandingPage: React.FC = () => {
           utsavpatra.uddiptatech.com — उत्सवपत्र • Cultural Digital Celebrations &amp; Invitations
         </p>
         <p className="mt-1 text-[11px] text-stone-600 max-w-xl mx-auto">
-          Sacred E-Patras for Indian Weddings (Bengali, Bihari, Marwari, South Indian), Annaprashan (Rice Ceremony), 1st Birthdays, and Griha Pravesh.
+          Sacred E-Patras for Indian Weddings (Bengali, Bihari, Marwari, Punjabi), Annaprashan (Rice Ceremony), 1st Birthdays, and Griha Pravesh.
         </p>
         <p className="mt-2 text-[10px] text-stone-500">
           Pan-India Delivery: Kolkata • Ranchi • Jamshedpur • Siliguri • Dhanbad • Durgapur • Delhi NCR • Patna • Mumbai • Bengaluru • NRI Diaspora (USA, UK, Canada, UAE)

@@ -42,7 +42,7 @@ export const mithilaTemplate: CulturalTemplate = {
     familySignoff: '॥ With blessings of Jha & Choudhary Families ॥',
     nativeFamilySignoff: '॥ दर्शनाभिलाषी: समस्त झा, चौधरी एवं कुमार परिवार (मधुबनी व दरभंगा) ॥'
   },
-  targetDate: '2026-11-22T20:30:00+05:30',
+  targetDate: '2027-11-22T20:30:00+05:30',
   targetDateNative: 'माघ शुक्ल पक्ष, शुभ लगन संवत् २०८२ | रात्रि ०८:३० बजे',
   groom: {
     name: 'Abhishek Kumar',
@@ -80,8 +80,8 @@ export const mithilaTemplate: CulturalTemplate = {
       nativeTitle: '१. माटि कोड़ब आ तिलक उत्सव',
       tagline: 'Sacred soil excavation and auspicious groom tilak',
       nativeTagline: 'पवित्र मृत्तिका खनन, कुलदेवता पूजन एवं वर तिलक अनुष्ठान',
-      date: '20 Nov 2026',
-      nativeDate: '२० नवम्बर २०२६',
+      date: '20 Nov 2027',
+      nativeDate: '२० नवम्बर २०२৭',
       time: '10:00 AM',
       nativeTime: 'प्रातः १०:०० बजे',
       venueName: 'Kula Devata Mandir & Courtyard, Madhubani',
@@ -95,7 +95,7 @@ export const mithilaTemplate: CulturalTemplate = {
       nativeDescription: 'पवित्र मृत्तिका खनन, कुलदेवता पूजन एवं वर तिलक अनुष्ठान पारम्परिक मंगल गीतों के साथ।',
       highlights: ['Matkor Dug Ritual', 'Tilak Samanway', 'Goddess Lakshmi Invocation'],
       nativeHighlights: ['माटि कोड़ब अनुष्ठान', 'वर तिलक अर्पण', 'मंगल सोहर गान'],
-      calendarTimes: { start: '2026-11-20T10:00:00', end: '2026-11-20T13:30:00' }
+      calendarTimes: { start: '2027-11-20T10:00:00', end: '2027-11-20T13:30:00' }
     },
     {
       id: 'mithila-ev-2',
@@ -104,8 +104,8 @@ export const mithilaTemplate: CulturalTemplate = {
       nativeTitle: '२. हरिद्रा लेपन आ सोहर गान',
       tagline: 'Fragrant mustard turmeric paste and wedding folk songs',
       nativeTagline: 'सुवासित सरिसव-हरिद्रा लेपन, नहाय-खाय एवं मिथिलाक पारम्परिक बटगवनी',
-      date: '21 Nov 2026',
-      nativeDate: '२१ नवम्बर २०२६',
+      date: '21 Nov 2027',
+      nativeDate: '२१ नवम्बर २०२৭',
       time: '11:30 AM',
       nativeTime: 'पूर्वाह्न ११:३० बजे',
       venueName: 'Aangan (Ancestral Courtyard), Darbhanga',
@@ -119,7 +119,7 @@ export const mithilaTemplate: CulturalTemplate = {
       nativeDescription: 'सुवासित सरिसव-हरिद्रा लेपन, नहाय-खाय एवं मिथिलाक पारम्परिक बटगवनी और सोहर।',
       highlights: ['Ubtan Preparation', 'Aangan Folk Choir', 'Nahay-Khay Feast'],
       nativeHighlights: ['सरिसव-हल्दी लेपन', 'बटगवनी एवं सोहर', 'सात्विक नहाय-खाय भोज'],
-      calendarTimes: { start: '2026-11-21T11:30:00', end: '2026-11-21T15:00:00' }
+      calendarTimes: { start: '2027-11-21T11:30:00', end: '2027-11-21T15:00:00' }
     },
     {
       id: 'mithila-ev-3',
@@ -128,8 +128,8 @@ export const mithilaTemplate: CulturalTemplate = {
       nativeTitle: '३. वरयात्री स्वागत व द्वारपूजा',
       tagline: 'Welcoming the procession with conch, dhol and shehnai',
       nativeTagline: 'ढाक, शहनाई आ शंखध्वनि संग वरयात्रीक अगवानी एवं समधी मिलन',
-      date: '22 Nov 2026',
-      nativeDate: '२२ नवम्बर २०२६',
+      date: '22 Nov 2027',
+      nativeDate: '२२ नवम्बर २०२৭',
       time: '06:00 PM',
       nativeTime: 'संध्या ०६:०० बजे',
       venueName: 'Raj Darbhanga Palace Grounds',
@@ -143,7 +143,7 @@ export const mithilaTemplate: CulturalTemplate = {
       nativeDescription: 'ढाक, शहनाई आ शंखध्वनि संग वरयात्रीक अगवानी एवं समधी मिलन व द्वारपूजा।',
       highlights: ['Paag Felicitation', 'Samdhi Milan', 'Dwar Char Ritual'],
       nativeHighlights: ['पाग-दोपटा सम्मान', 'समधी मिलन', 'द्वार चार मंगल'],
-      calendarTimes: { start: '2026-11-22T18:00:00', end: '2026-11-22T20:30:00' }
+      calendarTimes: { start: '2027-11-22T18:00:00', end: '2027-11-22T20:30:00' }
     },
     {
       id: 'mithila-ev-4',
@@ -152,8 +152,8 @@ export const mithilaTemplate: CulturalTemplate = {
       nativeTitle: '४. शुभ विवाह व सिन्दूर दान',
       tagline: 'Kanyadaan and sacred seven rounds inside Kohbar Ghar',
       nativeTagline: 'पवित्र कोहबर मण्डप में सप्तपदी, कन्यादान, सिन्दूर दान एवं लाजा होम',
-      date: '22 Nov 2026',
-      nativeDate: '२२ नवम्बर २०२६',
+      date: '22 Nov 2027',
+      nativeDate: '२२ नवम्बर २०२৭',
       time: '08:30 PM (Godhuli Lagna)',
       nativeTime: 'गोधूलि वेला • रात्रि ०८:३० बजे',
       venueName: 'Kohbar Mandap, Raj Darbhanga Palace',
@@ -167,7 +167,7 @@ export const mithilaTemplate: CulturalTemplate = {
       nativeDescription: 'पवित्र कोहबर मण्डप में सप्तपदी, कन्यादान, सिन्दूर दान एवं लाजा होम अनुष्ठान।',
       highlights: ['Saptapadi', 'Sindoor Daan', 'Kohbar Pranam'],
       nativeHighlights: ['सप्तपदी सात फेरे', 'सिन्दूर दान', 'कोहबर घर मंगल दर्शन'],
-      calendarTimes: { start: '2026-11-22T20:30:00', end: '2026-11-23T02:00:00' }
+      calendarTimes: { start: '2027-11-22T20:30:00', end: '2027-11-23T02:00:00' }
     }
   ],
   venue: {
