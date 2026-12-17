@@ -1,24 +1,27 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { useParams, useSearchParams, Link } from 'react-router-dom';
 import { getWeddingBySlug } from '../data/weddings';
 import { EnvelopeIntro } from '../components/EnvelopeIntro';
 import { AudioPlayer } from '../components/AudioPlayer';
 import { LanguageToggle } from '../components/LanguageToggle';
-import { BengaliWeddingView } from '../components/views/BengaliWeddingView';
-import { BihariMarwariWeddingView } from '../components/views/BihariMarwariWeddingView';
-import { AnnaprashanView } from '../components/views/AnnaprashanView';
-import { BirthdayView } from '../components/views/BirthdayView';
-import { Chibi3dWeddingView } from '../components/views/Chibi3dWeddingView';
-import { BollywoodPremiereView } from '../components/views/BollywoodPremiereView';
-import { WeddingGazetteView } from '../components/views/WeddingGazetteView';
-import { VivahExpressView } from '../components/views/VivahExpressView';
-import { MithilaVivahView } from '../components/views/MithilaVivahView';
-import { PotKathaView } from '../components/views/PotKathaView';
-import { SholaWeddingView } from '../components/views/SholaWeddingView';
-import { RanglaPunjabView } from '../components/views/RanglaPunjabView';
+import { RouteFallback } from '../components/common/RouteFallback';
 import { Language } from '../types/wedding';
 import { audioManager } from '../utils/audioManager';
+import { usePageMeta } from '../utils/seo';
 import { Sparkles, Home } from 'lucide-react';
+
+const BengaliWeddingView = lazy(() => import('../components/views/BengaliWeddingView').then(m => ({ default: m.BengaliWeddingView })));
+const BihariMarwariWeddingView = lazy(() => import('../components/views/BihariMarwariWeddingView').then(m => ({ default: m.BihariMarwariWeddingView })));
+const AnnaprashanView = lazy(() => import('../components/views/AnnaprashanView').then(m => ({ default: m.AnnaprashanView })));
+const BirthdayView = lazy(() => import('../components/views/BirthdayView').then(m => ({ default: m.BirthdayView })));
+const Chibi3dWeddingView = lazy(() => import('../components/views/Chibi3dWeddingView').then(m => ({ default: m.Chibi3dWeddingView })));
+const BollywoodPremiereView = lazy(() => import('../components/views/BollywoodPremiereView').then(m => ({ default: m.BollywoodPremiereView })));
+const WeddingGazetteView = lazy(() => import('../components/views/WeddingGazetteView').then(m => ({ default: m.WeddingGazetteView })));
+const VivahExpressView = lazy(() => import('../components/views/VivahExpressView').then(m => ({ default: m.VivahExpressView })));
+const MithilaVivahView = lazy(() => import('../components/views/MithilaVivahView').then(m => ({ default: m.MithilaVivahView })));
+const PotKathaView = lazy(() => import('../components/views/PotKathaView').then(m => ({ default: m.PotKathaView })));
+const SholaWeddingView = lazy(() => import('../components/views/SholaWeddingView').then(m => ({ default: m.SholaWeddingView })));
+const RanglaPunjabView = lazy(() => import('../components/views/RanglaPunjabView').then(m => ({ default: m.RanglaPunjabView })));
 
 export const WeddingSlugPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -44,47 +47,23 @@ export const WeddingSlugPage: React.FC = () => {
     };
   }, []);
 
-  // Set document title and OpenGraph metadata dynamically
-  useEffect(() => {
-    if (weddingEntry) {
-      const pageTitle = guestName 
-        ? `${guestName}'s Invitation • ${weddingEntry.title}`
-        : weddingEntry.title;
-      document.title = pageTitle;
+  const pageTitle = weddingEntry
+    ? (guestName ? `${guestName}'s Invitation • ${weddingEntry.title}` : weddingEntry.title)
+    : 'Invitation Not Found | UtsavPatra';
 
-      // Update meta tags for browser history and dynamic sharers
-      const updateMeta = (prop: string, content: string, isName = false) => {
-        const selector = isName ? `meta[name="${prop}"]` : `meta[property="${prop}"]`;
-        let el = document.querySelector(selector);
-        if (!el) {
-          el = document.createElement('meta');
-          if (isName) el.setAttribute('name', prop);
-          else el.setAttribute('property', prop);
-          document.head.appendChild(el);
-        }
-        el.setAttribute('content', content);
-      };
-
-      updateMeta('og:title', pageTitle);
-      updateMeta('twitter:title', pageTitle, true);
-      const desc = guestName 
+  const pageDesc = weddingEntry
+    ? (guestName
         ? `Namaste ${guestName}! You are warmly invited to grace our celebrations. Tap to open your personalized invitation.`
-        : `${weddingEntry.template.cultureLabel} • ${weddingEntry.template.quotes.weddingTitle}. ${weddingEntry.template.cultureTagline}`;
-      updateMeta('og:description', desc);
-      updateMeta('twitter:description', desc, true);
-      updateMeta('og:url', window.location.href);
+        : `${weddingEntry.template.cultureLabel} • ${weddingEntry.template.quotes.weddingTitle}. ${weddingEntry.template.cultureTagline}`)
+    : 'This celebration invitation link does not exist on UtsavPatra.';
 
-      if (weddingEntry.previewImage) {
-        const fullImg = weddingEntry.previewImage.startsWith('http')
-          ? weddingEntry.previewImage
-          : `${window.location.origin}${weddingEntry.previewImage}`;
-        updateMeta('og:image', fullImg);
-        updateMeta('twitter:image', fullImg, true);
-      }
-    } else {
-      document.title = "Celebration Invitation | UtsavPatra.com";
-    }
-  }, [weddingEntry, guestName]);
+  usePageMeta({
+    title: pageTitle,
+    description: pageDesc,
+    canonicalPath: weddingEntry ? `/${weddingEntry.slug}` : `/${slug || ''}`,
+    robots: weddingEntry ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' : 'noindex, nofollow',
+    ogImage: weddingEntry?.previewImage,
+  });
 
   if (!weddingEntry) {
     return (
@@ -140,78 +119,92 @@ export const WeddingSlugPage: React.FC = () => {
   // New Stitch-designed templates render with their own complete standalone aesthetic
   if (cultureType === 'wedding_gazette') {
     return (
-      <WeddingGazetteView
-        template={template}
-        lang={lang}
-        guestName={guestName}
-        onLangChange={setLang}
-      />
+      <Suspense fallback={<RouteFallback />}>
+        <WeddingGazetteView
+          template={template}
+          lang={lang}
+          guestName={guestName}
+          onLangChange={setLang}
+        />
+      </Suspense>
     );
   }
 
   if (cultureType === 'bollywood_premiere') {
     return (
-      <BollywoodPremiereView
-        template={template}
-        lang={lang}
-        guestName={guestName}
-        onLangChange={setLang}
-      />
+      <Suspense fallback={<RouteFallback />}>
+        <BollywoodPremiereView
+          template={template}
+          lang={lang}
+          guestName={guestName}
+          onLangChange={setLang}
+        />
+      </Suspense>
     );
   }
 
   if (cultureType === 'vivah_express') {
     return (
-      <VivahExpressView
-        template={template}
-        lang={lang}
-        guestName={guestName}
-        onLangChange={setLang}
-      />
+      <Suspense fallback={<RouteFallback />}>
+        <VivahExpressView
+          template={template}
+          lang={lang}
+          guestName={guestName}
+          onLangChange={setLang}
+        />
+      </Suspense>
     );
   }
 
   if (cultureType === 'mithila') {
     return (
-      <MithilaVivahView
-        template={template}
-        lang={lang}
-        guestName={guestName}
-        onLangChange={setLang}
-      />
+      <Suspense fallback={<RouteFallback />}>
+        <MithilaVivahView
+          template={template}
+          lang={lang}
+          guestName={guestName}
+          onLangChange={setLang}
+        />
+      </Suspense>
     );
   }
 
   if (cultureType === 'pot_katha') {
     return (
-      <PotKathaView
-        template={template}
-        lang={lang}
-        guestName={guestName}
-        onLangChange={setLang}
-      />
+      <Suspense fallback={<RouteFallback />}>
+        <PotKathaView
+          template={template}
+          lang={lang}
+          guestName={guestName}
+          onLangChange={setLang}
+        />
+      </Suspense>
     );
   }
 
   if (cultureType === 'shola') {
     return (
-      <SholaWeddingView
-        template={template}
-        lang={lang}
-        guestName={guestName}
-        onLangChange={setLang}
-      />
+      <Suspense fallback={<RouteFallback />}>
+        <SholaWeddingView
+          template={template}
+          lang={lang}
+          guestName={guestName}
+          onLangChange={setLang}
+        />
+      </Suspense>
     );
   }
 
   if (cultureType === 'rangla_punjab') {
     return (
-      <RanglaPunjabView
-        template={template}
-        lang={lang}
-        guestName={guestName}
-        onLangChange={setLang}
-      />
+      <Suspense fallback={<RouteFallback />}>
+        <RanglaPunjabView
+          template={template}
+          lang={lang}
+          guestName={guestName}
+          onLangChange={setLang}
+        />
+      </Suspense>
     );
   }
 
@@ -239,41 +232,43 @@ export const WeddingSlugPage: React.FC = () => {
 
       {/* Render the specific cultural UI layout */}
       <main className={`transition-opacity duration-1000 ${isEnvelopeOpen ? 'opacity-100' : 'opacity-20 pointer-events-none'}`}>
-        {cultureType === 'bengali' && (
-          <BengaliWeddingView
-            template={template}
-            lang={lang}
-            guestName={guestName}
-          />
-        )}
-        {cultureType === 'bihari_marwari' && (
-          <BihariMarwariWeddingView
-            template={template}
-            lang={lang}
-            guestName={guestName}
-          />
-        )}
-        {cultureType === 'annaprashan' && (
-          <AnnaprashanView
-            template={template}
-            lang={lang}
-            guestName={guestName}
-          />
-        )}
-        {cultureType === 'birthday' && (
-          <BirthdayView
-            template={template}
-            lang={lang}
-            guestName={guestName}
-          />
-        )}
-        {cultureType === 'chibi_3d' && (
-          <Chibi3dWeddingView
-            template={template}
-            lang={lang}
-            guestName={guestName}
-          />
-        )}
+        <Suspense fallback={<RouteFallback />}>
+          {cultureType === 'bengali' && (
+            <BengaliWeddingView
+              template={template}
+              lang={lang}
+              guestName={guestName}
+            />
+          )}
+          {cultureType === 'bihari_marwari' && (
+            <BihariMarwariWeddingView
+              template={template}
+              lang={lang}
+              guestName={guestName}
+            />
+          )}
+          {cultureType === 'annaprashan' && (
+            <AnnaprashanView
+              template={template}
+              lang={lang}
+              guestName={guestName}
+            />
+          )}
+          {cultureType === 'birthday' && (
+            <BirthdayView
+              template={template}
+              lang={lang}
+              guestName={guestName}
+            />
+          )}
+          {cultureType === 'chibi_3d' && (
+            <Chibi3dWeddingView
+              template={template}
+              lang={lang}
+              guestName={guestName}
+            />
+          )}
+        </Suspense>
       </main>
     </div>
   );

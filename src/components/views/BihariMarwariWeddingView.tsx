@@ -1020,7 +1020,14 @@ export const BihariMarwariWeddingView: React.FC<BihariMarwariWeddingViewProps> =
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2 text-xs">
             <span className="text-[#4A3B32]">
               {isHindi ? 'संपर्क एवं समन्वय:' : 'Inquiries & Coordination:'}{' '}
-              <strong className="text-[#0D4A36]">Uddipta Tech Solutions</strong>
+              <a
+                href="https://www.uddiptatech.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-[#0D4A36] hover:underline"
+              >
+                Uddipta Tech Solutions
+              </a>
             </span>
             <a
               href="tel:+916203868358"

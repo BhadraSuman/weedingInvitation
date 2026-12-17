@@ -24,7 +24,7 @@ export default function handler(req, res) {
       category: 'Bengali Heritage Vivah',
       date: '18th December 2026',
       venue: 'The Rajbari Bawali, Kolkata',
-      image: 'https://utsavpatra.vercel.app/images/couples/bengali-couple.jpg',
+      image: 'https://utsavpatra.vercel.app/images/couples/bengali_cinematic.jpg',
       summary: 'বাঙালি শুভ বিবাহ | Sacred Lagna Patrika, 1-tap Google Maps to Rajbari Bawali, and Digital Ashirbaad.'
     },
     'sandeep-weds-priya': {
@@ -32,7 +32,7 @@ export default function handler(req, res) {
       category: 'Shubh Vivah — North Indian Royal Wedding',
       date: '28th November 2026',
       venue: 'Patliputra Heritage Palace, Patna',
-      image: 'https://utsavpatra.vercel.app/images/couples/north-couple.jpg',
+      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
       summary: 'पावन विवाह संस्कार | Sacred Vivah Nimantran, 1-tap Google Maps directions, and Digital Shagun.'
     },
     'mithila-vivah': {
@@ -40,7 +40,7 @@ export default function handler(req, res) {
       category: 'Mithila Vivah & Kohbar',
       date: '22nd November 2026',
       venue: 'Raj Darbhanga Palace, Bihar',
-      image: 'https://utsavpatra.vercel.app/images/couples/north-couple.jpg',
+      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
       summary: 'मिथिला पावन विवाह | Sacred Kohbar Folk Canvas, Maithili Vivah Geet & Royal Darbhanga Palace.'
     },
     'pot-katha': {
@@ -48,7 +48,7 @@ export default function handler(req, res) {
       category: 'Kalighat Patachitra Scroll',
       date: '12th December 2026',
       venue: 'Sovabazar Rajbari, Kolkata',
-      image: 'https://utsavpatra.vercel.app/images/couples/bengali-couple.jpg',
+      image: 'https://utsavpatra.vercel.app/images/couples/bengali_cinematic.jpg',
       summary: 'কালীঘাট পটচিত্র বিবাহগাঁথা | Hand-painted folk scroll with wooden dandi rollers & Sovabazar Rajbari celebrations.'
     },
     'shola': {
@@ -64,7 +64,7 @@ export default function handler(req, res) {
       category: 'Rangla Punjab Dhol Wedding',
       date: '28th November 2026',
       venue: 'Heritage Haveli, Amritsar',
-      image: 'https://utsavpatra.vercel.app/images/couples/north-couple.jpg',
+      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
       summary: 'ਰੰਗਲਾ ਪੰਜਾਬ | 128 BPM Dhol Pulse, Swaying Parandi Tassels & High-Octane Bhangra!'
     },
     'the-wedding-gazette': {
@@ -88,7 +88,7 @@ export default function handler(req, res) {
       category: 'IRCTC Vivah Special Express',
       date: '26th December 2026',
       venue: 'Vivah Dham Junction',
-      image: 'https://utsavpatra.vercel.app/images/couples/north-couple.jpg',
+      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
       summary: 'Vivah Express | PNR Live Status, Berth Reservation Pass & Ceremonial Stations.'
     },
     'kunal-weds-shreya': {
@@ -96,7 +96,7 @@ export default function handler(req, res) {
       category: '3D Pixar Style Animation',
       date: '18th December 2026',
       venue: 'The Oberoi Sukhvilas Spa Resort, Chandigarh',
-      image: 'https://utsavpatra.vercel.app/images/couples/chibi_couple.jpg',
+      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
       summary: '3D कार्टून एवं एनिमेटेड विवाह | Pixar style 3D royal mandap with floating petals & blessings.'
     },
     'aarav-annaprashan': {
@@ -104,7 +104,7 @@ export default function handler(req, res) {
       category: 'Annaprashan First Rice Ceremony',
       date: '15th October 2026',
       venue: 'Sonar Bangla Banquet, Salt Lake, Kolkata',
-      image: 'https://utsavpatra.vercel.app/images/couples/baby-aarav.jpg',
+      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
       summary: 'শুভ অন্নপ্রাশন ও মুখে ভাত | First Rice Ceremony invitation, schedule, venue directions, and blessings.'
     },
     'ananya-turns-1': {
@@ -112,14 +112,27 @@ export default function handler(req, res) {
       category: '1st Birthday Celebration',
       date: '20th November 2026',
       venue: 'Grand Crystal Ballroom, Kolkata',
-      image: 'https://utsavpatra.vercel.app/images/couples/princess-ananya.jpg',
+      image: 'https://utsavpatra.vercel.app/images/og-cover.jpg',
       summary: 'প্রথম শুভ জন্মদিন উৎসব | Join us for Princess Ananya\'s 1st birthday cake cutting, dinner & celebration!'
     }
   };
 
-  let pageTitle = 'UtsavPatra | India\'s Cultural Digital Celebration Platform';
+  let pageTitle = 'UtsavPatra | Cultural Digital Wedding & Celebration Invitations';
   let pageDesc = 'Bespoke interactive wedding and cultural invitations with 1-tap Google Maps, real-time WhatsApp RSVP, personalized guest links, and direct UPI Shagun. Ready in 24 hours.';
-  let pageImage = 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&h=630&q=80';
+  let pageImage = `${baseUrl}/images/og-cover.jpg`;
+  let robotsContent = 'index, follow';
+
+  if (slug === 'tryout' || slug === 'create-demo') {
+    pageTitle = 'Free Live Digital Invitation Preview Maker | UtsavPatra';
+    pageDesc = 'Create a free personalized cultural digital wedding, Annaprashan, or birthday invitation preview in 60 seconds and share on WhatsApp.';
+  } else if (slug === 'host-dashboard' || slug === 'dashboard') {
+    pageTitle = 'Host Management Portal & Live RSVP Tracker | UtsavPatra';
+    pageDesc = 'Track guest link opens, regional feast headcounts, and WhatsApp RSVP confirmations in one organizer dashboard.';
+  } else if (slug === 'preview') {
+    pageTitle = 'Live Trial Invitation Preview | UtsavPatra';
+    pageDesc = '24-hour personalized invitation draft preview on UtsavPatra.';
+    robotsContent = 'noindex, nofollow';
+  }
 
   const eventData = events[slug];
 
@@ -146,6 +159,7 @@ export default function handler(req, res) {
   const safeDesc = escapeHtml(pageDesc);
   const safeImage = escapeHtml(pageImage);
   const safeTargetUrl = escapeHtml(targetUrl);
+  const safeCanonicalUrl = escapeHtml(`${baseUrl}${parsedUrl.pathname}`);
 
   const html = `<!DOCTYPE html>
 <html lang="en">
@@ -154,6 +168,8 @@ export default function handler(req, res) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${safeTitle}</title>
   <meta name="description" content="${safeDesc}">
+  <meta name="robots" content="${robotsContent}">
+  <link rel="canonical" href="${safeCanonicalUrl}">
   
   <!-- OpenGraph / WhatsApp Link Preview Tags -->
   <meta property="og:type" content="website">
@@ -164,21 +180,18 @@ export default function handler(req, res) {
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="${safeTargetUrl}">
+  <meta property="og:locale" content="en_IN">
   
   <!-- Twitter Card Tags -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${safeTitle}">
   <meta name="twitter:description" content="${safeDesc}">
   <meta name="twitter:image" content="${safeImage}">
-
-  <!-- Fast client redirect for non-crawler visitors -->
-  <meta http-equiv="refresh" content="0; url=${safeTargetUrl}">
 </head>
 <body style="font-family: serif; text-align: center; padding: 40px; background: #FFFDF9; color: #8B181B;">
-  <h2>${safeTitle}</h2>
+  <h1>${safeTitle}</h1>
   <p>${safeDesc}</p>
-  <p><a href="${safeTargetUrl}" style="color: #8B181B; font-weight: bold; font-size: 18px;">Click here to open invitation &rarr;</a></p>
-  <script>window.location.replace("${safeTargetUrl}");</script>
+  <p><a href="${safeTargetUrl}" style="color: #8B181B; font-weight: bold; font-size: 18px;">Open UtsavPatra Invitation &rarr;</a></p>
 </body>
 </html>`;
 

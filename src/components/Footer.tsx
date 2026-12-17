@@ -170,7 +170,16 @@ export const Footer: React.FC<FooterProps> = ({ template, lang }) => {
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2 text-xs font-serif">
             <span className="opacity-80" style={{ color: colors.textColor }}>
-              {t.inquiries} <strong style={{ color: colors.primary }}>Uddipta Tech Solutions</strong>
+              {t.inquiries}{' '}
+              <a
+                href="https://www.uddiptatech.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold hover:underline"
+                style={{ color: colors.primary }}
+              >
+                Uddipta Tech Solutions
+              </a>
             </span>
             <a
               href="tel:+916203868358"

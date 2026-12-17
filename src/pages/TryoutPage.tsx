@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { TemplateId } from '../types/wedding';
+import { usePageMeta } from '../utils/seo';
 import {
   DemoFormData,
   defaultDemoData,
@@ -238,6 +239,13 @@ const samplePresets: Record<TemplateId, DemoFormData> = {
 };
 
 export const TryoutPage: React.FC = () => {
+  usePageMeta({
+    title: 'Free Live Digital Invitation Preview Maker | UtsavPatra',
+    description:
+      'Create your personalized cultural digital wedding, Annaprashan, or 1st birthday invitation live preview in 60 seconds and share directly on WhatsApp.',
+    canonicalPath: '/tryout',
+  });
+
   const navigate = useNavigate();
   const [formData, setFormData] = useState<DemoFormData>(defaultDemoData);
 

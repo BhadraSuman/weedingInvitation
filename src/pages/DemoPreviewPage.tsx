@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import {
   decodeDemoParams,
@@ -12,23 +12,26 @@ import { PreviewWatermark } from '../components/common/PreviewWatermark';
 import { EnvelopeIntro } from '../components/EnvelopeIntro';
 import { AudioPlayer } from '../components/AudioPlayer';
 import { LanguageToggle } from '../components/LanguageToggle';
-import { BengaliWeddingView } from '../components/views/BengaliWeddingView';
-import { BihariMarwariWeddingView } from '../components/views/BihariMarwariWeddingView';
-import { AnnaprashanView } from '../components/views/AnnaprashanView';
-import { BirthdayView } from '../components/views/BirthdayView';
-import { Chibi3dWeddingView } from '../components/views/Chibi3dWeddingView';
-import { RoyalNorthWeddingView } from '../components/views/RoyalNorthWeddingView';
-import { SouthIndianWeddingView } from '../components/views/SouthIndianWeddingView';
-import { ModernMinimalWeddingView } from '../components/views/ModernMinimalWeddingView';
-import { BollywoodPremiereView } from '../components/views/BollywoodPremiereView';
-import { WeddingGazetteView } from '../components/views/WeddingGazetteView';
-import { VivahExpressView } from '../components/views/VivahExpressView';
-import { MithilaVivahView } from '../components/views/MithilaVivahView';
-import { PotKathaView } from '../components/views/PotKathaView';
-import { SholaWeddingView } from '../components/views/SholaWeddingView';
-import { RanglaPunjabView } from '../components/views/RanglaPunjabView';
+import { RouteFallback } from '../components/common/RouteFallback';
 import { Language } from '../types/wedding';
 import { audioManager } from '../utils/audioManager';
+import { usePageMeta } from '../utils/seo';
+
+const BengaliWeddingView = lazy(() => import('../components/views/BengaliWeddingView').then(m => ({ default: m.BengaliWeddingView })));
+const BihariMarwariWeddingView = lazy(() => import('../components/views/BihariMarwariWeddingView').then(m => ({ default: m.BihariMarwariWeddingView })));
+const AnnaprashanView = lazy(() => import('../components/views/AnnaprashanView').then(m => ({ default: m.AnnaprashanView })));
+const BirthdayView = lazy(() => import('../components/views/BirthdayView').then(m => ({ default: m.BirthdayView })));
+const Chibi3dWeddingView = lazy(() => import('../components/views/Chibi3dWeddingView').then(m => ({ default: m.Chibi3dWeddingView })));
+const RoyalNorthWeddingView = lazy(() => import('../components/views/RoyalNorthWeddingView').then(m => ({ default: m.RoyalNorthWeddingView })));
+const SouthIndianWeddingView = lazy(() => import('../components/views/SouthIndianWeddingView').then(m => ({ default: m.SouthIndianWeddingView })));
+const ModernMinimalWeddingView = lazy(() => import('../components/views/ModernMinimalWeddingView').then(m => ({ default: m.ModernMinimalWeddingView })));
+const BollywoodPremiereView = lazy(() => import('../components/views/BollywoodPremiereView').then(m => ({ default: m.BollywoodPremiereView })));
+const WeddingGazetteView = lazy(() => import('../components/views/WeddingGazetteView').then(m => ({ default: m.WeddingGazetteView })));
+const VivahExpressView = lazy(() => import('../components/views/VivahExpressView').then(m => ({ default: m.VivahExpressView })));
+const MithilaVivahView = lazy(() => import('../components/views/MithilaVivahView').then(m => ({ default: m.MithilaVivahView })));
+const PotKathaView = lazy(() => import('../components/views/PotKathaView').then(m => ({ default: m.PotKathaView })));
+const SholaWeddingView = lazy(() => import('../components/views/SholaWeddingView').then(m => ({ default: m.SholaWeddingView })));
+const RanglaPunjabView = lazy(() => import('../components/views/RanglaPunjabView').then(m => ({ default: m.RanglaPunjabView })));
 import {
   Sparkles,
   Home,
@@ -85,14 +88,13 @@ export const DemoPreviewPage: React.FC = () => {
     };
   }, [template, cultureType]);
 
-  // Update document title
-  useEffect(() => {
-    if (isExpired) {
-      document.title = `[EXPIRED] ${title}`;
-    } else {
-      document.title = `[TRIAL PREVIEW] ${title}`;
-    }
-  }, [title, isExpired]);
+  // Keep trial previews out of search index while preserving browser tab title
+  usePageMeta({
+    title: isExpired ? `[EXPIRED] ${title}` : `[TRIAL PREVIEW] ${title}`,
+    description: '24-hour interactive invitation trial preview on UtsavPatra.',
+    canonicalPath: '/preview',
+    robots: 'noindex, nofollow',
+  });
 
   const handleSharePreview = async () => {
     const url = window.location.href;
@@ -171,11 +173,13 @@ export const DemoPreviewPage: React.FC = () => {
     return (
       <div className="relative">
         <PreviewWatermark remainingHours={remainingHours} />
-        <WeddingGazetteView
-          template={template}
-          lang={lang}
-          onLangChange={setLang}
-        />
+        <Suspense fallback={<RouteFallback />}>
+          <WeddingGazetteView
+            template={template}
+            lang={lang}
+            onLangChange={setLang}
+          />
+        </Suspense>
       </div>
     );
   }
@@ -184,11 +188,13 @@ export const DemoPreviewPage: React.FC = () => {
     return (
       <div className="relative">
         <PreviewWatermark remainingHours={remainingHours} />
-        <BollywoodPremiereView
-          template={template}
-          lang={lang}
-          onLangChange={setLang}
-        />
+        <Suspense fallback={<RouteFallback />}>
+          <BollywoodPremiereView
+            template={template}
+            lang={lang}
+            onLangChange={setLang}
+          />
+        </Suspense>
       </div>
     );
   }
@@ -197,11 +203,13 @@ export const DemoPreviewPage: React.FC = () => {
     return (
       <div className="relative">
         <PreviewWatermark remainingHours={remainingHours} />
-        <VivahExpressView
-          template={template}
-          lang={lang}
-          onLangChange={setLang}
-        />
+        <Suspense fallback={<RouteFallback />}>
+          <VivahExpressView
+            template={template}
+            lang={lang}
+            onLangChange={setLang}
+          />
+        </Suspense>
       </div>
     );
   }
@@ -210,11 +218,13 @@ export const DemoPreviewPage: React.FC = () => {
     return (
       <div className="relative">
         <PreviewWatermark remainingHours={remainingHours} />
-        <MithilaVivahView
-          template={template}
-          lang={lang}
-          onLangChange={setLang}
-        />
+        <Suspense fallback={<RouteFallback />}>
+          <MithilaVivahView
+            template={template}
+            lang={lang}
+            onLangChange={setLang}
+          />
+        </Suspense>
       </div>
     );
   }
@@ -223,11 +233,13 @@ export const DemoPreviewPage: React.FC = () => {
     return (
       <div className="relative">
         <PreviewWatermark remainingHours={remainingHours} />
-        <PotKathaView
-          template={template}
-          lang={lang}
-          onLangChange={setLang}
-        />
+        <Suspense fallback={<RouteFallback />}>
+          <PotKathaView
+            template={template}
+            lang={lang}
+            onLangChange={setLang}
+          />
+        </Suspense>
       </div>
     );
   }
@@ -236,11 +248,13 @@ export const DemoPreviewPage: React.FC = () => {
     return (
       <div className="relative">
         <PreviewWatermark remainingHours={remainingHours} />
-        <SholaWeddingView
-          template={template}
-          lang={lang}
-          onLangChange={setLang}
-        />
+        <Suspense fallback={<RouteFallback />}>
+          <SholaWeddingView
+            template={template}
+            lang={lang}
+            onLangChange={setLang}
+          />
+        </Suspense>
       </div>
     );
   }
@@ -249,11 +263,13 @@ export const DemoPreviewPage: React.FC = () => {
     return (
       <div className="relative">
         <PreviewWatermark remainingHours={remainingHours} />
-        <RanglaPunjabView
-          template={template}
-          lang={lang}
-          onLangChange={setLang}
-        />
+        <Suspense fallback={<RouteFallback />}>
+          <RanglaPunjabView
+            template={template}
+            lang={lang}
+            onLangChange={setLang}
+          />
+        </Suspense>
       </div>
     );
   }
@@ -361,54 +377,56 @@ export const DemoPreviewPage: React.FC = () => {
 
       {/* 4. Render Cultural Layout */}
       <main className={`transition-opacity duration-1000 ${isEnvelopeOpen ? 'opacity-100' : 'opacity-20 pointer-events-none'}`}>
-        {cultureType === 'bengali' && (
-          <BengaliWeddingView
-            template={template}
-            lang={lang}
-          />
-        )}
-        {cultureType === 'bihari_marwari' && (
-          <BihariMarwariWeddingView
-            template={template}
-            lang={lang}
-          />
-        )}
-        {cultureType === 'annaprashan' && (
-          <AnnaprashanView
-            template={template}
-            lang={lang}
-          />
-        )}
-        {cultureType === 'birthday' && (
-          <BirthdayView
-            template={template}
-            lang={lang}
-          />
-        )}
-        {cultureType === 'chibi_3d' && (
-          <Chibi3dWeddingView
-            template={template}
-            lang={lang}
-          />
-        )}
-        {cultureType === 'royal_north' && (
-          <RoyalNorthWeddingView
-            template={template}
-            lang={lang}
-          />
-        )}
-        {cultureType === 'south_indian' && (
-          <SouthIndianWeddingView
-            template={template}
-            lang={lang}
-          />
-        )}
-        {cultureType === 'modern_minimal' && (
-          <ModernMinimalWeddingView
-            template={template}
-            lang={lang}
-          />
-        )}
+        <Suspense fallback={<RouteFallback />}>
+          {cultureType === 'bengali' && (
+            <BengaliWeddingView
+              template={template}
+              lang={lang}
+            />
+          )}
+          {cultureType === 'bihari_marwari' && (
+            <BihariMarwariWeddingView
+              template={template}
+              lang={lang}
+            />
+          )}
+          {cultureType === 'annaprashan' && (
+            <AnnaprashanView
+              template={template}
+              lang={lang}
+            />
+          )}
+          {cultureType === 'birthday' && (
+            <BirthdayView
+              template={template}
+              lang={lang}
+            />
+          )}
+          {cultureType === 'chibi_3d' && (
+            <Chibi3dWeddingView
+              template={template}
+              lang={lang}
+            />
+          )}
+          {cultureType === 'royal_north' && (
+            <RoyalNorthWeddingView
+              template={template}
+              lang={lang}
+            />
+          )}
+          {cultureType === 'south_indian' && (
+            <SouthIndianWeddingView
+              template={template}
+              lang={lang}
+            />
+          )}
+          {cultureType === 'modern_minimal' && (
+            <ModernMinimalWeddingView
+              template={template}
+              lang={lang}
+            />
+          )}
+        </Suspense>
       </main>
 
       {/* 5. Sticky Floating Mobile Bottom Bar */}

@@ -7,6 +7,7 @@ import {
   Train, Film, Radio, Disc, ThumbsUp
 } from 'lucide-react';
 import { weddingsRegistry } from '../data/weddings';
+import { usePageMeta } from '../utils/seo';
 
 interface GuestRecord {
   id: string;
@@ -276,6 +277,13 @@ const CULTURAL_GREETINGS: Record<string, string> = {
 };
 
 export const HostDashboardPage: React.FC = () => {
+  usePageMeta({
+    title: 'Host Management Portal & Live RSVP Tracker | UtsavPatra',
+    description:
+      'Track guest link clicks, regional feast meal preferences, and WhatsApp RSVP confirmations across ceremonies in one organizer portal.',
+    canonicalPath: '/host-dashboard',
+  });
+
   const [selectedEventSlug, setSelectedEventSlug] = useState('rangla-punjab');
   const [guestStore, setGuestStore] = useState<Record<string, GuestRecord[]>>(INITIAL_GUESTS);
   const [djRequests, setDjRequests] = useState<DJRequest[]>(INITIAL_DJ_REQUESTS);

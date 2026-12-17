@@ -33,8 +33,16 @@ import {
 import { PersonalizedLinkSandbox } from './PersonalizedLinkSandbox';
 import { HostDashboardSpotlight } from './HostDashboardSpotlight';
 import { TestimonialsSection } from './TestimonialsSection';
+import { usePageMeta } from '../../utils/seo';
 
 export const LandingPage: React.FC = () => {
+  usePageMeta({
+    title: 'UtsavPatra | Cultural Digital Wedding & Celebration Invitations',
+    description:
+      'Bespoke interactive digital invitations for Indian Weddings (Bengali Subho Bibaho, Bihari & Marwari Vivah, South Indian Kalyanam), Annaprashan (Mukhe Bhaat), and 1st Birthdays. Includes 1-tap Google Maps, WhatsApp RSVP, and Digital UPI Shagun. Ready in 24 hours.',
+    canonicalPath: '/',
+  });
+
   const [selectedCategory, setSelectedCategory] = useState<'all' | 'folk' | 'vintage' | 'wedding' | 'kids'>('all');
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
@@ -159,7 +167,7 @@ export const LandingPage: React.FC = () => {
         {/* Pan-India Geographic Trust Badge — compact single line */}
         <div className="mt-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-[#D4AF37]/50 shadow-sm text-[11px] font-serif text-[#6E5D53]">
           <MapPin className="w-3 h-3 text-[#D4AF37]" />
-          <span><strong className="text-[#8B181B]">Pan-India</strong> · Kolkata · Delhi · Mumbai · Patna · Bengaluru · NRI Worldwide</span>
+          <span><strong className="text-[#8B181B]">Pan-India</strong> · Kolkata · Ranchi · Delhi · Mumbai · Bengaluru · NRI Worldwide</span>
         </div>
 
         {/* Hero Tryout Action Buttons */}
@@ -895,11 +903,19 @@ export const LandingPage: React.FC = () => {
           </div>
 
           <div className="mt-8 pt-6 border-t border-stone-200 text-xs font-serif text-[#7A6A60] flex flex-wrap items-center justify-center gap-3">
-            <span>✨ A brand of <strong>Uddipta Tech Solutions</strong></span>
+            <span>
+              ✨ A brand of{' '}
+              <a
+                href="https://www.uddiptatech.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-[#8B181B] hover:underline"
+              >
+                Uddipta Tech Solutions
+              </a>
+            </span>
             <span>•</span>
-            <span>📍 HQ: Kolkata, West Bengal</span>
-            <span>•</span>
-            <span>🇮🇳 Serving Pan-India (Kolkata, Delhi NCR, Mumbai, Patna, Jaipur, Bengaluru, Hyderabad) &amp; Global NRI Families</span>
+            <span>🇮🇳 Serving Pan-India (Kolkata, Ranchi, Jamshedpur, Delhi NCR, Mumbai, Patna, Bengaluru) &amp; Global NRI Families</span>
           </div>
         </div>
       </section>
@@ -913,10 +929,19 @@ export const LandingPage: React.FC = () => {
           Sacred E-Patras for Indian Weddings (Bengali, Bihari, Marwari, South Indian), Annaprashan (Rice Ceremony), 1st Birthdays, and Griha Pravesh.
         </p>
         <p className="mt-2 text-[10px] text-stone-500">
-          Pan-India Delivery: Kolkata • Delhi NCR • Patna • Mumbai • Jaipur • Bengaluru • Hyderabad • Pune • Lucknow • NRI Diaspora (USA, UK, Canada, UAE)
+          Pan-India Delivery: Kolkata • Ranchi • Jamshedpur • Siliguri • Dhanbad • Durgapur • Delhi NCR • Patna • Mumbai • Bengaluru • NRI Diaspora (USA, UK, Canada, UAE)
         </p>
         <p className="mt-3 text-[10px] opacity-60">
-          © {new Date().getFullYear()} UtsavPatra by Uddipta Tech Solutions. All rights reserved. • Concierge &amp; Support: +91 62038 68358 • uddipta.techsolutions@gmail.com
+          © {new Date().getFullYear()} UtsavPatra by{' '}
+          <a
+            href="https://www.uddiptatech.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-[#8B181B]"
+          >
+            Uddipta Tech Solutions
+          </a>
+          . All rights reserved. • Concierge &amp; Support: +91 62038 68358 • uddipta.techsolutions@gmail.com
         </p>
       </footer>
 

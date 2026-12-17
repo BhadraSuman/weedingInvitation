@@ -28,7 +28,7 @@ const TESTIMONIALS: Testimonial[] = [
   {
     id: 't-2',
     coupleName: 'Vikram & Pooja Sharma',
-    location: 'Patna & Bengaluru',
+    location: 'Ranchi & Bengaluru',
     eventType: 'Shubh Vivah — North Indian Royal Vivah',
     culturalBadge: '🚩 उत्तर भारतीय पावन विवाह',
     stars: 5,
